@@ -1,0 +1,2690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USMLE Step 1 | Developmental Milestones MCQ — ACSOM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #F3F4F6;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F9FAFB;
+      --border: #E5E7EB;
+      --border-strong: #D1D5DB;
+      --text-primary: #111827;
+      --text-secondary: #374151;
+      --text-muted: #6B7280;
+      --crimson: #C62828;
+      --crimson-hover: #A91D22;
+      --crimson-soft: #FEF2F2;
+      --crimson-border: #FCA5A5;
+      --teal: #059669;
+      --teal-soft: #ECFDF5;
+      --teal-border: #6EE7B7;
+      --danger: #DC2626;
+      --danger-soft: #FEF2F2;
+      --danger-border: #FCA5A5;
+      --amber: #D97706;
+      --amber-soft: #FFFBEB;
+      --amber-border: #FDE68A;
+      --blue: #2563EB;
+      --blue-soft: #EFF6FF;
+      --blue-border: #93C5FD;
+      --radius-card: 12px;
+      --radius-sm: 8px;
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+      --shadow-hover: 0 4px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    /* ================= TOP CRIMSON HEADER ================= */
+    .top-navbar {
+      background-color: var(--crimson);
+      color: #FFFFFF;
+      width: 100%;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    .top-navbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .nav-back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      background-color: rgba(255, 255, 255, 0.1);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-back-btn:hover {
+      background-color: rgba(255, 255, 255, 0.22);
+      border-color: rgba(255, 255, 255, 0.75);
+    }
+
+    .nav-badge {
+      background-color: #FFFFFF;
+      color: var(--crimson);
+      font-weight: 800;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      padding: 5px 10px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .nav-title {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #FFFFFF;
+    }
+
+    .nav-brand {
+      text-align: right;
+      line-height: 1.2;
+      user-select: none;
+    }
+
+    .nav-brand-line1 {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-brand-line2 {
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.09em;
+      opacity: 0.92;
+      text-transform: uppercase;
+    }
+
+    /* ================= MAIN CONTAINER ================= */
+    .main-container {
+      max-width: 1020px;
+      margin: 18px auto;
+      padding: 0 16px 56px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+    }
+
+    /* ================= BUTTONS & ACTION STRIP ================= */
+    .action-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background-color: #FFFFFF;
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 13px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-white:hover:not(:disabled) {
+      background-color: var(--bg-subtle);
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .btn-white:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-crimson {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background-color: var(--crimson);
+      color: #FFFFFF;
+      border: 1px solid var(--crimson);
+      border-radius: var(--radius-sm);
+      padding: 8px 15px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 1px 2px rgba(198, 40, 40, 0.25);
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-crimson:hover:not(:disabled) {
+      background-color: var(--crimson-hover);
+      border-color: var(--crimson-hover);
+    }
+
+    .btn-crimson:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .stats-bar {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 7px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+      flex-wrap: wrap;
+    }
+
+    .stat-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 500;
+    }
+
+    .stat-timer {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .stat-accuracy {
+      font-weight: 700;
+      color: var(--teal);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-streak {
+      font-weight: 700;
+      color: var(--amber);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-divider {
+      width: 1px;
+      height: 15px;
+      background-color: var(--border);
+    }
+
+    .kbd-chip {
+      display: inline-block;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-size: 11px;
+      font-weight: 600;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--text-secondary);
+    }
+
+    .action-right-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* ================= SETTINGS / FILTER CARD ================= */
+    .filter-card {
+      padding: 14px 16px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .filter-label {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .filter-select {
+      width: 100%;
+      appearance: none;
+      -webkit-appearance: none;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 8px 28px 8px 10px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-primary);
+      cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 15 5 5 5-5'/%3E%3Cpath d='m7 9 5-5 5 5'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 8px center;
+      text-overflow: ellipsis;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .filter-select:hover {
+      border-color: #9CA3AF;
+    }
+
+    .filter-select:focus {
+      outline: none;
+      border-color: var(--crimson);
+      box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.12);
+    }
+
+    /* ================= PROGRESS & QUESTION NAV CARD ================= */
+    .progress-card {
+      padding: 15px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .progress-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .progress-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .q-pill-badge {
+      background-color: var(--crimson);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .visit-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .progress-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .segmented-nav {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background-color: #FFFFFF;
+    }
+
+    .segmented-btn {
+      background: transparent;
+      border: none;
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .segmented-btn:first-child {
+      border-right: 1px solid var(--border);
+    }
+
+    .segmented-btn:hover:not(:disabled) {
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    .segmented-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .answered-counter {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .answered-counter strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      background-color: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background-color: var(--crimson);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .q-pills-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding-top: 2px;
+    }
+
+    .q-num-pill {
+      min-width: 28px;
+      height: 28px;
+      padding: 0 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background-color: #FFFFFF;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.12s ease;
+    }
+
+    .q-num-pill:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+
+    .q-num-pill.is-answered {
+      background-color: var(--blue-soft);
+      border-color: var(--blue-border);
+      color: var(--blue);
+    }
+
+    .q-num-pill.is-correct {
+      background-color: var(--teal-soft);
+      border-color: var(--teal-border);
+      color: #065F46;
+    }
+
+    .q-num-pill.is-incorrect {
+      background-color: var(--danger-soft);
+      border-color: var(--danger-border);
+      color: #991B1B;
+    }
+
+    .q-num-pill.is-active {
+      box-shadow: 0 0 0 2.5px var(--crimson);
+      border-color: var(--crimson);
+      font-weight: 800;
+    }
+
+    /* ================= MAIN MCQ CASE CARD ================= */
+    .case-card {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .chart-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+
+    .chart-banner-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .age-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--crimson-soft);
+      color: var(--crimson);
+      border: 1px solid var(--crimson-border);
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .age-cat-pill {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .view-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #FFFFFF;
+      color: var(--text-secondary);
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      padding: 5px 11px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .view-toggle-btn:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+      background-color: var(--crimson-soft);
+    }
+
+    /* Structured 2x2 Domain Grid */
+    .domains-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .domain-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .domain-box-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--crimson);
+    }
+
+    .domain-box-text {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--text-primary);
+    }
+
+    /* USMLE Clinical Paragraph View */
+    .vignette-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--crimson);
+      border-radius: 10px;
+      padding: 16px 18px;
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--text-primary);
+    }
+
+    .question-stem {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+      padding-top: 2px;
+    }
+
+    /* 5 MCQ Option Buttons */
+    .options-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .option-row {
+      display: flex;
+      align-items: stretch;
+      gap: 8px;
+    }
+
+    .option-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      background-color: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.14s ease;
+      user-select: none;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: #9CA3AF;
+      background-color: var(--bg-subtle);
+    }
+
+    .option-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-key {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .opt-label {
+      flex: 1;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .opt-status-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .option-btn.is-selected {
+      border-color: var(--crimson);
+      background-color: var(--crimson-soft);
+      box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.12);
+    }
+
+    .option-btn.is-selected .opt-key {
+      background-color: var(--crimson);
+      border-color: var(--crimson);
+      color: #FFFFFF;
+    }
+
+    .option-btn.is-correct {
+      border-color: var(--teal) !important;
+      background-color: var(--teal-soft) !important;
+      box-shadow: none !important;
+    }
+
+    .option-btn.is-correct .opt-key {
+      background-color: var(--teal);
+      border-color: var(--teal);
+      color: #FFFFFF;
+    }
+
+    .option-btn.is-incorrect {
+      border-color: var(--danger) !important;
+      background-color: var(--danger-soft) !important;
+      box-shadow: none !important;
+    }
+
+    .option-btn.is-incorrect .opt-key {
+      background-color: var(--danger);
+      border-color: var(--danger);
+      color: #FFFFFF;
+    }
+
+    .option-btn.is-struck {
+      opacity: 0.48;
+      background-color: var(--bg-subtle);
+    }
+
+    .option-btn.is-struck .opt-label {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .strike-btn {
+      flex-shrink: 0;
+      width: 38px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background-color: #FFFFFF;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.14s ease;
+    }
+
+    .strike-btn:hover:not(:disabled) {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+      background-color: var(--bg-subtle);
+    }
+
+    .strike-btn.is-active {
+      background-color: #F3F4F6;
+      border-color: var(--text-muted);
+      color: var(--text-primary);
+    }
+
+    .strike-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    /* Footer Action Row */
+    .case-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .case-footer-left,
+    .case-footer-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .strike-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .confirm-inline-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background-color: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 13px;
+      color: #92400E;
+      font-weight: 600;
+    }
+
+    .confirm-inline-bar.is-visible {
+      display: flex;
+    }
+
+    /* ================= POST-ANSWER 4-DOMAIN AUDIT & PEARL PANEL ================= */
+    .audit-section {
+      margin-top: 4px;
+      padding-top: 18px;
+      border-top: 2px dashed var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .verdict-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 11px 15px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .verdict-bar.is-correct {
+      background-color: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      color: #065F46;
+    }
+
+    .verdict-bar.is-incorrect {
+      background-color: var(--danger-soft);
+      border: 1px solid var(--danger-border);
+      color: #991B1B;
+    }
+
+    .audit-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .audit-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      background-color: #FFFFFF;
+    }
+
+    .audit-table th {
+      background-color: var(--bg-subtle);
+      text-align: left;
+      padding: 9px 12px;
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .audit-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    .audit-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .audit-table tr.row-lagging td {
+      background-color: var(--danger-soft);
+    }
+
+    .audit-domain-name {
+      font-weight: 700;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .status-pill.on-track {
+      background-color: #D1FAE5;
+      color: #065F46;
+    }
+
+    .status-pill.lagging {
+      background-color: #FEE2E2;
+      color: #991B1B;
+    }
+
+    .pearl-callout {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--crimson);
+      border-radius: 10px;
+      padding: 13px 16px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .pearl-callout-label {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--crimson);
+      margin-bottom: 4px;
+    }
+
+    /* ================= MODALS ================= */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(17, 24, 39, 0.55);
+      backdrop-filter: blur(2px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 1000;
+    }
+
+    .modal-overlay.is-open {
+      display: flex;
+    }
+
+    .modal-box {
+      background-color: #FFFFFF;
+      border-radius: 14px;
+      max-width: 720px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.22);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .modal-box.modal-wide {
+      max-width: 960px;
+    }
+
+    .modal-header {
+      background-color: var(--crimson);
+      color: #FFFFFF;
+      padding: 16px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+
+    .modal-header h2 {
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.16);
+      border: none;
+      color: #FFFFFF;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .modal-body {
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .memory-rules-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .memory-rule-card {
+      background-color: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      border-radius: 10px;
+      padding: 11px 13px;
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--text-secondary);
+    }
+
+    .memory-rule-card strong {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #B45309;
+      margin-bottom: 3px;
+    }
+
+    .ref-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .ref-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    .ref-table th {
+      background-color: var(--bg-subtle);
+      text-align: left;
+      padding: 9px 10px;
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ref-table td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text-secondary);
+    }
+
+    .ref-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .ref-age-cell {
+      font-weight: 800;
+      color: var(--crimson);
+      white-space: nowrap;
+    }
+
+    /* Mastery Modal KPIs & Breakdowns */
+    .summary-kpis {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .kpi-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .kpi-value {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-value.teal { color: var(--teal); }
+    .kpi-value.crimson { color: var(--crimson); }
+
+    .kpi-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .breakdown-heading {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .breakdown-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .breakdown-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .breakdown-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      gap: 8px;
+    }
+
+    .breakdown-bar-bg {
+      height: 7px;
+      background-color: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .breakdown-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .modal-footer {
+      padding: 14px 22px 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 900px) {
+      .filter-card {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .memory-rules-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .top-navbar-inner {
+        padding: 10px 14px;
+      }
+      .nav-brand {
+        display: none;
+      }
+      .domains-grid {
+        grid-template-columns: 1fr;
+      }
+      .filter-card {
+        grid-template-columns: 1fr;
+      }
+      .breakdown-grid {
+        grid-template-columns: 1fr;
+      }
+      .action-strip {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .stats-bar {
+        justify-content: center;
+      }
+      .action-right-group {
+        justify-content: space-between;
+      }
+      .summary-kpis {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP FULL-WIDTH CRIMSON HEADER -->
+  <header class="top-navbar">
+    <div class="top-navbar-inner">
+      <div class="nav-left">
+        <a href="https://nineandelevennn.github.io/acsom" class="nav-back-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+          Back to ACSOM
+        </a>
+        <span class="nav-badge">USMLE STEP 1</span>
+        <span class="nav-title">Developmental Milestones MCQ</span>
+      </div>
+      <div class="nav-brand">
+        <div class="nav-brand-line1">AMERICAN CANADIAN</div>
+        <div class="nav-brand-line2">SCHOOL OF MEDICINE</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="main-container">
+
+    <!-- 1. TOP ACTION & STATS STRIP -->
+    <section class="action-strip">
+      <a href="https://nineandelevennn.github.io/acsom" class="btn-white">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        Back to ACSOM
+      </a>
+
+      <div class="stats-bar" aria-label="Session statistics">
+        <div class="stat-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span id="timerDisplay" class="stat-timer">00:00</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span>Accuracy:</span>
+          <span id="accuracyDisplay" class="stat-accuracy">--%</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span>Streak:</span>
+          <span id="streakDisplay" class="stat-streak">0</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span>Keys:</span>
+          <kbd class="kbd-chip">A–E</kbd>
+          <span>&amp;</span>
+          <kbd class="kbd-chip">Enter</kbd>
+        </div>
+      </div>
+
+      <div class="action-right-group">
+        <button id="refTableBtn" class="btn-white" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          Milestone Table
+        </button>
+        <button id="reportBtn" class="btn-white" type="button" style="display: none;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+          Session Report
+        </button>
+        <button id="restartBtn" class="btn-crimson" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          Restart Quiz
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. SETTINGS / FILTER CARD -->
+    <section class="card filter-card" aria-label="Quiz Settings">
+      <div class="filter-group">
+        <label class="filter-label" for="ageFilter">AGE GROUP FILTER</label>
+        <select id="ageFilter" class="filter-select">
+          <option value="all_random">All Ages (Randomized)</option>
+          <option value="chronological">Chronological (2 mo → 5 yr)</option>
+          <option value="infancy">Infancy (2 – 12 Months)</option>
+          <option value="toddler">Toddlerhood (15 – 24 Months)</option>
+          <option value="preschool">Preschool (3 – 5 Years)</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="formatFilter">VIGNETTE FORMAT</label>
+        <select id="formatFilter" class="filter-select">
+          <option value="structured">Structured Domain Card (Quick Drill)</option>
+          <option value="vignette">USMLE Clinical Paragraph (Exam Style)</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="feedbackFilter">FEEDBACK MODE</label>
+        <select id="feedbackFilter" class="filter-select">
+          <option value="tutor">Tutor Mode (Instant Audit &amp; Pearls)</option>
+          <option value="exam">Exam Mode (Grade at End of Block)</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="blockLengthFilter">BLOCK LENGTH</label>
+        <select id="blockLengthFilter" class="filter-select">
+          <option value="10">10 Questions (Quick Block)</option>
+          <option value="15" selected>15 Questions (Standard)</option>
+          <option value="20">20 Questions (Extended)</option>
+          <option value="all">All Matching Cases (Full Bank)</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- 3. PROGRESS & QUESTION NAVIGATION CARD -->
+    <section class="card progress-card" aria-label="Question Progress">
+      <div class="progress-top">
+        <div class="progress-title-group">
+          <span id="qBadge" class="q-pill-badge">QUESTION 1 OF 15</span>
+          <h1 id="visitTitle" class="visit-title">2-Month Well-Child Visit</h1>
+        </div>
+        <div class="progress-controls">
+          <div class="segmented-nav">
+            <button id="prevBtn" class="segmented-btn" type="button">← Prev</button>
+            <button id="nextBtn" class="segmented-btn" type="button">Next →</button>
+          </div>
+          <span class="answered-counter">Answered: <strong id="answeredCount">0/15</strong></span>
+        </div>
+      </div>
+
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill" style="width: 7%;"></div>
+      </div>
+
+      <div id="qPillsRow" class="q-pills-row" aria-label="Question navigator"></div>
+    </section>
+
+    <!-- 4. MAIN MCQ CASE CARD -->
+    <section class="card case-card" aria-label="Clinical Case">
+      <!-- Clinical Chart Banner -->
+      <div class="chart-banner">
+        <div class="chart-banner-left">
+          <span id="ageBadge" class="age-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></svg>
+            Age: 2 Months
+          </span>
+          <span id="ageCatPill" class="age-cat-pill">Infancy</span>
+        </div>
+        <button id="quickFormatToggle" class="view-toggle-btn" type="button">
+          Switch to Clinical Paragraph
+        </button>
+      </div>
+
+      <!-- Case Presentation Area -->
+      <div id="casePresentation"></div>
+
+      <!-- Question Stem -->
+      <div class="question-stem">
+        Which developmental domain is lagging, or is this child developing appropriately for age?
+      </div>
+
+      <!-- 5 MCQ Options -->
+      <div id="optionsStack" class="options-stack" role="radiogroup" aria-label="Answer choices"></div>
+
+      <!-- Inline Exam Confirmation Bar (replaces browser confirm) -->
+      <div id="examConfirmBar" class="confirm-inline-bar">
+        <span id="examConfirmText">You still have unanswered questions. Grade the block anyway?</span>
+        <div style="display:flex; gap:8px;">
+          <button id="cancelGradeBtn" class="btn-white" type="button">Keep Reviewing</button>
+          <button id="confirmGradeBtn" class="btn-crimson" type="button">Grade Block Now</button>
+        </div>
+      </div>
+
+      <!-- Footer Action Row -->
+      <div class="case-footer">
+        <div class="case-footer-left">
+          <span class="strike-hint">Tip: Right-click an option or tap <strong>S</strong> to strike out normal domains.</span>
+        </div>
+        <div class="case-footer-right">
+          <button id="submitBtn" class="btn-crimson" type="button" disabled>Submit Answer</button>
+          <button id="finishBlockBtn" class="btn-crimson" type="button" style="display: none;">Finish &amp; Grade Block</button>
+          <button id="advanceBtn" class="btn-crimson" type="button" style="display: none;">Next Question →</button>
+        </div>
+      </div>
+
+      <!-- Post-Answer 4-Domain Milestone Audit & Pearl Panel -->
+      <div id="auditSection" class="audit-section" style="display: none;">
+        <div id="verdictBar" class="verdict-bar"></div>
+        <div class="audit-table-wrap">
+          <table class="audit-table">
+            <thead>
+              <tr>
+                <th>Domain</th>
+                <th>Child's Presentation</th>
+                <th id="expectedColHeader">USMLE Expected</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="auditTableBody"></tbody>
+          </table>
+        </div>
+        <div class="pearl-callout">
+          <span class="pearl-callout-label">High-Yield USMLE Step 1 Pearl</span>
+          <span id="pearlText"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MILESTONE REFERENCE TABLE MODAL -->
+  <div id="refModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="refModalTitle">
+    <div class="modal-box modal-wide">
+      <div class="modal-header">
+        <h2 id="refModalTitle">USMLE Step 1 Developmental Milestones Reference</h2>
+        <button id="closeRefModalBtn" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="memory-rules-grid">
+          <div class="memory-rule-card">
+            <strong>Copying Shapes</strong>
+            Line (2 yr) → Circle (3 yr) → Cross (4 yr) → Square (4.5 yr) → Triangle (5 yr)
+          </div>
+          <div class="memory-rule-card">
+            <strong>Block Towers</strong>
+            2 cubes (15 mo) → 3–4 cubes (18 mo) → 6 cubes (2 yr) → 9 cubes (3 yr)
+          </div>
+          <div class="memory-rule-card">
+            <strong>Speech Intelligibility to Strangers</strong>
+            25% (1 yr) → 50% (2 yr) → 75% (3 yr) → 100% (4 yr)
+          </div>
+          <div class="memory-rule-card">
+            <strong>Classic USMLE Red Flags</strong>
+            No social smile (3 mo), no head control (4 mo), no sitting (9 mo), no babbling/pointing (12 mo), no walking (18 mo), no 2-word phrases (24 mo), or ANY regression at any age.
+          </div>
+        </div>
+
+        <div class="ref-table-wrap">
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Age</th>
+                <th>Gross Motor</th>
+                <th>Fine Motor</th>
+                <th>Language</th>
+                <th>Social / Cognitive</th>
+              </tr>
+            </thead>
+            <tbody id="refTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="doneRefModalBtn" class="btn-crimson" type="button">Close Reference</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SESSION MASTERY REPORT MODAL -->
+  <div id="summaryModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="summaryModalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="summaryModalTitle">Session Mastery Report</h2>
+        <button id="closeSummaryModalBtn" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="summary-kpis">
+          <div class="kpi-box">
+            <div id="kpiAccuracy" class="kpi-value teal">--%</div>
+            <div class="kpi-label">Final Accuracy</div>
+          </div>
+          <div class="kpi-box">
+            <div id="kpiTime" class="kpi-value">00:00</div>
+            <div class="kpi-label">Total Time</div>
+          </div>
+          <div class="kpi-box">
+            <div id="kpiCounts" class="kpi-value crimson">0 / 0</div>
+            <div class="kpi-label">Correct / Missed</div>
+          </div>
+        </div>
+
+        <div class="breakdown-grid">
+          <div>
+            <div class="breakdown-heading">By Target Answer</div>
+            <div id="answerBreakdownList" class="breakdown-list"></div>
+          </div>
+          <div>
+            <div class="breakdown-heading">By Age Group</div>
+            <div id="ageBreakdownList" class="breakdown-list"></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="drillMissedBtn" class="btn-white" type="button" style="display: none;">Drill Missed Cases Only</button>
+        <button id="newBlockBtn" class="btn-crimson" type="button">Start New Block</button>
+        <button id="doneSummaryBtn" class="btn-white" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       1. EXPECTED MILESTONES TABLE (2 MO → 5 YR)
+       ========================================================================= */
+    const EXPECTED_BY_AGE = {
+      "2 Months": {
+        gross: "Lifts head 45° prone; symmetric extremity movements.",
+        fine: "Tracks past midline; holds rattle briefly.",
+        language: "Coos (vowel sounds), alerts/quiets to voice.",
+        social: "Social smile, recognizes parents' faces."
+      },
+      "4 Months": {
+        gross: "No head lag, holds head steady, props on elbows prone, rolls front-to-back.",
+        fine: "Reaches for objects, brings hands to midline, tracks 180°.",
+        language: "Laughs aloud, squeals, turns toward voices.",
+        social: "Spontaneous smile, recognizes familiar people."
+      },
+      "6 Months": {
+        gross: "Sits unsupported (or tripod), rolls both ways.",
+        fine: "Transfers hand-to-hand, raking palmar grasp.",
+        language: "Babbles consonant-vowel strings, responds to name.",
+        social: "Recognizes familiar faces, early stranger anxiety, enjoys mirror."
+      },
+      "9 Months": {
+        gross: "Crawls, pulls to stand, sits steadily.",
+        fine: "Immature (3-finger) pincer grasp, bangs two cubes together.",
+        language: "Nonspecific \"mama/dada\", understands \"no\".",
+        social: "Stranger & separation anxiety, peek-a-boo (object permanence)."
+      },
+      "12 Months": {
+        gross: "Stands alone, takes first independent steps (walks 12–15 mo).",
+        fine: "Mature thumb-index pincer grasp, puts blocks in cup.",
+        language: "1–3 specific words (+ specific mama/dada), 1-step command with gesture.",
+        social: "Waves bye-bye, pat-a-cake, joint attention (points to share)."
+      },
+      "15 Months": {
+        gross: "Walks well, stoops and recovers.",
+        fine: "Stacks 2 blocks, scribbles spontaneously, uses cup/spoon.",
+        language: "3–6 words, points to 1–2 body parts, 1-step command without gesture.",
+        social: "Imitates household tasks, shows affection."
+      },
+      "18 Months": {
+        gross: "Runs stiffly, walks up stairs holding a hand.",
+        fine: "Stacks 3–4 blocks, uses spoon, scribbles.",
+        language: "10–25 words, names objects/body parts.",
+        social: "Rapprochement, early pretend play, helps undress."
+      },
+      "2 Years (24 Months)": {
+        gross: "Walks up/down stairs (2 feet/step), kicks ball, runs well.",
+        fine: "Stacks 6 blocks, copies a vertical line, turns single pages.",
+        language: "50+ words, 2-word phrases, ~50% intelligible, 2-step commands.",
+        social: "Parallel play, removes simple garments."
+      },
+      "3 Years": {
+        gross: "Rides tricycle, walks UP stairs alternating feet.",
+        fine: "Copies a circle, stacks 9 blocks, uses utensils well.",
+        language: "3-word sentences, ~75% intelligible, knows name/age/gender.",
+        social: "Cooperative play begins, daytime toilet trained, separates easily."
+      },
+      "4 Years": {
+        gross: "Hops on 1 foot, walks DOWN stairs alternating feet, catches bounced ball.",
+        fine: "Copies a cross (+), draws 3–4 part person, uses scissors.",
+        language: "Tells stories, 4+ word sentences, 100% intelligible.",
+        social: "Cooperative group play, imaginary friends."
+      },
+      "5 Years": {
+        gross: "Skips, somersaults, balances on 1 foot >10 sec.",
+        fine: "Copies a triangle, draws 6-part person, writes letters/name, ties shoes.",
+        language: "Fluent complete sentences, counts to 10+, 100% intelligible.",
+        social: "Group of friends, follows game rules, distinguishes real vs make-believe."
+      }
+    };
+
+    const OPTIONS_META = [
+      { key: "gross",    letter: "A", label: "Gross Motor Delay" },
+      { key: "fine",     letter: "B", label: "Fine Motor Delay" },
+      { key: "language", letter: "C", label: "Language Delay" },
+      { key: "social",   letter: "D", label: "Social / Cognitive Delay" },
+      { key: "normal",   letter: "E", label: "Normal Development (Age-Appropriate / On Track)" }
+    ];
+
+    const AGE_GROUP_LABELS = {
+      infancy: "Infancy (2–12 mo)",
+      toddler: "Toddlerhood (15–24 mo)",
+      preschool: "Preschool (3–5 yr)"
+    };
+
+    /* =========================================================================
+       2. 36-CASE USMLE STEP 1 DEVELOPMENTAL MILESTONES BANK
+       ========================================================================= */
+    const CASE_BANK = [
+      // INFANCY (2–12 MONTHS) — 14 Cases
+      {
+        id: 1, ageLabel: "2 Months", ageMonths: 2, ageGroup: "infancy", answer: "social",
+        domains: {
+          gross: "Lifts head 45° when placed prone on the exam table; moves all extremities symmetrically.",
+          fine: "Tracks a colorful rattle past midline; briefly holds a rattle placed in palm.",
+          language: "Produces soft vowel cooing sounds (\"ooo\", \"aaa\") and alerts/quiets to the parent's voice.",
+          social: "Does not smile back when parents smile or talk to them, avoids sustained face-to-face eye contact, and shows no facial brightening to familiar faces."
+        },
+        vignette: "A 2-month-old infant is brought to the clinic for a routine well-child check. When placed prone on the exam table, the baby lifts the head to 45° and moves all extremities symmetrically. The infant tracks a colorful rattle past midline and briefly grasps it when placed in the palm. Soft vowel cooing sounds (\"ooo\", \"aaa\") are heard, and the baby quiets to the mother's voice. However, the infant does not smile back when parents smile or talk, avoids sustained eye contact, and shows no facial brightening to familiar faces.",
+        pearl: "A responsive social smile should emerge by 2 months (red flag if absent by 3 months). First evaluate vision/hearing and parent-infant interaction before considering neurodevelopmental causes."
+      },
+      {
+        id: 2, ageLabel: "2 Months", ageMonths: 2, ageGroup: "infancy", answer: "normal",
+        domains: {
+          gross: "Lifts head briefly to 45° during tummy time; symmetric active extremity movements.",
+          fine: "Visually tracks a moving toy past midline; hands open spontaneously at rest.",
+          language: "Coos softly with vowel sounds and turns eyes toward a ringing bell.",
+          social: "Offers a bright social smile when spoken to and recognizes the mother's face."
+        },
+        vignette: "A 2-month-old girl presents for her well-baby examination. During tummy time, she lifts her head briefly to 45° with symmetric extremity movements. She visually tracks a moving toy past midline, and her hands open spontaneously at rest. She coos softly with vowel sounds, turns her eyes toward a ringing bell, offers a bright social smile when spoken to, and recognizes her mother's face.",
+        pearl: "At 2 months, remember the core quartet: lifts head prone, tracks past midline, coos, and social smile."
+      },
+      {
+        id: 3, ageLabel: "4 Months", ageMonths: 4, ageGroup: "infancy", answer: "gross",
+        domains: {
+          gross: "Exhibits marked head lag when pulled to a sitting position; unable to lift head or prop on forearms when placed prone.",
+          fine: "Brings both hands together to midline, reaches for dangling toys, and tracks objects 180°.",
+          language: "Laughs aloud, squeals with excitement, and turns head toward voices.",
+          social: "Smiles spontaneously at caregivers and enjoys looking around the clinic room."
+        },
+        vignette: "A 4-month-old boy is evaluated at a well-child visit. He laughs aloud, squeals with excitement, and turns his head toward voices. He smiles spontaneously at caregivers, brings both hands together to midline, reaches for dangling toys, and tracks objects 180°. On physical exam, however, he exhibits marked head lag when pulled to a sitting position and is unable to lift his head or prop on his forearms when placed prone.",
+        pearl: "Persistent head lag at 4 months is a classic USMLE gross motor red flag warranting evaluation for hypotonia, cerebral palsy, or neuromuscular disease (e.g., SMA)."
+      },
+      {
+        id: 4, ageLabel: "4 Months", ageMonths: 4, ageGroup: "infancy", answer: "fine",
+        domains: {
+          gross: "Holds head steady without lag when pulled to sit, pushes up onto forearms during tummy time, and just started rolling front to back.",
+          fine: "Keeps both fists tightly clenched most of the time, does not reach for toys, and fails to bring hands together to midline or mouth.",
+          language: "Laughs loudly when tickled, coos, and squeals happily.",
+          social: "Smiles readily at parents and enjoys interactive play."
+        },
+        vignette: "A 4-month-old girl comes in for a routine checkup. She holds her head steady without lag when pulled to sit, pushes up onto her forearms during tummy time, and has just started rolling front to back. She laughs loudly when tickled, squeals happily, and smiles readily at her parents. Her parents note that she keeps both fists tightly clenched most of the time, does not reach for toys, and fails to bring her hands together to midline or to her mouth.",
+        pearl: "Persistent fisting beyond 3–4 months and failure to reach or bring hands to midline indicate fine motor / upper motor neuron dysfunction."
+      },
+      {
+        id: 5, ageLabel: "6 Months", ageMonths: 6, ageGroup: "infancy", answer: "gross",
+        domains: {
+          gross: "Cannot sit even briefly with tripod support, slumps immediately forward when placed seated, and has not rolled in either direction.",
+          fine: "Reaches smoothly for blocks, uses a raking palmar grasp, and transfers a rattle cleanly from one hand to the other.",
+          language: "Babbles consonant-vowel strings (\"ba-ba\", \"da-da\") and turns promptly when name is called.",
+          social: "Recognizes familiar family members, smiles at reflection in a mirror, and becomes wary around unfamiliar clinic staff."
+        },
+        vignette: "A 6-month-old infant is brought for a well-child visit. He reaches smoothly for blocks with a raking palmar grasp and transfers a rattle cleanly from hand to hand. He babbles consonant-vowel strings (\"ba-ba\", \"da-da\"), turns promptly when his name is called, smiles at his mirror reflection, and becomes wary around unfamiliar staff. When placed in a seated position, he slumps immediately forward without tripod support and has not rolled in either direction.",
+        pearl: "By 6 months, infants roll both ways and begin sitting without support (unable to sit by 9 months is an urgent red flag)."
+      },
+      {
+        id: 6, ageLabel: "6 Months", ageMonths: 6, ageGroup: "infancy", answer: "language",
+        domains: {
+          gross: "Sits independently on the exam table and rolls easily from back to stomach and stomach to back.",
+          fine: "Transfers cubes cleanly from hand to hand and uses a raking grasp to pick up soft puffs.",
+          language: "Makes only occasional grunting noises with no cooing, laughing, or babbling, and does not turn toward a bell rung out of sight.",
+          social: "Smiles warmly at parents, reaches to be picked up, and shows mild wariness toward the examiner."
+        },
+        vignette: "A 6-month-old girl visits the pediatrician for her routine checkup. She sits independently on the exam table, rolls easily both ways, transfers cubes cleanly from hand to hand, and uses a raking grasp for soft puffs. She smiles warmly at her parents and shows mild wariness toward the examiner. However, she makes only occasional grunting noises with no cooing, laughing, or babbling, and does not turn toward a bell rung out of sight.",
+        pearl: "Absence of babbling or orienting to sound by 6 months requires prompt formal audiology testing (hearing loss is the #1 reversible cause of speech/language delay)."
+      },
+      {
+        id: 7, ageLabel: "6 Months", ageMonths: 6, ageGroup: "infancy", answer: "normal",
+        domains: {
+          gross: "Rolls both front-to-back and back-to-front and sits steadily on the exam table without falling over.",
+          fine: "Uses a raking palmar grasp to pick up a toy and transfers it repeatedly between left and right hands.",
+          language: "Babbles repetitive consonant-vowel syllables (\"ba-ba\", \"ga-ga\") and turns toward own name.",
+          social: "Laughs at own image in a mirror, knows familiar caregivers, and clings slightly when the unfamiliar physician approaches."
+        },
+        vignette: "A 6-month-old boy presents for a well-child check. He rolls both front-to-back and back-to-front and sits steadily on the exam table without falling. He picks up a toy with a raking palmar grasp and transfers it repeatedly between his left and right hands. He babbles consonant-vowel syllables (\"ba-ba\", \"ga-ga\"), turns toward his name, laughs at his mirror image, and clings slightly when the unfamiliar physician approaches.",
+        pearl: "6-month USMLE favorites: Sits, Switches (transfers hand-to-hand), Stranger anxiety starting, Syllables (babbling)."
+      },
+      {
+        id: 8, ageLabel: "9 Months", ageMonths: 9, ageGroup: "infancy", answer: "fine",
+        domains: {
+          gross: "Crawls briskly across the clinic floor, sits steadily for long periods, and pulls up to stand holding the exam chair.",
+          fine: "Cannot pick up small cereal pieces even with a raking grasp, drops toys immediately instead of transferring hand-to-hand, and cannot bang two blocks together.",
+          language: "Says \"mama\" and \"dada\" nonspecifically, pauses when told \"no,\" and babbles expressively.",
+          social: "Plays peek-a-boo eagerly and cries when the mother steps behind the curtain."
+        },
+        vignette: "A 9-month-old boy is brought to clinic for a well-child exam. He crawls briskly across the floor, sits steadily, and pulls up to stand holding the exam chair. He says \"mama\" and \"dada\" nonspecifically, pauses when told \"no,\" plays peek-a-boo eagerly, and cries when his mother steps behind the curtain. However, he cannot pick up small cereal pieces even with a raking grasp, drops toys immediately instead of transferring them, and cannot bang two blocks together.",
+        pearl: "At 9 months, infants should have progressed past palmar/raking grasp to an immature (inferior/3-finger) pincer grasp and bang two cubes together."
+      },
+      {
+        id: 9, ageLabel: "9 Months", ageMonths: 9, ageGroup: "infancy", answer: "social",
+        domains: {
+          gross: "Sits independently, crawls smoothly on hands and knees, and pulls to a standing position along furniture.",
+          fine: "Picks up Cheerios using an immature 3-finger pincer grasp and bangs two wooden cubes together.",
+          language: "Babbles \"mama\" and \"dada\" nonspecifically and responds to loud sounds.",
+          social: "Does not respond to peek-a-boo, shows no stranger or separation anxiety when taken by an unfamiliar nurse, and rarely looks back at parents' faces for emotional cues."
+        },
+        vignette: "A 9-month-old girl presents for a routine checkup. She sits independently, crawls smoothly on hands and knees, and pulls to stand along furniture. She picks up Cheerios with an immature 3-finger pincer grasp, bangs two wooden cubes together, and babbles \"mama\" and \"dada\" nonspecifically. Her parents report that she does not respond to peek-a-boo, shows no stranger or separation anxiety when taken by an unfamiliar nurse, and rarely looks back at their faces for emotional cues.",
+        pearl: "Object permanence (peek-a-boo) and stranger/separation anxiety peak around 9 months. Lack of social reciprocity or joint attention is an early red flag for autism spectrum disorder."
+      },
+      {
+        id: 10, ageLabel: "9 Months", ageMonths: 9, ageGroup: "infancy", answer: "normal",
+        domains: {
+          gross: "Crawls across the room and pulls up to stand using the edge of the crib.",
+          fine: "Uses an immature pincer grasp to pick up small puffs and claps/bangs two blocks together.",
+          language: "Babbles \"dada\" and \"mama\" nonspecifically and pauses when parents firmly say \"no.\"",
+          social: "Giggles during peek-a-boo and cries vigorously when handed to the unfamiliar medical student."
+        },
+        vignette: "A 9-month-old boy is seen for his routine well-child visit. He crawls across the room and pulls up to stand using the crib edge. He uses an immature pincer grasp to pick up small puffs and bangs two blocks together. He babbles \"dada\" and \"mama\" nonspecifically, pauses when firmly told \"no,\" giggles during peek-a-boo, and cries vigorously when handed to an unfamiliar medical student.",
+        pearl: "9 months = \"Nine is fine to cry when Mom leaves\" (stranger & separation anxiety + object permanence / peek-a-boo + crawls/pulls to stand + immature pincer)."
+      },
+      {
+        id: 11, ageLabel: "12 Months", ageMonths: 12, ageGroup: "infancy", answer: "gross",
+        domains: {
+          gross: "Unable to sit without hand support, does not crawl or scoot, and collapses immediately without bearing weight when held upright.",
+          fine: "Picks up tiny raisins cleanly using a mature thumb-and-index pincer grasp and drops blocks into a plastic cup.",
+          language: "Uses \"mama\" and \"dada\" specifically plus two other words (\"ball\", \"dog\"), and follows 1-step commands with a gesture.",
+          social: "Waves \"bye-bye,\" plays pat-a-cake, and points to show parents a picture on the wall."
+        },
+        vignette: "A 12-month-old girl presents for her 1-year well-child visit. She picks up tiny raisins cleanly using a mature thumb-and-index pincer grasp and drops blocks into a cup. She uses \"mama\" and \"dada\" specifically plus \"ball\" and \"dog,\" follows 1-step commands with a gesture, waves \"bye-bye,\" and plays pat-a-cake. On motor exam, she is unable to sit without hand support, does not crawl or scoot, and collapses immediately without bearing weight when held upright.",
+        pearl: "While walking independently can normally occur up to 15–18 months, inability to sit unsupported, crawl, or bear weight by 12 months is a severe gross motor delay."
+      },
+      {
+        id: 12, ageLabel: "12 Months", ageMonths: 12, ageGroup: "infancy", answer: "language",
+        domains: {
+          gross: "Cruises rapidly around furniture and just started taking 4–5 independent steps across the room.",
+          fine: "Uses a mature thumb-index pincer grasp to feed self Cheerios and drops cubes into a cup.",
+          language: "Has no single words, does not babble consonant sounds (\"mama/dada\"), and does not point or follow simple gestures like \"give me the ball.\"",
+          social: "Waves \"bye-bye,\" plays pat-a-cake with sister, and shows separation anxiety when parent leaves."
+        },
+        vignette: "A 12-month-old boy comes in for his 1-year checkup. He cruises rapidly around furniture and just started taking 4–5 independent steps. He uses a mature thumb-index pincer grasp to eat Cheerios, drops cubes into a cup, waves \"bye-bye,\" plays pat-a-cake with his sister, and shows separation anxiety. However, he has no single words, does not babble consonant sounds, and does not point or follow simple gestures like \"give me the ball.\"",
+        pearl: "By 12 months, lack of babbling, pointing, or gestures (and no specific words) is a key language red flag. Always evaluate hearing first."
+      },
+      {
+        id: 13, ageLabel: "12 Months", ageMonths: 12, ageGroup: "infancy", answer: "fine",
+        domains: {
+          gross: "Stands independently without holding on and walks across the exam room with a wide-based toddler gait.",
+          fine: "Still scoops objects with the entire palm (ulnar/raking grasp), cannot pick up a small Cheerio between thumb and forefinger, and cannot release a block into a cup.",
+          language: "Says \"mama,\" \"dada,\" \"baba\" (bottle), and \"hi\" appropriately and follows 1-step commands with gestures.",
+          social: "Plays pat-a-cake, comes when called, and waves goodbye to the pediatrician."
+        },
+        vignette: "A 12-month-old boy is brought for his 1-year well-child exam. He stands independently and walks across the room with a wide-based toddler gait. He says \"mama,\" \"dada,\" \"baba,\" and \"hi\" appropriately, follows 1-step commands with gestures, plays pat-a-cake, and waves goodbye. When offered Cheerios, he still scoops them with his entire palm (raking grasp), cannot pick one up between thumb and forefinger, and cannot release a block into a cup.",
+        pearl: "A mature (thumb-and-forefinger) pincer grasp should be established by 12 months. Persistent raking grasp signals fine motor delay."
+      },
+      {
+        id: 14, ageLabel: "12 Months", ageMonths: 12, ageGroup: "infancy", answer: "normal",
+        domains: {
+          gross: "Stands alone well and takes several independent steps from mother to father.",
+          fine: "Picks up small cereal pieces between thumb and index finger (mature pincer grasp) and places blocks into a cup.",
+          language: "Calls parents \"mama\" and \"dada\" specifically, says \"ball\" and \"up,\" and hands over a toy when asked with an outstretched palm.",
+          social: "Waves \"bye-bye,\" plays pat-a-cake, and points at the clinic fish tank while looking back at Mom to share interest."
+        },
+        vignette: "A 12-month-old girl presents for her 1-year well-child check. She stands alone well and takes several independent steps from her mother to her father. She picks up cereal pieces with a mature thumb-index pincer grasp and places blocks into a cup. She calls her parents \"mama\" and \"dada\" specifically, says \"ball\" and \"up,\" hands over a toy on gestured request, waves \"bye-bye,\" and points at the fish tank while looking back at Mom.",
+        pearl: "12-month classic USMLE hallmarks: 1st steps, mature pincer grasp, 1–3 words (+ specific mama/dada), and joint attention / waves bye-bye."
+      },
+
+      // TODDLERHOOD (15–24 MONTHS) — 11 Cases
+      {
+        id: 15, ageLabel: "15 Months", ageMonths: 15, ageGroup: "toddler", answer: "fine",
+        domains: {
+          gross: "Walks smoothly across the room, stoops to pick up a fallen toy, and stands back up without falling.",
+          fine: "Unable to stack even 2 blocks, drops a crayon rather than scribbling, and cannot bring a spoon or cup toward mouth.",
+          language: "Uses 5 clear words (\"mama\", \"dada\", \"cup\", \"dog\", \"no\") and points to nose and belly when asked.",
+          social: "Imitates sweeping with a toy broom and hugs parents warmly when comforted."
+        },
+        vignette: "A 15-month-old boy is evaluated at a well-child visit. He walks smoothly across the room, stoops to pick up a fallen toy, and stands back up without falling. He uses 5 clear words, points to his nose and belly when asked, imitates sweeping with a toy broom, and hugs his parents warmly. However, he is unable to stack even 2 blocks, drops a crayon rather than scribbling, and cannot bring a spoon or cup toward his mouth.",
+        pearl: "Tower of cubes rule for USMLE: 2 blocks at 15 mo → 3–4 blocks at 18 mo → 6 blocks at 2 yr → 9 blocks at 3 yr (roughly age in years × 3!)."
+      },
+      {
+        id: 16, ageLabel: "15 Months", ageMonths: 15, ageGroup: "toddler", answer: "normal",
+        domains: {
+          gross: "Walks confidently around the exam room and stoops down to pick up a dropped block without losing balance.",
+          fine: "Stacks 2 wooden cubes into a tiny tower, scribbles spontaneously with a crayon, and drinks from a cup with mild spilling.",
+          language: "Says 5 distinct words, points to eyes when asked, and follows a 1-step command (\"bring the book\") without gestures.",
+          social: "Imitates talking on a toy phone and hugs a stuffed bear tightly."
+        },
+        vignette: "A 15-month-old girl presents for a routine checkup. She walks confidently around the room and stoops to pick up a dropped block without losing balance. She stacks 2 wooden cubes, scribbles spontaneously with a crayon, and drinks from a cup with mild spilling. She says 5 distinct words, points to her eyes when asked, follows a 1-step command without gestures, imitates talking on a toy phone, and hugs a stuffed bear.",
+        pearl: "At 15 months, toddlers walk well (stoop & recover), stack 2 blocks, speak 3–6 words, and begin imitating daily household chores."
+      },
+      {
+        id: 17, ageLabel: "18 Months", ageMonths: 18, ageGroup: "toddler", answer: "gross",
+        domains: {
+          gross: "Still unable to walk independently even for a few steps; relies on crawling and pulling up to furniture to move around the room.",
+          fine: "Stacks 4 blocks neatly, scribbles spontaneously with a crayon, and feeds self applesauce with a spoon.",
+          language: "Uses 18 recognizable words, points to 4 body parts, and names a ball and cup.",
+          social: "Explores the clinic room while frequently glancing back at Mom (rapprochement) and pretends to feed a doll."
+        },
+        vignette: "An 18-month-old boy is brought to clinic for a well-child check. He stacks 4 blocks neatly, scribbles spontaneously, and feeds himself applesauce with a spoon. He uses 18 recognizable words, points to 4 body parts, explores the room while glancing back at his mother, and pretends to feed a doll. However, he is still unable to walk independently even for a few steps and relies on crawling and pulling up to furniture to move.",
+        pearl: "Failure to walk independently by 18 months is an absolute USMLE gross motor red flag — evaluate for neuromuscular disorders (e.g., Duchenne muscular dystrophy, check CK!), cerebral palsy, or developmental hip dysplasia."
+      },
+      {
+        id: 18, ageLabel: "18 Months", ageMonths: 18, ageGroup: "toddler", answer: "language",
+        domains: {
+          gross: "Runs stiffly down the clinic hallway and walks up stairs while holding her father's hand.",
+          fine: "Builds a 4-block tower, turns thick board book pages, and uses a spoon with minimal spilling.",
+          language: "Speaks only 1 single word (\"mama\"), does not point to named body parts or objects, and fails to follow simple 1-step verbal requests.",
+          social: "Brings a toy phone to Mom to share, pretends to feed a baby doll, and pulls off her own socks."
+        },
+        vignette: "An 18-month-old girl presents for her routine well-child visit. She runs stiffly down the hallway and walks up stairs holding her father's hand. She builds a 4-block tower, turns board book pages, uses a spoon well, brings a toy phone to share, pretends to feed a doll, and pulls off her socks. Her parents are concerned because she speaks only 1 single word (\"mama\"), does not point to named body parts, and fails to follow simple 1-step verbal requests.",
+        pearl: "An 18-month-old should have at least 10–25 words. Having fewer than 6–10 words or inability to follow 1-step commands warrants hearing screening and speech-language evaluation."
+      },
+      {
+        id: 19, ageLabel: "18 Months", ageMonths: 18, ageGroup: "toddler", answer: "social",
+        domains: {
+          gross: "Runs across the waiting area and climbs onto the exam room chair easily.",
+          fine: "Stacks 4 wooden blocks, scribbles on exam paper, and feeds self efficiently with a spoon.",
+          language: "Recites 15 words clearly, labels colors/animals on flashcards, and points to nose and ears when prompted.",
+          social: "Never engages in pretend play, does not point to share interest, ignores parents when they enter or leave the room, and becomes intensely distressed if toy blocks are moved out of a straight line."
+        },
+        vignette: "An 18-month-old boy comes in for his well-child visit. He runs across the waiting area, climbs onto the exam chair, stacks 4 blocks, scribbles, and feeds himself with a spoon. He recites 15 words clearly and points to his nose and ears when prompted. However, he never engages in pretend play, does not point to share interest, ignores his parents when they enter or leave, and becomes intensely distressed if his toy blocks are moved out of a straight line.",
+        pearl: "The AAP recommends formal autism screening (M-CHAT-R/F) for ALL children at 18 and 24 months. Lack of joint attention, absent pretend play, and restricted/repetitive behaviors are hallmark clues."
+      },
+      {
+        id: 20, ageLabel: "18 Months", ageMonths: 18, ageGroup: "toddler", answer: "normal",
+        domains: {
+          gross: "Runs stiffly around the exam room and walks up two clinic steps while holding a parent's hand.",
+          fine: "Builds a 4-cube tower, scribbles freely with a crayon, and uses a spoon with occasional spills.",
+          language: "Uses about 15–20 words consistently and points to nose, mouth, and belly on command.",
+          social: "Explores toys on the floor while checking back visually with Mom (rapprochement) and pretends to feed a plush teddy bear."
+        },
+        vignette: "An 18-month-old girl is seen for her well-child checkup. She runs stiffly around the exam room and walks up two steps holding a parent's hand. She builds a 4-cube tower, scribbles freely with a crayon, and uses a spoon with occasional spills. She uses 15–20 words consistently, points to her nose, mouth, and belly on command, explores floor toys while checking back visually with Mom, and pretends to feed a teddy bear.",
+        pearl: "18 months = Runs stiffly, 3–4 block tower, 10–25 words, and Rapprochement (wanders away to explore, returns to parent for reassurance)."
+      },
+      {
+        id: 21, ageLabel: "2 Years (24 Months)", ageMonths: 24, ageGroup: "toddler", answer: "language",
+        domains: {
+          gross: "Runs smoothly, kicks a rubber ball forward, and walks up and down stairs placing two feet on each step while holding the rail.",
+          fine: "Stacks 6 cubes into a tower, copies a vertical straight line with a crayon, and turns individual pages of a picture book.",
+          language: "Uses only 8 single words, has never combined two words together, and parents report strangers cannot understand anything he says.",
+          social: "Plays contentedly side-by-side next to another toddler with trucks (parallel play) and removes his own shoes and coat."
+        },
+        vignette: "A 2-year-old boy presents for his 24-month well-child visit. He runs smoothly, kicks a rubber ball forward, and walks up and down stairs placing two feet on each step. He stacks 6 cubes, copies a vertical straight line, turns individual book pages, plays contentedly side-by-side with another toddler (parallel play), and removes his own shoes and coat. However, he uses only 8 single words, has never combined two words together, and strangers cannot understand anything he says.",
+        pearl: "Absence of 2-word phrases or vocabulary <50 words at 24 months is a classic Step 1 language delay red flag. Remember the \"Rule of 2s\" at age 2: 2-word phrases, 2-step commands, 2 feet per step, ~50% intelligible (2/4)."
+      },
+      {
+        id: 22, ageLabel: "2 Years (24 Months)", ageMonths: 24, ageGroup: "toddler", answer: "fine",
+        domains: {
+          gross: "Runs rapidly, jumps with both feet off the floor, kicks a ball, and climbs stairs two feet per step.",
+          fine: "Cannot stack more than 2 blocks without toppling, cannot copy a straight line (only taps crayon on paper), and still turns pages in thick clumps rather than one by one.",
+          language: "Has a 100-word vocabulary, uses 2-word phrases (\"more juice\", \"big truck\"), follows 2-step commands, and is ~50% intelligible to strangers.",
+          social: "Engages in parallel play at daycare and pulls off simple elastic-waist pants independently."
+        },
+        vignette: "A 2-year-old girl comes in for her 24-month checkup. She runs rapidly, jumps with both feet off the floor, kicks a ball, and climbs stairs two feet per step. She has a 100-word vocabulary, uses 2-word phrases, follows 2-step commands, is ~50% intelligible to strangers, engages in parallel play, and pulls off elastic-waist pants. However, she cannot stack more than 2 blocks without toppling, only taps a crayon on paper instead of copying a line, and turns book pages in thick clumps.",
+        pearl: "At 2 years, a child should stack 6 blocks, copy a straight line, and turn single pages. Only stacking 2 blocks indicates a 15-month fine motor level (significant lag)."
+      },
+      {
+        id: 23, ageLabel: "2 Years (24 Months)", ageMonths: 24, ageGroup: "toddler", answer: "gross",
+        domains: {
+          gross: "Cannot run, cannot kick a ball without falling over, and still crawls up stairs rather than walking up holding the rail.",
+          fine: "Stacks 6 blocks steadily, copies a vertical line neatly, and turns individual book pages.",
+          language: "Speaks in clear 2-word sentences (\"go park\", \"daddy car\"), knows >75 words, and follows 2-step directions.",
+          social: "Plays alongside peers at the sandbox (parallel play) and helps undress before bath time."
+        },
+        vignette: "A 2-year-old boy is evaluated at his 24-month visit. He stacks 6 blocks steadily, copies a vertical line neatly, and turns individual book pages. He speaks in clear 2-word sentences, knows >75 words, follows 2-step directions, plays alongside peers at the sandbox, and helps undress before bath time. On motor assessment, he cannot run, cannot kick a ball without falling over, and still crawls up stairs rather than walking up holding the rail.",
+        pearl: "By 2 years, toddlers should run well, kick a ball, and walk up/down stairs (2 feet per step). Inability to run or climb stairs upright warrants evaluation for gross motor delay or myopathy."
+      },
+      {
+        id: 24, ageLabel: "2 Years (24 Months)", ageMonths: 24, ageGroup: "toddler", answer: "social",
+        domains: {
+          gross: "Runs confidently, kicks a soccer ball, and walks up and down steps holding a railing.",
+          fine: "Stacks a 6-block tower, copies a straight vertical line, and turns individual pages of a book.",
+          language: "Has a vocabulary of over 80 words, speaks in 2-word phrases, and follows 2-step verbal instructions.",
+          social: "Avoids eye contact completely, does not imitate adult actions or pretend-play, shows no interest in other children even nearby, and does not respond to his name when called by parents."
+        },
+        vignette: "A 2-year-old boy presents for his 24-month checkup. He runs confidently, kicks a soccer ball, walks up and down steps holding a railing, stacks 6 blocks, copies a vertical line, and turns individual book pages. He has a vocabulary of over 80 words, speaks in 2-word phrases, and follows 2-step instructions. However, he avoids eye contact completely, does not imitate adult actions or pretend-play, shows no interest in nearby children, and does not respond when parents call his name.",
+        pearl: "Even when early vocabulary looks adequate, poor eye contact, failure to respond to name, and absence of social imitation/pretend play at 24 months point strongly to a social/communication delay (Autism Spectrum Disorder — administer M-CHAT)."
+      },
+      {
+        id: 25, ageLabel: "2 Years (24 Months)", ageMonths: 24, ageGroup: "toddler", answer: "normal",
+        domains: {
+          gross: "Walks up and down stairs placing both feet on each step, runs well, and kicks a ball forward.",
+          fine: "Builds a 6-cube tower, copies a vertical line with a marker, and turns single pages of a story book.",
+          language: "Uses 2-word phrases (\"want cookie\", \"blue car\"), has >80 words, follows 2-step commands, and strangers understand about half of what she says.",
+          social: "Plays side-by-side next to peers without directly sharing toys (parallel play) and takes off her own jacket."
+        },
+        vignette: "A 2-year-old girl comes in for her 24-month well-child visit. She walks up and down stairs placing both feet on each step, runs well, and kicks a ball forward. She builds a 6-cube tower, copies a vertical line with a marker, and turns single book pages. She uses 2-word phrases (\"want cookie\", \"blue car\"), has >80 words, follows 2-step commands, is ~50% intelligible to strangers, plays side-by-side next to peers without sharing (parallel play), and takes off her own jacket.",
+        pearl: "Parallel play (playing alongside rather than cooperatively with peers) and 50% speech intelligibility are completely NORMAL at age 2 — don't mistake them for delays!"
+      },
+
+      // PRESCHOOL (3–5 YEARS) — 11 Cases
+      {
+        id: 26, ageLabel: "3 Years", ageMonths: 36, ageGroup: "preschool", answer: "gross",
+        domains: {
+          gross: "Cannot pedal a tricycle, walks with a wide waddling gait, cannot walk up stairs alternating feet, and uses her hands on her thighs to push herself up from the floor.",
+          fine: "Copies a circle accurately, stacks 9 blocks, and feeds herself cleanly with a fork and spoon.",
+          language: "Speaks in 3–4 word sentences (\"Why is sky blue?\"), knows her name and age, and is ~75% intelligible to strangers.",
+          social: "Daytime toilet-trained, plays cooperatively taking turns at preschool, and separates easily from parents at drop-off."
+        },
+        vignette: "A 3-year-old child is brought for a well-child check. The child copies a circle accurately, stacks 9 blocks, feeds cleanly with utensils, speaks in 3–4 word sentences (~75% intelligible), is daytime toilet-trained, and plays cooperatively at preschool. However, the child cannot pedal a tricycle, walks with a wide waddling gait, cannot walk up stairs alternating feet, and uses hands on the thighs to push up from the floor.",
+        pearl: "Pushing up the thighs to stand is a positive Gower sign — classic for Duchenne muscular dystrophy (X-linked recessive dystrophin frameshift mutation) or proximal myopathy causing gross motor delay."
+      },
+      {
+        id: 27, ageLabel: "3 Years", ageMonths: 36, ageGroup: "preschool", answer: "fine",
+        domains: {
+          gross: "Pedals a tricycle briskly around the driveway and walks up stairs alternating feet without support.",
+          fine: "Cannot copy a circle or even a straight line (only produces chaotic scribbles), stacks only 3 blocks, and cannot use a spoon without spilling most food.",
+          language: "Speaks in 3–4 word sentences, asks constant \"why?\" questions, and strangers understand ~75% of her speech.",
+          social: "Toilet trained during the day, plays make-believe tea party with classmates, and separates happily at preschool."
+        },
+        vignette: "A 3-year-old girl presents for her 3-year checkup. She pedals a tricycle briskly and walks up stairs alternating feet without support. She speaks in 3–4 word sentences, asks constant \"why?\" questions, is ~75% intelligible to strangers, is daytime toilet trained, and plays make-believe tea party with classmates. However, she cannot copy a circle or even a straight line (only chaotic scribbles), stacks only 3 blocks, and spills most food when using a spoon.",
+        pearl: "Age 3 \"Rule of 3s\": 3-wheeled tricycle, 3-word sentences, 3/4 (75%) intelligible, and copies a Circle (Line=2, Circle=3, Cross=4, Triangle=5)."
+      },
+      {
+        id: 28, ageLabel: "3 Years", ageMonths: 36, ageGroup: "preschool", answer: "language",
+        domains: {
+          gross: "Rides a tricycle smoothly and walks up stairs alternating feet.",
+          fine: "Copies a circle well, builds a 9-cube tower, and unbuttons large coat buttons.",
+          language: "Speaks mainly in 1–2 word fragments, cannot state own name or age, and strangers understand less than 25% of his speech.",
+          social: "Daytime toilet trained, shares blocks cooperatively with peers, and separates comfortably from parents at preschool."
+        },
+        vignette: "A 3-year-old boy comes in for his routine well-child visit. He rides a tricycle smoothly, walks up stairs alternating feet, copies a circle well, builds a 9-cube tower, and unbuttons large coat buttons. He is daytime toilet trained, shares blocks cooperatively with peers, and separates comfortably at preschool. His parents note that he speaks mainly in 1–2 word fragments, cannot state his name or age, and strangers understand less than 25% of his speech.",
+        pearl: "By age 3, speech should be ~75% intelligible to strangers with 3-word sentences. Intelligibility <50% or absence of 3-word sentences at age 3 requires audiology and speech therapy referral."
+      },
+      {
+        id: 29, ageLabel: "3 Years", ageMonths: 36, ageGroup: "preschool", answer: "social",
+        domains: {
+          gross: "Rides a tricycle well and ascends stairs using alternating feet.",
+          fine: "Copies a neat circle, stacks 9 cubes, and uses a fork and spoon cleanly.",
+          language: "Speaks in clear 3–4 word sentences, knows his name and age, and is >75% intelligible to strangers.",
+          social: "Screams inconsolably for hours whenever parents leave him at preschool, refuses to interact with peers or engage in any imaginative play, and shows no awareness of peers' feelings."
+        },
+        vignette: "A 3-year-old boy is brought to clinic for his annual checkup. He rides a tricycle well, ascends stairs alternating feet, copies a neat circle, stacks 9 cubes, and uses utensils cleanly. He speaks in clear 3–4 word sentences, knows his name and age, and is >75% intelligible to strangers. However, he screams inconsolably for hours whenever his parents leave him at preschool, refuses to interact with peers or engage in imaginative play, and shows no awareness of peers' feelings.",
+        pearl: "By age 3, separation anxiety should resolve enough to comfortably spend part of the day away from parents, and cooperative/imaginative play should emerge."
+      },
+      {
+        id: 30, ageLabel: "3 Years", ageMonths: 36, ageGroup: "preschool", answer: "normal",
+        domains: {
+          gross: "Pedals a tricycle and walks up stairs placing one foot per step (alternating feet).",
+          fine: "Copies a circle with a crayon, builds a 9-block tower, and dresses with minimal help.",
+          language: "Speaks in 3–4 word sentences, states his name, age, and gender, and is about 75% intelligible to the physician.",
+          social: "Toilet trained during the day, plays cooperatively with preschool peers, and separates comfortably from his mother during the exam."
+        },
+        vignette: "A 3-year-old boy presents for his routine 3-year well-child visit. He pedals a tricycle and walks up stairs placing one foot per step. He copies a circle with a crayon, builds a 9-block tower, and dresses with minimal help. He speaks in 3–4 word sentences, states his name, age, and gender, and is ~75% intelligible to the physician. He is daytime toilet trained, plays cooperatively with preschool peers, and separates comfortably from his mother.",
+        pearl: "At 3 years, walking UP stairs alternating feet is expected (walking DOWN alternating feet arrives at 4 years!), and ~75% intelligibility is completely normal."
+      },
+      {
+        id: 31, ageLabel: "4 Years", ageMonths: 48, ageGroup: "preschool", answer: "gross",
+        domains: {
+          gross: "Unable to hop on one foot, cannot catch a bounced ball, and still goes up and down stairs one step at a time holding onto the wall.",
+          fine: "Copies a cross (+) and a square, draws a 4-part stick person, and cuts along a paper line with child scissors.",
+          language: "Tells elaborate 5-word-sentence stories about his weekend that are 100% intelligible to strangers.",
+          social: "Plays cooperatively in group games with classmates and talks fondly about an imaginary dinosaur friend."
+        },
+        vignette: "A 4-year-old boy is seen for his 4-year checkup. He copies a cross (+) and a square, draws a 4-part stick person, and cuts along a line with child scissors. He tells elaborate 5-word-sentence stories that are 100% intelligible, plays cooperatively in group games, and talks fondly about an imaginary dinosaur friend. However, he is unable to hop on one foot, cannot catch a bounced ball, and still goes up and down stairs one step at a time holding the wall.",
+        pearl: "At 4 years, children should hop on 1 foot and descend stairs alternating feet. Note that having an imaginary friend at age 4 is completely normal!"
+      },
+      {
+        id: 32, ageLabel: "4 Years", ageMonths: 48, ageGroup: "preschool", answer: "fine",
+        domains: {
+          gross: "Hops easily on one foot, catches a bounced playground ball, and runs down stairs alternating feet.",
+          fine: "Cannot copy a cross (+) or even a circle, cannot draw a recognizable person (only scribbles), and is unable to hold child scissors or button large buttons.",
+          language: "Tells vivid stories in complete sentences that are 100% understandable to unfamiliar adults.",
+          social: "Enjoys cooperative hide-and-seek with friends, dresses in pull-on clothes, and plays with an imaginary friend."
+        },
+        vignette: "A 4-year-old girl presents for her annual well-child exam. She hops easily on one foot, catches a bounced playground ball, and runs down stairs alternating feet. She tells vivid stories in complete sentences that are 100% intelligible, enjoys cooperative hide-and-seek, and plays with an imaginary friend. On testing, she cannot copy a cross (+) or even a circle, produces only scribbles when asked to draw a person, and cannot hold child scissors or button large buttons.",
+        pearl: "At 4 years, fine motor milestones include copying a cross (+), drawing a 3–4 part person, and using scissors. Inability to copy a circle or cross signals fine motor / visuomotor delay."
+      },
+      {
+        id: 33, ageLabel: "4 Years", ageMonths: 48, ageGroup: "preschool", answer: "language",
+        domains: {
+          gross: "Hops repeatedly on one foot, catches a large bounced ball, and goes down stairs alternating feet.",
+          fine: "Copies a cross (+) neatly, draws a 4-part person, and uses scissors to cut out shapes.",
+          language: "Uses only 2-word phrases (\"doggy run\"), cannot tell a simple story or name colors, and unfamiliar listeners understand less than half of what she says.",
+          social: "Plays cooperatively in pretend-house games with preschool friends and shares toys smoothly."
+        },
+        vignette: "A 4-year-old girl is brought for her 4-year well-child check. She hops repeatedly on one foot, catches a bounced ball, and descends stairs alternating feet. She copies a cross (+) neatly, draws a 4-part person, uses scissors, and plays cooperatively in pretend-house games with friends. However, she uses only 2-word phrases (\"doggy run\"), cannot tell a simple story or name colors, and unfamiliar listeners understand less than half of her speech.",
+        pearl: "By age 4, speech must be 100% intelligible to strangers (4/4 = 100%), with storytelling and 4+ word sentences. Speaking only 2-word phrases at age 4 is a major expressive language delay."
+      },
+      {
+        id: 34, ageLabel: "4 Years", ageMonths: 48, ageGroup: "preschool", answer: "normal",
+        domains: {
+          gross: "Hops on one foot several times, catches a bounced ball, and walks down stairs alternating feet.",
+          fine: "Copies a cross (+), draws a 4-part person (head, body, legs, arms), and cuts paper with child scissors.",
+          language: "Tells an animated story about the zoo in 5-word sentences that is 100% intelligible to the physician.",
+          social: "Prefers cooperative play with preschool classmates and happily tells the doctor about his imaginary friend \"Bobo.\""
+        },
+        vignette: "A 4-year-old boy comes in for his routine 4-year checkup. He hops on one foot several times, catches a bounced ball, and walks down stairs alternating feet. He copies a cross (+), draws a 4-part person, and cuts paper with child scissors. He tells an animated story about the zoo in 5-word sentences that is 100% intelligible, prefers cooperative play with classmates, and happily describes his imaginary friend \"Bobo.\"",
+        pearl: "Imaginary friends at age 4 are a normal hallmark of healthy cognitive/social development — never confuse them with psychosis or social delay!"
+      },
+      {
+        id: 35, ageLabel: "5 Years", ageMonths: 60, ageGroup: "preschool", answer: "fine",
+        domains: {
+          gross: "Skips smoothly down the hallway alternating feet, performs a somersault, and balances on one foot for over 10 seconds.",
+          fine: "Unable to copy a triangle, square, or cross, cannot write any letters of own name, and draws only a crude circle rather than a multi-part person.",
+          language: "Speaks fluently in complete 6-word sentences (100% intelligible), counts to 15, and explains what \"yesterday\" and \"tomorrow\" mean.",
+          social: "Has a close group of kindergarten friends, follows rules in board games, and distinguishes fantasy from reality."
+        },
+        vignette: "A 5-year-old boy presents for his pre-kindergarten physical. He skips smoothly down the hallway, performs a somersault, and balances on one foot for over 10 seconds. He speaks fluently in 6-word sentences (100% intelligible), counts to 15, has a close group of friends, follows board game rules, and distinguishes fantasy from reality. However, he is unable to copy a triangle, square, or cross, cannot write any letters of his name, and draws only a crude circle instead of a multi-part person.",
+        pearl: "By age 5, children should copy a triangle, draw a 6-part person, and print some letters/their name. Lagging back at circle-only drawing warrants occupational therapy & school readiness evaluation."
+      },
+      {
+        id: 36, ageLabel: "5 Years", ageMonths: 60, ageGroup: "preschool", answer: "normal",
+        domains: {
+          gross: "Skips across the clinic corridor, balances on one foot for 12 seconds, and walks heel-to-toe along a floor tile line.",
+          fine: "Copies a triangle accurately, draws a detailed 6-part person with clothing, and prints her first name neatly.",
+          language: "Speaks fluently in complex sentences, counts to 20, defines simple words, and is 100% intelligible.",
+          social: "Enjoys a group of friends at kindergarten, abides by rules in tag and board games, and clearly separates real events from cartoons."
+        },
+        vignette: "A 5-year-old girl comes in for her 5-year well-child exam. She skips across the corridor, balances on one foot for 12 seconds, and walks heel-to-toe along a floor line. She copies a triangle accurately, draws a detailed 6-part person with clothing, and prints her first name neatly. She speaks fluently in complex sentences (100% intelligible), counts to 20, enjoys a group of kindergarten friends, follows game rules, and separates real events from cartoons.",
+        pearl: "Age 5 mastery check: Skips (gross), Triangle & 6-part person (fine), Fluent sentences & counts to 10+ (language), Rule-based group games & friends (social)."
+      }
+    ];
+
+    /* =========================================================================
+       3. APPLICATION STATE
+       ========================================================================= */
+    const state = {
+      ageFilter: "all_random",
+      format: "structured",       // 'structured' | 'vignette'
+      feedbackMode: "tutor",      // 'tutor' | 'exam'
+      blockLength: "15",          // '10' | '15' | '20' | 'all'
+
+      cases: [],
+      currentIdx: 0,
+      selections: {},             // { [caseId]: 'gross' | 'fine' | 'language' | 'social' | 'normal' }
+      graded: {},                 // { [caseId]: boolean }
+      struck: {},                 // { [caseId]: Set<optionKey> }
+      examSubmitted: false,
+
+      timerSeconds: 0,
+      timerInterval: null,
+      timerStarted: false,
+      streak: 0
+    };
+
+    /* =========================================================================
+       4. DOM REFERENCES
+       ========================================================================= */
+    const els = {
+      timerDisplay: document.getElementById("timerDisplay"),
+      accuracyDisplay: document.getElementById("accuracyDisplay"),
+      streakDisplay: document.getElementById("streakDisplay"),
+      refTableBtn: document.getElementById("refTableBtn"),
+      reportBtn: document.getElementById("reportBtn"),
+      restartBtn: document.getElementById("restartBtn"),
+
+      ageFilter: document.getElementById("ageFilter"),
+      formatFilter: document.getElementById("formatFilter"),
+      feedbackFilter: document.getElementById("feedbackFilter"),
+      blockLengthFilter: document.getElementById("blockLengthFilter"),
+
+      qBadge: document.getElementById("qBadge"),
+      visitTitle: document.getElementById("visitTitle"),
+      prevBtn: document.getElementById("prevBtn"),
+      nextBtn: document.getElementById("nextBtn"),
+      answeredCount: document.getElementById("answeredCount"),
+      progressFill: document.getElementById("progressFill"),
+      qPillsRow: document.getElementById("qPillsRow"),
+
+      ageBadge: document.getElementById("ageBadge"),
+      ageCatPill: document.getElementById("ageCatPill"),
+      quickFormatToggle: document.getElementById("quickFormatToggle"),
+      casePresentation: document.getElementById("casePresentation"),
+      optionsStack: document.getElementById("optionsStack"),
+
+      examConfirmBar: document.getElementById("examConfirmBar"),
+      examConfirmText: document.getElementById("examConfirmText"),
+      cancelGradeBtn: document.getElementById("cancelGradeBtn"),
+      confirmGradeBtn: document.getElementById("confirmGradeBtn"),
+
+      submitBtn: document.getElementById("submitBtn"),
+      finishBlockBtn: document.getElementById("finishBlockBtn"),
+      advanceBtn: document.getElementById("advanceBtn"),
+
+      auditSection: document.getElementById("auditSection"),
+      verdictBar: document.getElementById("verdictBar"),
+      expectedColHeader: document.getElementById("expectedColHeader"),
+      auditTableBody: document.getElementById("auditTableBody"),
+      pearlText: document.getElementById("pearlText"),
+
+      refModal: document.getElementById("refModal"),
+      closeRefModalBtn: document.getElementById("closeRefModalBtn"),
+      doneRefModalBtn: document.getElementById("doneRefModalBtn"),
+      refTableBody: document.getElementById("refTableBody"),
+
+      summaryModal: document.getElementById("summaryModal"),
+      closeSummaryModalBtn: document.getElementById("closeSummaryModalBtn"),
+      doneSummaryBtn: document.getElementById("doneSummaryBtn"),
+      kpiAccuracy: document.getElementById("kpiAccuracy"),
+      kpiTime: document.getElementById("kpiTime"),
+      kpiCounts: document.getElementById("kpiCounts"),
+      answerBreakdownList: document.getElementById("answerBreakdownList"),
+      ageBreakdownList: document.getElementById("ageBreakdownList"),
+      drillMissedBtn: document.getElementById("drillMissedBtn"),
+      newBlockBtn: document.getElementById("newBlockBtn")
+    };
+
+    /* =========================================================================
+       5. UTILITIES
+       ========================================================================= */
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function startTimerIfNeeded() {
+      if (state.timerStarted) return;
+      state.timerStarted = true;
+      state.timerInterval = setInterval(() => {
+        state.timerSeconds++;
+        els.timerDisplay.textContent = formatTime(state.timerSeconds);
+      }, 1000);
+    }
+
+    function resetTimer() {
+      if (state.timerInterval) clearInterval(state.timerInterval);
+      state.timerSeconds = 0;
+      state.timerStarted = false;
+      els.timerDisplay.textContent = "00:00";
+    }
+
+    function getOptionLabel(key) {
+      const found = OPTIONS_META.find((o) => o.key === key);
+      return found ? found.label : key;
+    }
+
+    function computeStats() {
+      let gradedCount = 0;
+      let correctCount = 0;
+      const missedCases = [];
+      const byAnswer = {};
+      const byAge = {};
+
+      state.cases.forEach((c) => {
+        if (!state.graded[c.id]) return;
+        gradedCount++;
+        const isCorrect = state.selections[c.id] === c.answer;
+        if (isCorrect) correctCount++;
+        else missedCases.push(c);
+
+        if (!byAnswer[c.answer]) byAnswer[c.answer] = { correct: 0, total: 0 };
+        byAnswer[c.answer].total++;
+        if (isCorrect) byAnswer[c.answer].correct++;
+
+        if (!byAge[c.ageGroup]) byAge[c.ageGroup] = { correct: 0, total: 0 };
+        byAge[c.ageGroup].total++;
+        if (isCorrect) byAge[c.ageGroup].correct++;
+      });
+
+      return { gradedCount, correctCount, missedCases, byAnswer, byAge };
+    }
+
+    function updateTopStats() {
+      const { gradedCount, correctCount } = computeStats();
+      if (gradedCount === 0) {
+        els.accuracyDisplay.textContent = "--%";
+        els.reportBtn.style.display = "none";
+      } else {
+        const pct = Math.round((correctCount / gradedCount) * 100);
+        els.accuracyDisplay.textContent = `${pct}%`;
+        els.reportBtn.style.display = "inline-flex";
+      }
+      els.streakDisplay.textContent = state.streak;
+    }
+
+    /* =========================================================================
+       6. SESSION INITIALIZATION
+       ========================================================================= */
+    function buildBlock(customCases = null) {
+      let pool;
+      if (customCases) {
+        pool = shuffleArray(customCases);
+      } else {
+        if (state.ageFilter === "all_random") {
+          pool = shuffleArray(CASE_BANK);
+        } else if (state.ageFilter === "chronological") {
+          pool = [...CASE_BANK].sort((a, b) => a.ageMonths - b.ageMonths || a.id - b.id);
+        } else {
+          pool = shuffleArray(CASE_BANK.filter((c) => c.ageGroup === state.ageFilter));
+        }
+
+        if (state.blockLength !== "all") {
+          const limit = Number(state.blockLength);
+          pool = pool.slice(0, Math.min(limit, pool.length));
+        }
+      }
+
+      state.cases = pool;
+      state.currentIdx = 0;
+      state.selections = {};
+      state.graded = {};
+      state.struck = {};
+      state.examSubmitted = false;
+      state.streak = 0;
+      resetTimer();
+      els.examConfirmBar.classList.remove("is-visible");
+      updateTopStats();
+      render();
+    }
+
+    /* =========================================================================
+       7. RENDERING
+       ========================================================================= */
+    function render() {
+      const c = state.cases[state.currentIdx];
+      if (!c) return;
+
+      const total = state.cases.length;
+      const isGraded = Boolean(state.graded[c.id]);
+      const selectedKey = state.selections[c.id] || null;
+      const answeredTotal = Object.keys(state.selections).length;
+
+      // Progress Header
+      els.qBadge.textContent = `QUESTION ${state.currentIdx + 1} OF ${total}`;
+      els.visitTitle.textContent = `${c.ageLabel} Well-Child Visit`;
+      els.prevBtn.disabled = state.currentIdx === 0;
+      els.nextBtn.disabled = state.currentIdx === total - 1;
+      els.answeredCount.textContent = `${answeredTotal}/${total}`;
+      els.progressFill.style.width = `${Math.round(((state.currentIdx + 1) / total) * 100)}%`;
+
+      // Question Number Pills
+      els.qPillsRow.innerHTML = "";
+      state.cases.forEach((item, idx) => {
+        const pill = document.createElement("button");
+        pill.type = "button";
+        pill.className = "q-num-pill";
+        pill.textContent = idx + 1;
+        if (idx === state.currentIdx) pill.classList.add("is-active");
+
+        if (state.graded[item.id]) {
+          if (state.selections[item.id] === item.answer) pill.classList.add("is-correct");
+          else pill.classList.add("is-incorrect");
+        } else if (state.selections[item.id]) {
+          pill.classList.add("is-answered");
+        }
+
+        pill.addEventListener("click", () => goToQuestion(idx));
+        els.qPillsRow.appendChild(pill);
+      });
+
+      // Clinical Chart Banner
+      els.ageBadge.innerHTML = `
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+        Age: ${c.ageLabel}
+      `;
+      els.ageCatPill.textContent = AGE_GROUP_LABELS[c.ageGroup];
+      els.quickFormatToggle.textContent =
+        state.format === "structured" ? "Switch to Clinical Paragraph" : "Switch to Structured Card";
+
+      // Case Presentation Area
+      if (state.format === "structured") {
+        els.casePresentation.innerHTML = `
+          <div class="domains-grid">
+            <div class="domain-box">
+              <div class="domain-box-head">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="m7 21 3-6 2-4 3 4 2 6"/><path d="m6 11 4-2 4 2 4-2"/></svg>
+                Gross Motor
+              </div>
+              <div class="domain-box-text">${c.domains.gross}</div>
+            </div>
+            <div class="domain-box">
+              <div class="domain-box-head">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.8-5.9-2.4L3.3 16a2 2 0 0 1 2.8-2.8L8 15"/></svg>
+                Fine Motor
+              </div>
+              <div class="domain-box-text">${c.domains.fine}</div>
+            </div>
+            <div class="domain-box">
+              <div class="domain-box-head">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                Language
+              </div>
+              <div class="domain-box-text">${c.domains.language}</div>
+            </div>
+            <div class="domain-box">
+              <div class="domain-box-head">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                Social / Cognitive
+              </div>
+              <div class="domain-box-text">${c.domains.social}</div>
+            </div>
+          </div>
+        `;
+      } else {
+        els.casePresentation.innerHTML = `<div class="vignette-box">${c.vignette}</div>`;
+      }
+
+      // Render 5 MCQ Options
+      const struckSet = state.struck[c.id] || new Set();
+      els.optionsStack.innerHTML = "";
+      OPTIONS_META.forEach((opt) => {
+        const row = document.createElement("div");
+        row.className = "option-row";
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-btn";
+        btn.disabled = isGraded;
+
+        const isSelected = selectedKey === opt.key;
+        const isStruck = struckSet.has(opt.key);
+
+        if (isStruck && !isGraded) btn.classList.add("is-struck");
+
+        let statusTag = "";
+        if (isGraded) {
+          if (opt.key === c.answer) {
+            btn.classList.add("is-correct");
+            statusTag = `<span class="opt-status-tag" style="background:#D1FAE5;color:#065F46;">✓ Correct</span>`;
+          } else if (isSelected && opt.key !== c.answer) {
+            btn.classList.add("is-incorrect");
+            statusTag = `<span class="opt-status-tag" style="background:#FEE2E2;color:#991B1B;">✗ Your Choice</span>`;
+          }
+        } else if (isSelected) {
+          btn.classList.add("is-selected");
+        }
+
+        btn.innerHTML = `
+          <span class="opt-key">${opt.letter}</span>
+          <span class="opt-label">${opt.label}</span>
+          ${statusTag}
+        `;
+
+        btn.addEventListener("click", () => selectOption(opt.key));
+        btn.addEventListener("dblclick", () => {
+          if (state.feedbackMode === "tutor" && !isGraded) {
+            selectOption(opt.key);
+            submitTutorAnswer();
+          }
+        });
+        btn.addEventListener("contextmenu", (e) => {
+          e.preventDefault();
+          if (!isGraded) toggleStrike(opt.key);
+        });
+
+        const strikeBtn = document.createElement("button");
+        strikeBtn.type = "button";
+        strikeBtn.className = `strike-btn ${isStruck ? "is-active" : ""}`;
+        strikeBtn.title = "Strike out option";
+        strikeBtn.setAttribute("aria-label", `Strike out ${opt.label}`);
+        strikeBtn.disabled = isGraded;
+        strikeBtn.innerHTML = `<span style="text-decoration:line-through;">S</span>`;
+        strikeBtn.addEventListener("click", () => toggleStrike(opt.key));
+
+        row.appendChild(btn);
+        row.appendChild(strikeBtn);
+        els.optionsStack.appendChild(row);
+      });
+
+      // Footer Buttons
+      const isLast = state.currentIdx === total - 1;
+      if (state.feedbackMode === "tutor") {
+        els.finishBlockBtn.style.display = "none";
+        if (!isGraded) {
+          els.submitBtn.style.display = "inline-flex";
+          els.submitBtn.disabled = !selectedKey;
+          els.advanceBtn.style.display = "none";
+        } else {
+          els.submitBtn.style.display = "none";
+          els.advanceBtn.style.display = "inline-flex";
+          els.advanceBtn.textContent = isLast ? "View Final Report" : "Next Question →";
+        }
+      } else {
+        // Exam Mode
+        els.submitBtn.style.display = "none";
+        if (!state.examSubmitted) {
+          els.finishBlockBtn.style.display = "inline-flex";
+          els.advanceBtn.style.display = isLast ? "none" : "inline-flex";
+          els.advanceBtn.textContent = "Next Question →";
+        } else {
+          els.finishBlockBtn.style.display = "none";
+          els.advanceBtn.style.display = "inline-flex";
+          els.advanceBtn.textContent = isLast ? "View Final Report" : "Next Question →";
+        }
+      }
+
+      // Post-Answer 4-Domain Audit & Pearl Panel
+      if (isGraded) {
+        renderAuditPanel(c, selectedKey);
+      } else {
+        els.auditSection.style.display = "none";
+      }
+    }
+
+    function renderAuditPanel(c, selectedKey) {
+      const isCorrect = selectedKey === c.answer;
+      els.auditSection.style.display = "flex";
+
+      els.verdictBar.className = `verdict-bar ${isCorrect ? "is-correct" : "is-incorrect"}`;
+      els.verdictBar.innerHTML = `
+        <span>${isCorrect ? "✓ Correct!" : "✗ Incorrect"} — Correct Answer: ${getOptionLabel(c.answer)}</span>
+        <span style="font-size:12px; opacity:0.85;">${c.ageLabel} Benchmark Audit</span>
+      `;
+
+      const expected = EXPECTED_BY_AGE[c.ageLabel];
+      els.expectedColHeader.textContent = `USMLE Expected at ${c.ageLabel}`;
+
+      const domainRows = [
+        { key: "gross",    label: "Gross Motor" },
+        { key: "fine",     label: "Fine Motor" },
+        { key: "language", label: "Language" },
+        { key: "social",   label: "Social / Cognitive" }
+      ];
+
+      els.auditTableBody.innerHTML = "";
+      domainRows.forEach((d) => {
+        const isLagging = c.answer === d.key;
+        const tr = document.createElement("tr");
+        if (isLagging) tr.className = "row-lagging";
+        tr.innerHTML = `
+          <td class="audit-domain-name">${d.label}</td>
+          <td>${c.domains[d.key]}</td>
+          <td>${expected ? expected[d.key] : ""}</td>
+          <td>
+            <span class="status-pill ${isLagging ? "lagging" : "on-track"}">
+              ${isLagging ? "⚠ Lagging" : "✓ On Track"}
+            </span>
+          </td>
+        `;
+        els.auditTableBody.appendChild(tr);
+      });
+
+      els.pearlText.textContent = c.pearl;
+    }
+
+    /* =========================================================================
+       8. INTERACTIONS
+       ========================================================================= */
+    function selectOption(optKey) {
+      const c = state.cases[state.currentIdx];
+      if (!c || state.graded[c.id]) return;
+
+      startTimerIfNeeded();
+      state.selections[c.id] = optKey;
+      // Unstrike if user selects it
+      if (state.struck[c.id]) state.struck[c.id].delete(optKey);
+      els.examConfirmBar.classList.remove("is-visible");
+      render();
+    }
+
+    function toggleStrike(optKey) {
+      const c = state.cases[state.currentIdx];
+      if (!c || state.graded[c.id]) return;
+      if (!state.struck[c.id]) state.struck[c.id] = new Set();
+      if (state.struck[c.id].has(optKey)) state.struck[c.id].delete(optKey);
+      else state.struck[c.id].add(optKey);
+      render();
+    }
+
+    function submitTutorAnswer() {
+      const c = state.cases[state.currentIdx];
+      if (!c || state.graded[c.id] || !state.selections[c.id]) return;
+
+      state.graded[c.id] = true;
+      if (state.selections[c.id] === c.answer) state.streak++;
+      else state.streak = 0;
+
+      updateTopStats();
+      render();
+    }
+
+    function requestGradeExamBlock() {
+      const unanswered = state.cases.filter((c) => !state.selections[c.id]).length;
+      if (unanswered > 0) {
+        els.examConfirmText.textContent = `You have ${unanswered} unanswered question${unanswered > 1 ? "s" : ""}. Grade the block anyway?`;
+        els.examConfirmBar.classList.add("is-visible");
+      } else {
+        gradeExamBlock();
+      }
+    }
+
+    function gradeExamBlock() {
+      els.examConfirmBar.classList.remove("is-visible");
+      state.examSubmitted = true;
+      let runningStreak = 0;
+      state.cases.forEach((c) => {
+        state.graded[c.id] = true;
+        if (state.selections[c.id] === c.answer) runningStreak++;
+        else runningStreak = 0;
+      });
+      state.streak = runningStreak;
+      updateTopStats();
+      render();
+      openSummaryModal();
+    }
+
+    function goToQuestion(idx) {
+      if (idx < 0 || idx >= state.cases.length) return;
+      state.currentIdx = idx;
+      els.examConfirmBar.classList.remove("is-visible");
+      render();
+    }
+
+    /* =========================================================================
+       9. MODALS (REFERENCE TABLE & MASTERY REPORT)
+       ========================================================================= */
+    function populateReferenceTable() {
+      els.refTableBody.innerHTML = "";
+      Object.entries(EXPECTED_BY_AGE).forEach(([age, row]) => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td class="ref-age-cell">${age}</td>
+          <td>${row.gross}</td>
+          <td>${row.fine}</td>
+          <td>${row.language}</td>
+          <td>${row.social}</td>
+        `;
+        els.refTableBody.appendChild(tr);
+      });
+    }
+
+    function renderBreakdown(container, obj, labelFn) {
+      container.innerHTML = "";
+      const entries = Object.entries(obj);
+      if (entries.length === 0) {
+        container.innerHTML = `<p style="font-size:12.5px;color:var(--text-muted);">No graded questions yet.</p>`;
+        return;
+      }
+      entries.forEach(([key, stat]) => {
+        const pct = Math.round((stat.correct / stat.total) * 100);
+        const row = document.createElement("div");
+        row.className = "breakdown-row";
+        row.innerHTML = `
+          <div class="breakdown-meta">
+            <span>${labelFn(key)}</span>
+            <span>${stat.correct}/${stat.total} (${pct}%)</span>
+          </div>
+          <div class="breakdown-bar-bg">
+            <div class="breakdown-bar-fill" style="width:${pct}%; background-color:${pct >= 75 ? 'var(--teal)' : 'var(--crimson)'};"></div>
+          </div>
+        `;
+        container.appendChild(row);
+      });
+    }
+
+    function openSummaryModal() {
+      const { gradedCount, correctCount, missedCases, byAnswer, byAge } = computeStats();
+      const pct = gradedCount === 0 ? 0 : Math.round((correctCount / gradedCount) * 100);
+      const missedCount = gradedCount - correctCount;
+
+      els.kpiAccuracy.textContent = gradedCount === 0 ? "--%" : `${pct}%`;
+      els.kpiTime.textContent = formatTime(state.timerSeconds);
+      els.kpiCounts.textContent = `${correctCount} / ${missedCount}`;
+
+      renderBreakdown(els.answerBreakdownList, byAnswer, (k) => getOptionLabel(k));
+      renderBreakdown(els.ageBreakdownList, byAge, (k) => AGE_GROUP_LABELS[k] || k);
+
+      if (missedCases.length > 0) {
+        els.drillMissedBtn.style.display = "inline-flex";
+        els.drillMissedBtn.textContent = `Drill Missed Cases Only (${missedCases.length})`;
+      } else {
+        els.drillMissedBtn.style.display = "none";
+      }
+
+      els.summaryModal.classList.add("is-open");
+    }
+
+    /* =========================================================================
+       10. EVENT LISTENERS & KEYBOARD SHORTCUTS
+       ========================================================================= */
+    els.ageFilter.addEventListener("change", (e) => {
+      state.ageFilter = e.target.value;
+      buildBlock();
+    });
+
+    els.formatFilter.addEventListener("change", (e) => {
+      state.format = e.target.value;
+      render();
+    });
+
+    els.quickFormatToggle.addEventListener("click", () => {
+      state.format = state.format === "structured" ? "vignette" : "structured";
+      els.formatFilter.value = state.format;
+      render();
+    });
+
+    els.feedbackFilter.addEventListener("change", (e) => {
+      state.feedbackMode = e.target.value;
+      buildBlock();
+    });
+
+    els.blockLengthFilter.addEventListener("change", (e) => {
+      state.blockLength = e.target.value;
+      buildBlock();
+    });
+
+    els.restartBtn.addEventListener("click", () => buildBlock());
+    els.prevBtn.addEventListener("click", () => goToQuestion(state.currentIdx - 1));
+    els.nextBtn.addEventListener("click", () => goToQuestion(state.currentIdx + 1));
+
+    els.submitBtn.addEventListener("click", () => submitTutorAnswer());
+    els.finishBlockBtn.addEventListener("click", () => requestGradeExamBlock());
+    els.cancelGradeBtn.addEventListener("click", () => els.examConfirmBar.classList.remove("is-visible"));
+    els.confirmGradeBtn.addEventListener("click", () => gradeExamBlock());
+
+    els.advanceBtn.addEventListener("click", () => {
+      if (state.currentIdx < state.cases.length - 1) {
+        goToQuestion(state.currentIdx + 1);
+      } else {
+        openSummaryModal();
+      }
+    });
+
+    // Reference Modal
+    els.refTableBtn.addEventListener("click", () => els.refModal.classList.add("is-open"));
+    els.closeRefModalBtn.addEventListener("click", () => els.refModal.classList.remove("is-open"));
+    els.doneRefModalBtn.addEventListener("click", () => els.refModal.classList.remove("is-open"));
+    els.refModal.addEventListener("click", (e) => {
+      if (e.target === els.refModal) els.refModal.classList.remove("is-open");
+    });
+
+    // Summary Modal
+    els.reportBtn.addEventListener("click", () => openSummaryModal());
+    els.closeSummaryModalBtn.addEventListener("click", () => els.summaryModal.classList.remove("is-open"));
+    els.doneSummaryBtn.addEventListener("click", () => els.summaryModal.classList.remove("is-open"));
+    els.summaryModal.addEventListener("click", (e) => {
+      if (e.target === els.summaryModal) els.summaryModal.classList.remove("is-open");
+    });
+
+    els.newBlockBtn.addEventListener("click", () => {
+      els.summaryModal.classList.remove("is-open");
+      buildBlock();
+    });
+
+    els.drillMissedBtn.addEventListener("click", () => {
+      const { missedCases } = computeStats();
+      els.summaryModal.classList.remove("is-open");
+      if (missedCases.length > 0) buildBlock(missedCases);
+    });
+
+    // Keyboard Shortcuts
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        els.refModal.classList.remove("is-open");
+        els.summaryModal.classList.remove("is-open");
+        els.examConfirmBar.classList.remove("is-visible");
+        return;
+      }
+
+      if (els.refModal.classList.contains("is-open") || els.summaryModal.classList.contains("is-open")) return;
+      if (["SELECT", "INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+
+      const c = state.cases[state.currentIdx];
+      if (!c) return;
+
+      if (e.key === "ArrowLeft") {
+        goToQuestion(state.currentIdx - 1);
+        return;
+      }
+      if (e.key === "ArrowRight") {
+        goToQuestion(state.currentIdx + 1);
+        return;
+      }
+
+      if (e.key === "Enter") {
+        if (state.feedbackMode === "tutor") {
+          if (!state.graded[c.id] && state.selections[c.id]) {
+            submitTutorAnswer();
+          } else if (state.graded[c.id]) {
+            els.advanceBtn.click();
+          }
+        } else if (state.examSubmitted) {
+          els.advanceBtn.click();
+        }
+        return;
+      }
+
+      const upper = e.key.toUpperCase();
+      const keyMap = { A: "gross", B: "fine", C: "language", D: "social", E: "normal", "1": "gross", "2": "fine", "3": "language", "4": "social", "5": "normal" };
+      if (keyMap[upper] && !state.graded[c.id]) {
+        selectOption(keyMap[upper]);
+      }
+    });
+
+    // Boot
+    populateReferenceTable();
+    buildBlock();
+  </script>
+</body>
+</html>
