@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>USMLE Step 1 | Pediatric Oncology — ACSOM</title>
+  <title>USMLE Step 1 | Pediatric Oncology — Pinpoint Trainer | ACSOM</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -30,7 +30,7 @@
       --radius-card: 12px;
       --radius-sm: 8px;
       --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
-      --shadow-hover: 0 4px 10px rgba(0, 0, 0, 0.06);
+      --shadow-hover: 0 4px 10px rgba(0, 0, 0, 0.07);
     }
 
     * {
@@ -90,8 +90,8 @@
     }
 
     .nav-back-btn:hover {
-      background-color: rgba(255, 255, 255, 0.2);
-      border-color: rgba(255, 255, 255, 0.7);
+      background-color: rgba(255, 255, 255, 0.22);
+      border-color: rgba(255, 255, 255, 0.75);
     }
 
     .nav-badge {
@@ -107,7 +107,7 @@
     }
 
     .nav-title {
-      font-size: 19px;
+      font-size: 18px;
       font-weight: 700;
       letter-spacing: -0.01em;
       color: #FFFFFF;
@@ -136,12 +136,12 @@
 
     /* ================= MAIN CONTAINER ================= */
     .main-container {
-      max-width: 1020px;
-      margin: 20px auto;
+      max-width: 1060px;
+      margin: 18px auto;
       padding: 0 16px 56px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
     .card {
@@ -170,6 +170,7 @@
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
       padding: 8px 14px;
+      font-family: inherit;
       font-size: 13px;
       font-weight: 600;
       text-decoration: none;
@@ -199,6 +200,7 @@
       border: 1px solid var(--crimson);
       border-radius: var(--radius-sm);
       padding: 8px 16px;
+      font-family: inherit;
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
@@ -273,18 +275,72 @@
       gap: 8px;
     }
 
+    /* ================= QUICK PINPOINT PRESET PILL BAR ================= */
+    .preset-card {
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .preset-label {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      white-space: nowrap;
+      margin-right: 2px;
+    }
+
+    .preset-pills {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .preset-pill {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-subtle);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .preset-pill:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+      background-color: var(--crimson-soft);
+    }
+
+    .preset-pill.is-active {
+      background-color: var(--crimson);
+      border-color: var(--crimson);
+      color: #FFFFFF;
+      box-shadow: 0 1px 3px rgba(198, 40, 40, 0.25);
+    }
+
     /* ================= SETTINGS / FILTER CARD ================= */
     .filter-card {
       padding: 14px 16px;
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: 1.2fr 1.1fr 2.2fr 1fr;
       gap: 14px;
+      align-items: end;
     }
 
     .filter-group {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
       min-width: 0;
     }
 
@@ -305,7 +361,7 @@
       border-radius: var(--radius-sm);
       padding: 8px 28px 8px 10px;
       font-family: inherit;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 500;
       color: var(--text-primary);
       cursor: pointer;
@@ -324,6 +380,35 @@
       outline: none;
       border-color: var(--crimson);
       box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.12);
+    }
+
+    .cat-pair-wrap {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 8px;
+      align-items: end;
+    }
+
+    .swap-btn {
+      height: 36px;
+      width: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-subtle);
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .swap-btn:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+      background-color: var(--crimson-soft);
     }
 
     /* ================= STAGE PROGRESS CARD ================= */
@@ -419,6 +504,73 @@
       font-weight: 700;
     }
 
+    /* 5-Step Horizontal Stepper */
+    .stepper-bar {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+
+    .step-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-subtle);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+    }
+
+    .step-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .step-pill.is-active {
+      border-color: var(--crimson);
+      background-color: var(--crimson-soft);
+      color: var(--crimson);
+      font-weight: 700;
+    }
+
+    .step-pill.is-done {
+      border-color: var(--teal-border);
+      background-color: var(--teal-soft);
+      color: #065F46;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 800;
+      background-color: var(--border);
+      color: var(--text-secondary);
+      flex-shrink: 0;
+    }
+
+    .step-pill.is-active .step-num {
+      background-color: var(--crimson);
+      color: #FFFFFF;
+    }
+
+    .step-pill.is-done .step-num {
+      background-color: var(--teal);
+      color: #FFFFFF;
+    }
+
     .progress-track {
       width: 100%;
       height: 7px;
@@ -448,10 +600,27 @@
       gap: 18px;
     }
 
+    .board-stage-area {
+      position: relative;
+    }
+
+    #connections-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 5;
+      overflow: visible;
+    }
+
     .board-grid {
+      position: relative;
+      z-index: 10;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 20px;
+      gap: 44px;
       align-items: start;
     }
 
@@ -494,18 +663,19 @@
       gap: 10px;
     }
 
-    /* Interactive Match Card */
+    /* Pinpoint Interactive Match Card */
     .match-item {
       position: relative;
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       gap: 12px;
       width: 100%;
+      min-height: 58px;
       text-align: left;
       background-color: #FFFFFF;
       border: 1.5px solid var(--border);
       border-radius: 10px;
-      padding: 13px 14px;
+      padding: 12px 14px;
       font-family: inherit;
       cursor: pointer;
       transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
@@ -523,8 +693,8 @@
 
     .item-key-badge {
       flex-shrink: 0;
-      width: 24px;
-      height: 24px;
+      width: 26px;
+      height: 26px;
       border-radius: 6px;
       border: 1px solid var(--border-strong);
       background-color: var(--bg-subtle);
@@ -534,7 +704,6 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-top: 1px;
     }
 
     .item-body {
@@ -542,19 +711,19 @@
       min-width: 0;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
     }
 
-    .item-text-presentation {
-      font-size: 13.5px;
-      line-height: 1.48;
-      color: var(--text-secondary);
-      font-weight: 400;
+    .item-text-pinpoint {
+      font-size: 14px;
+      line-height: 1.38;
+      color: var(--text-primary);
+      font-weight: 600;
     }
 
     .item-text-diagnosis {
       font-size: 14.5px;
-      line-height: 1.4;
+      line-height: 1.35;
       color: var(--text-primary);
       font-weight: 700;
     }
@@ -572,7 +741,7 @@
       color: #FFFFFF;
     }
 
-    /* Paired Badge (Exam Style) */
+    /* Paired Badge */
     .pair-tag {
       display: inline-flex;
       align-items: center;
@@ -585,7 +754,6 @@
       letter-spacing: 0.02em;
     }
 
-    /* 6 Harmonious Pair Colors */
     .pair-c0 { border-color: #3B82F6; background-color: #EFF6FF; }
     .pair-c0 .pair-tag { background-color: #DBEAFE; color: #1D4ED8; }
     .pair-c1 { border-color: #6366F1; background-color: #EEF2FF; }
@@ -634,7 +802,7 @@
       align-items: center;
       gap: 4px;
       align-self: flex-start;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       padding: 2px 8px;
       border-radius: 6px;
@@ -650,7 +818,6 @@
       color: #991B1B;
     }
 
-    /* Shake animation for Study Mode wrong match */
     @keyframes shake {
       0%, 100% { transform: translateX(0); }
       20% { transform: translateX(-5px); }
@@ -697,8 +864,8 @@
       color: var(--text-primary);
     }
 
-    /* ================= HIGH-YIELD PEARL REVIEW PANEL ================= */
-    .pearls-section {
+    /* ================= HIGH-YIELD PINPOINT MATRIX REVIEW ================= */
+    .matrix-section {
       margin-top: 6px;
       padding-top: 18px;
       border-top: 2px dashed var(--border);
@@ -707,32 +874,24 @@
       gap: 14px;
     }
 
-    .pearls-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .pearls-title {
+    .matrix-title {
       display: flex;
       align-items: center;
       gap: 8px;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 800;
       color: var(--crimson);
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
 
-    .pearls-grid {
-      display: grid;
-      grid-template-columns: 1fr;
+    .matrix-list {
+      display: flex;
+      flex-direction: column;
       gap: 12px;
     }
 
-    .pearl-card {
+    .matrix-card {
       background-color: var(--bg-subtle);
       border: 1px solid var(--border);
       border-left: 4px solid var(--crimson);
@@ -743,11 +902,11 @@
       gap: 10px;
     }
 
-    .pearl-card.pearl-correct {
+    .matrix-card.is-correct {
       border-left-color: var(--teal);
     }
 
-    .pearl-card-head {
+    .matrix-card-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -755,13 +914,20 @@
       flex-wrap: wrap;
     }
 
-    .pearl-dx {
+    .matrix-dx-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .matrix-dx {
       font-size: 15px;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--text-primary);
     }
 
-    .pearl-subtopic {
+    .matrix-subtopic {
       font-size: 11px;
       font-weight: 600;
       color: var(--text-muted);
@@ -771,26 +937,48 @@
       border-radius: 999px;
     }
 
-    .pearl-tags-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px 14px;
+    .matrix-matched-line {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 7px 10px;
     }
 
-    .pearl-field {
-      font-size: 12.5px;
-      line-height: 1.45;
+    .matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .matrix-cell {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 10px;
+      font-size: 12px;
+      line-height: 1.4;
       color: var(--text-secondary);
     }
 
-    .pearl-field-label {
-      display: inline-block;
-      font-size: 10.5px;
+    .matrix-cell-label {
+      display: block;
+      font-size: 10px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--crimson);
-      margin-right: 4px;
+      margin-bottom: 2px;
+    }
+
+    .matrix-cell.pearl-cell {
+      background-color: #FFFBEB;
+      border-color: #FDE68A;
+    }
+
+    .matrix-cell.pearl-cell .matrix-cell-label {
+      color: #B45309;
     }
 
     /* ================= SUMMARY MODAL ================= */
@@ -813,11 +1001,11 @@
     .modal-box {
       background-color: #FFFFFF;
       border-radius: 14px;
-      max-width: 620px;
+      max-width: 680px;
       width: 100%;
       max-height: 90vh;
       overflow-y: auto;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.22);
       display: flex;
       flex-direction: column;
     }
@@ -825,7 +1013,7 @@
     .modal-header {
       background-color: var(--crimson);
       color: #FFFFFF;
-      padding: 18px 22px;
+      padding: 16px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -837,7 +1025,7 @@
     }
 
     .modal-close {
-      background: rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.16);
       border: none;
       color: #FFFFFF;
       width: 30px;
@@ -851,14 +1039,14 @@
     }
 
     .modal-close:hover {
-      background: rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.28);
     }
 
     .modal-body {
       padding: 20px 22px;
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 20px;
     }
 
     .summary-kpis {
@@ -894,6 +1082,21 @@
       margin-top: 2px;
     }
 
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .breakdown-heading {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
     .breakdown-list {
       display: flex;
       flex-direction: column;
@@ -909,9 +1112,10 @@
     .breakdown-meta {
       display: flex;
       justify-content: space-between;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--text-secondary);
+      gap: 8px;
     }
 
     .breakdown-bar-bg {
@@ -923,7 +1127,6 @@
 
     .breakdown-bar-fill {
       height: 100%;
-      background-color: var(--teal);
       border-radius: 999px;
     }
 
@@ -938,16 +1141,16 @@
     }
 
     /* ================= RESPONSIVE ================= */
-    @media (max-width: 900px) {
+    @media (max-width: 960px) {
       .filter-card {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr 1fr;
       }
-      .pearl-tags-grid {
-        grid-template-columns: 1fr;
+      .matrix-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
     }
 
-    @media (max-width: 720px) {
+    @media (max-width: 767px) {
       .top-navbar-inner {
         padding: 10px 14px;
       }
@@ -956,8 +1159,18 @@
       }
       .board-grid {
         grid-template-columns: 1fr;
+        gap: 18px;
       }
       .filter-card {
+        grid-template-columns: 1fr;
+      }
+      .stepper-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .matrix-grid {
+        grid-template-columns: 1fr;
+      }
+      .breakdown-grid {
         grid-template-columns: 1fr;
       }
       .action-strip {
@@ -987,7 +1200,7 @@
           Back to ACSOM
         </a>
         <span class="nav-badge">USMLE STEP 1</span>
-        <span class="nav-title">Pediatric Oncology</span>
+        <span class="nav-title">Pediatric Oncology — Pinpoint Trainer</span>
       </div>
       <div class="nav-brand">
         <div class="nav-brand-line1">AMERICAN CANADIAN</div>
@@ -1019,14 +1232,14 @@
         <div class="stat-divider"></div>
         <div class="stat-item">
           <span>Keys:</span>
-          <kbd id="keysLeftChip" class="kbd-chip">1–4</kbd>
+          <kbd id="keysLeftChip" class="kbd-chip">1–5</kbd>
           <span>&amp;</span>
-          <kbd id="keysRightChip" class="kbd-chip">A–D</kbd>
+          <kbd id="keysRightChip" class="kbd-chip">A–E</kbd>
         </div>
       </div>
 
       <div class="action-right-group">
-        <button id="reportBtn" class="btn-white" type="button" style="display: none;">
+        <button id="reportBtn" class="btn-white" type="button">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
           Session Report
         </button>
@@ -1037,33 +1250,69 @@
       </div>
     </section>
 
-    <!-- 2. SETTINGS / FILTER CARD -->
+    <!-- 2. QUICK PINPOINT PRESET PILL BAR -->
+    <section class="card preset-card" aria-label="Quick Pinpoint Presets">
+      <span class="preset-label">Quick Presets:</span>
+      <div class="preset-pills" id="presetPills">
+        <button type="button" class="preset-pill is-active" data-preset="progressive_5">5-Stage Mastery (Progressive)</button>
+        <button type="button" class="preset-pill" data-preset="gen_dx">Genetics ↔ Diagnosis</button>
+        <button type="button" class="preset-pill" data-preset="ihc_dx">IHC / Flow ↔ Diagnosis</button>
+        <button type="button" class="preset-pill" data-preset="gen_ihc">Genetics ↔ IHC / Flow</button>
+        <button type="button" class="preset-pill" data-preset="hist_img">Histology ↔ Imaging</button>
+        <button type="button" class="preset-pill" data-preset="tx_dx">Treatment ↔ Diagnosis</button>
+      </div>
+    </section>
+
+    <!-- 3. SETTINGS / FILTER CARD -->
     <section class="card filter-card" aria-label="Trainer Settings">
       <div class="filter-group">
-        <label class="filter-label" for="subtopicFilter">SUBTOPIC FILTER</label>
-        <select id="subtopicFilter" class="filter-select">
-          <option value="all_structured">All Subtopics (Structured Stages)</option>
-          <option value="all_random">All Subtopics (Randomized)</option>
-          <option value="Pediatric Leukemias (ALL & AML)">Pediatric Leukemias (ALL &amp; AML)</option>
-          <option value="Pediatric Lymphomas (HL & NHL)">Pediatric Lymphomas (HL &amp; NHL)</option>
-          <option value="Abdominal: Neuroblastoma & Wilms">Abdominal: Neuroblastoma &amp; Wilms</option>
-          <option value="Abdominal: Endocrine, Liver & Germ Cell">Abdominal: Endocrine, Liver &amp; Germ Cell</option>
-          <option value="CNS Tumors: Posterior Fossa">CNS Tumors: Posterior Fossa</option>
-          <option value="CNS Tumors: Supratentorial & Syndromic">CNS Tumors: Supratentorial &amp; Syndromic</option>
-          <option value="Pediatric Bone Tumors">Pediatric Bone Tumors</option>
-          <option value="Eye, Soft Tissue & Histiocytosis">Eye, Soft Tissue &amp; Histiocytosis</option>
-          <option value="Hereditary Cancer Syndromes">Hereditary Cancer Syndromes</option>
-          <option value="Oncologic Emergencies & Chemo Toxicity">Oncologic Emergencies &amp; Chemo Toxicity</option>
-          <option value="Targeted Therapies & Late Effects">Targeted Therapies &amp; Late Effects</option>
+        <label class="filter-label" for="scopeFilter">SUBCLASS / SCOPE</label>
+        <select id="scopeFilter" class="filter-select">
+          <option value="random_5">All Random (5 Conditions)</option>
+          <option value="random_6">All Random (6 Conditions — Challenge)</option>
+          <option value="Leukemias (ALL & AML)">Leukemias (ALL &amp; AML) (4)</option>
+          <option value="Lymphomas & Histiocytosis">Lymphomas &amp; Histiocytosis (4)</option>
+          <option value="Abdominal & Endocrine Tumors">Abdominal &amp; Endocrine Tumors (4)</option>
+          <option value="Pediatric CNS Tumors">Pediatric CNS Tumors (6)</option>
+          <option value="Pediatric Bone Tumors">Pediatric Bone Tumors (4)</option>
+          <option value="Eye, Soft Tissue & Germ Cell">Eye, Soft Tissue &amp; Germ Cell (4)</option>
+          <option value="Hereditary Cancer Syndromes">Hereditary Cancer Syndromes (6)</option>
+          <option value="marathon_32">All 32 Conditions (Multi-Stage Marathon)</option>
         </select>
       </div>
 
       <div class="filter-group">
-        <label class="filter-label" for="directionFilter">DRILL DIRECTION</label>
-        <select id="directionFilter" class="filter-select">
-          <option value="pres_to_dx">Presentation / Buzzwords → Diagnosis / Treatment</option>
-          <option value="dx_to_pres">Diagnosis / Treatment → Presentation / Buzzwords</option>
+        <label class="filter-label" for="drillModeFilter">DRILL MODE</label>
+        <select id="drillModeFilter" class="filter-select">
+          <option value="progressive">5-Stage Progressive (Same Cohort)</option>
+          <option value="custom">Custom Cross-Match (Any 2 Categories)</option>
         </select>
+      </div>
+
+      <div class="cat-pair-wrap">
+        <div class="filter-group">
+          <label class="filter-label" for="leftCatFilter">LEFT COLUMN</label>
+          <select id="leftCatFilter" class="filter-select">
+            <option value="genetics">Genetics / Translocations</option>
+            <option value="markers">IHC / Flow / Lab Markers</option>
+            <option value="histology">Histology / Buzzwords</option>
+            <option value="imaging">Imaging / Classic Sign</option>
+            <option value="treatment">Treatment &amp; Key Rule</option>
+            <option value="diagnosis">Condition / Diagnosis</option>
+          </select>
+        </div>
+        <button id="swapColsBtn" class="swap-btn" type="button" title="Swap Left & Right Columns" aria-label="Swap Left and Right Columns">⇄</button>
+        <div class="filter-group">
+          <label class="filter-label" for="rightCatFilter">RIGHT COLUMN</label>
+          <select id="rightCatFilter" class="filter-select">
+            <option value="diagnosis">Condition / Diagnosis</option>
+            <option value="genetics">Genetics / Translocations</option>
+            <option value="markers">IHC / Flow / Lab Markers</option>
+            <option value="histology">Histology / Buzzwords</option>
+            <option value="imaging">Imaging / Classic Sign</option>
+            <option value="treatment">Treatment &amp; Key Rule</option>
+          </select>
+        </div>
       </div>
 
       <div class="filter-group">
@@ -1073,97 +1322,93 @@
           <option value="study">Instant Feedback (Study Mode)</option>
         </select>
       </div>
-
-      <div class="filter-group">
-        <label class="filter-label" for="itemsPerStageFilter">ITEMS PER STAGE</label>
-        <select id="itemsPerStageFilter" class="filter-select">
-          <option value="4">4 Items per Stage (Standard)</option>
-          <option value="5">5 Items per Stage</option>
-          <option value="6">6 Items per Stage (Challenge)</option>
-        </select>
-      </div>
     </section>
 
-    <!-- 3. STAGE PROGRESS CARD -->
+    <!-- 4. STAGE PROGRESS CARD -->
     <section class="card stage-card" aria-label="Stage Progress">
       <div class="stage-top">
         <div class="stage-title-group">
-          <span id="stagePill" class="stage-pill">STAGE 1 OF 11</span>
-          <h1 id="stageTitle" class="stage-title">Stage 1: Pediatric Leukemias (ALL &amp; AML)</h1>
+          <span id="stagePill" class="stage-pill">STAGE 1 OF 5</span>
+          <h1 id="stageTitle" class="stage-title">Stage 1: Genetics &amp; Translocations → Diagnosis</h1>
         </div>
         <div class="stage-controls">
           <div class="segmented-nav">
             <button id="prevStageBtn" class="segmented-btn" type="button">← Prev</button>
             <button id="nextStageBtn" class="segmented-btn" type="button">Next →</button>
           </div>
-          <span class="stage-total-items">Total Items: <strong id="stageItemCount">4</strong></span>
+          <span class="stage-total-items">Total Items: <strong id="stageItemCount">5</strong></span>
         </div>
       </div>
 
+      <!-- 5-Step Horizontal Stepper (visible in 5-Stage Progressive Mode) -->
+      <div id="stepperBar" class="stepper-bar"></div>
+
       <div class="progress-track">
-        <div id="progressFill" class="progress-fill" style="width: 9%;"></div>
+        <div id="progressFill" class="progress-fill" style="width: 20%;"></div>
       </div>
 
       <p id="stageHelperText" class="stage-helper">
-        Match each clinical presentation &amp; buzzword on the left to its correct diagnosis or treatment on the right.
+        Match each pinpoint genetic aberration on the left to its correct diagnosis on the right.
       </p>
     </section>
 
-    <!-- 4. MAIN MATCHING BOARD CARD -->
+    <!-- 5. MAIN MATCHING BOARD CARD -->
     <section class="card board-card" aria-label="Matching Board">
-      <div class="board-grid">
-        <!-- Left Column -->
-        <div class="column-wrap">
-          <div class="column-header">
-            <div class="column-header-left">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
-              <span id="leftColTitle">CLINICAL PRESENTATIONS &amp; BUZZWORDS</span>
-            </div>
-            <span class="column-header-hint">(tap to select)</span>
-          </div>
-          <div id="leftColumn" class="items-stack"></div>
-        </div>
+      <div class="board-stage-area" id="boardStageArea">
+        <svg id="connections-svg" aria-hidden="true"></svg>
 
-        <!-- Right Column -->
-        <div class="column-wrap">
-          <div class="column-header">
-            <div class="column-header-left">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
-              <span id="rightColTitle">DIAGNOSIS &amp; TREATMENT</span>
+        <div class="board-grid">
+          <!-- Left Column -->
+          <div class="column-wrap">
+            <div class="column-header">
+              <div class="column-header-left">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                <span id="leftColTitle">GENETICS / TRANSLOCATIONS</span>
+              </div>
+              <span class="column-header-hint">(tap / keys 1–6)</span>
             </div>
-            <span class="column-header-hint">(tap to match)</span>
+            <div id="leftColumn" class="items-stack"></div>
           </div>
-          <div id="rightColumn" class="items-stack"></div>
+
+          <!-- Right Column -->
+          <div class="column-wrap">
+            <div class="column-header">
+              <div class="column-header-left">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+                <span id="rightColTitle">CONDITION / DIAGNOSIS</span>
+              </div>
+              <span class="column-header-hint">(tap / keys A–F)</span>
+            </div>
+            <div id="rightColumn" class="items-stack"></div>
+          </div>
         </div>
       </div>
 
       <!-- Board Footer Controls -->
-      <div id="boardFooter" class="board-footer">
+      <div class="board-footer">
         <div class="board-footer-left">
           <button id="clearStageBtn" class="btn-white" type="button">Clear Stage</button>
           <span id="stageScorePill" class="stage-score-pill" style="display: none;"></span>
         </div>
         <div class="board-footer-right">
           <button id="retryStageBtn" class="btn-white" type="button" style="display: none;">Retry Stage</button>
-          <button id="submitStageBtn" class="btn-crimson" type="button">Submit Stage (0/4 Matched)</button>
+          <button id="submitStageBtn" class="btn-crimson" type="button">Submit &amp; Review (0/5 Matched)</button>
           <button id="advanceStageBtn" class="btn-crimson" type="button" style="display: none;">Next Stage →</button>
         </div>
       </div>
 
-      <!-- High-Yield USMLE Step 1 Clinical Pearl Review Panel -->
-      <div id="pearlsSection" class="pearls-section" style="display: none;">
-        <div class="pearls-header">
-          <div class="pearls-title">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-            High-Yield USMLE Step 1 Clinical Pearls
-          </div>
+      <!-- 6. HIGH-YIELD PINPOINT MATRIX REVIEW PANEL -->
+      <div id="matrixSection" class="matrix-section" style="display: none;">
+        <div class="matrix-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          High-Yield Pinpoint Matrix Review
         </div>
-        <div id="pearlsGrid" class="pearls-grid"></div>
+        <div id="matrixList" class="matrix-list"></div>
       </div>
     </section>
   </main>
 
-  <!-- END-OF-SESSION MASTERY MODAL -->
+  <!-- 7. SESSION MASTERY REPORT MODAL -->
   <div id="summaryModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="summaryModalTitle">
     <div class="modal-box">
       <div class="modal-header">
@@ -1173,7 +1418,7 @@
       <div class="modal-body">
         <div class="summary-kpis">
           <div class="kpi-box">
-            <div id="kpiAccuracy" class="kpi-value teal">100%</div>
+            <div id="kpiAccuracy" class="kpi-value teal">--%</div>
             <div class="kpi-label">Final Accuracy</div>
           </div>
           <div class="kpi-box">
@@ -1186,614 +1431,439 @@
           </div>
         </div>
 
-        <div>
-          <h3 style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 10px;">
-            Subtopic Breakdown
-          </h3>
-          <div id="breakdownList" class="breakdown-list"></div>
+        <div class="breakdown-grid">
+          <div>
+            <div class="breakdown-heading">By Pinpoint Category</div>
+            <div id="categoryBreakdownList" class="breakdown-list"></div>
+          </div>
+          <div>
+            <div class="breakdown-heading">By Oncology Subclass</div>
+            <div id="subclassBreakdownList" class="breakdown-list"></div>
+          </div>
         </div>
       </div>
       <div class="modal-footer">
-        <button id="drillMissedBtn" class="btn-white" type="button" style="display: none;">Drill Missed Items Only</button>
-        <button id="newSessionBtn" class="btn-crimson" type="button">Start New Session</button>
+        <button id="drillMissedBtn" class="btn-white" type="button" style="display: none;">Drill Missed Conditions Only</button>
+        <button id="newCohortBtn" class="btn-crimson" type="button">New Random Cohort</button>
+        <button id="modalDoneBtn" class="btn-white" type="button">Close</button>
       </div>
     </div>
   </div>
 
   <script>
     /* =========================================================================
-       1. HIGH-YIELD USMLE STEP 1 PEDIATRIC ONCOLOGY QUESTION BANK (44 ITEMS)
+       1. CATEGORY METADATA & 32-CONDITION PINPOINT DATABASE
        ========================================================================= */
-    const QUESTION_BANK = [
-      // Subtopic 1: Pediatric Leukemias (ALL & AML)
+    const CATEGORY_META = {
+      diagnosis: { label: "Condition / Diagnosis", short: "Diagnosis" },
+      genetics:  { label: "Genetics / Translocations", short: "Genetics" },
+      markers:   { label: "IHC / Flow / Lab Markers", short: "IHC / Flow" },
+      histology: { label: "Histology / Buzzwords", short: "Histology" },
+      imaging:   { label: "Imaging / Classic Sign", short: "Imaging / Sign" },
+      treatment: { label: "Treatment & Key Rule", short: "Treatment" }
+    };
+
+    const PROGRESSIVE_STAGES = [
+      { key: "genetics",  title: "Genetics & Translocations", stepShort: "Genetics" },
+      { key: "markers",   title: "IHC / Flow / Lab Markers",  stepShort: "IHC/Flow" },
+      { key: "histology", title: "Histology & Buzzwords",     stepShort: "Histology" },
+      { key: "imaging",   title: "Imaging & Classic Signs",   stepShort: "Imaging" },
+      { key: "treatment", title: "Treatment & Key Rules",     stepShort: "Treatment" }
+    ];
+
+    const CONDITION_DB = [
+      // Subclass 1: Leukemias (ALL & AML)
       {
         id: 1,
-        subtopic: "Pediatric Leukemias (ALL & AML)",
-        diagnosis: "B-cell Acute Lymphoblastic Leukemia (B-ALL)",
-        presentation: "Most common childhood malignancy (ages 2–5); fever, bone pain, pallor, petechiae, hepatosplenomegaly; peripheral smear/marrow shows >20% TdT+, CD10+, CD19+ lymphoblasts; t(12;21) favorable vs t(9;22) poor prognosis.",
-        pearl: {
-          genetics: "t(12;21) ETV6-RUNX1 (good), hyperdiploidy (good), t(9;22) BCR-ABL (poor); ↑ risk in Down syndrome (>5 yrs).",
-          labsImaging: ">20% lymphoblasts, TdT+, CD10/19/20+, PAS+.",
-          treatment: "Multi-agent chemo (vincristine, steroids, L-asparaginase) + intrathecal methotrexate for CNS prophylaxis.",
-          complications: "Relapse in CNS/testicular sanctuary sites, Tumor Lysis Syndrome."
-        }
+        subclass: "Leukemias (ALL & AML)",
+        diagnosis: "B-cell ALL (B-ALL)",
+        genetics: "t(12;21) ETV6-RUNX1 (good) / t(9;22) BCR-ABL (poor)",
+        markers: "TdT+, CD10+ (CALLA), CD19+, CD20+",
+        histology: ">20% PAS+ lymphoblasts (scant cytoplasm)",
+        imaging: "Age 2–5; bone pain, pallor, petechiae, HSM",
+        treatment: "Vincristine + steroids + L-asparaginase + IT Methotrexate",
+        pearl: "Most common childhood cancer; intrathecal MTX prevents CNS sanctuary relapse; Down syndrome ↑ risk (>5 yrs)."
       },
       {
         id: 2,
-        subtopic: "Pediatric Leukemias (ALL & AML)",
-        diagnosis: "T-cell Acute Lymphoblastic Leukemia (T-ALL)",
-        presentation: "Adolescent male with progressive dyspnea, facial plethora, and an anterior mediastinal (thymic) mass compressing the trachea; >25% marrow blasts positive for TdT and CD2–CD8.",
-        pearl: {
-          genetics: "NOTCH1 activating mutations common; thymocyte origin.",
-          labsImaging: "CXR/CT shows anterior mediastinal mass; flow cytometry TdT+, CD2+, CD3+, CD5+, CD7+.",
-          treatment: "Intensive multi-agent chemotherapy + CNS prophylaxis; steroid prephase for airway compression.",
-          complications: "SVC syndrome, tracheal compression, severe Tumor Lysis Syndrome."
-        }
+        subclass: "Leukemias (ALL & AML)",
+        diagnosis: "T-cell ALL (T-ALL)",
+        genetics: "NOTCH1 activating mutation",
+        markers: "TdT+, CD2+, CD3+, CD5+, CD7+",
+        histology: ">25% thymic lymphoblasts in marrow",
+        imaging: "Teen male; anterior mediastinal mass + SVC syndrome",
+        treatment: "Intensive multi-agent chemo + steroid prephase for airway",
+        pearl: "Thymic origin; >25% marrow blasts distinguishes T-ALL from T-lymphoblastic lymphoma (<25%); high TLS risk."
       },
       {
         id: 3,
-        subtopic: "Pediatric Leukemias (ALL & AML)",
-        diagnosis: "Acute Promyelocytic Leukemia (AML M3 / APL)",
-        presentation: "Child/adolescent with bleeding gums, ecchymoses, and lab evidence of DIC; marrow shows abnormal promyelocytes packed with myeloperoxidase-positive (MPO+) Auer rods; t(15;17) translocation.",
-        pearl: {
-          genetics: "t(15;17) PML-RARA fusion disrupting retinoic acid receptor-α.",
-          labsImaging: "Bundles of Auer rods (\"faggot cells\"), MPO+, ↑PT/PTT, ↓fibrinogen, ↑D-dimer.",
-          treatment: "All-trans retinoic acid (ATRA) + arsenic trioxide (induces blast differentiation).",
-          complications: "Fulminant DIC/intracranial hemorrhage, ATRA differentiation syndrome (fever, pulmonary edema — treat with dexamethasone)."
-        }
+        subclass: "Leukemias (ALL & AML)",
+        diagnosis: "APML (AML M3)",
+        genetics: "t(15;17) — PML-RARA fusion",
+        markers: "MPO+, ↑PT/PTT, ↓fibrinogen, ↑D-dimer (DIC)",
+        histology: "Bundles of Auer rods (\"faggot cells\")",
+        imaging: "Bleeding gums, ecchymoses, fulminant DIC",
+        treatment: "ATRA + Arsenic trioxide (watch differentiation syndrome)",
+        pearl: "ATRA binds RAR-α to induce blast differentiation; treat differentiation syndrome (fever/pulmonary edema) with dexamethasone."
       },
       {
         id: 4,
-        subtopic: "Pediatric Leukemias (ALL & AML)",
-        diagnosis: "Acute Megakaryoblastic Leukemia (AML M7)",
-        presentation: "2-year-old child with Trisomy 21 (Down syndrome) developing pancytopenia and hepatosplenomegaly after a neonatal history of transient abnormal myelopoiesis; driven by GATA1 mutation.",
-        pearl: {
-          genetics: "Down syndrome carries 150× risk of AML (<5 yrs), specifically M7 subtype with somatic GATA1 mutation.",
-          labsImaging: "CD41/CD61+ megakaryoblasts, marrow fibrosis (dry tap).",
-          treatment: "Reduced-intensity Ara-C-based chemotherapy (Down syndrome patients have high chemo sensitivity & toxicity).",
-          complications: "Severe mucositis, cardiotoxicity, infectious mortality during neutropenia."
-        }
+        subclass: "Leukemias (ALL & AML)",
+        diagnosis: "AML M7 (Acute Megakaryoblastic)",
+        genetics: "Somatic GATA1 mutation (Trisomy 21)",
+        markers: "CD41+, CD61+ (megakaryoblasts)",
+        histology: "Marrow fibrosis (\"dry tap\") + megakaryoblasts",
+        imaging: "Down syndrome (<5 yrs) after neonatal TAM",
+        treatment: "Reduced-intensity Ara-C chemo (high chemo sensitivity)",
+        pearl: "150× risk in Down syndrome under age 5; often preceded by transient abnormal myelopoiesis (TAM) in infancy."
       },
 
-      // Subtopic 2: Pediatric Lymphomas (HL & NHL)
+      // Subclass 2: Lymphomas & Histiocytosis
       {
         id: 5,
-        subtopic: "Pediatric Lymphomas (HL & NHL)",
+        subclass: "Lymphomas & Histiocytosis",
         diagnosis: "Burkitt Lymphoma",
-        presentation: "Rapidly enlarging jaw mass (endemic, Africa) or ileocecal mass causing intussusception (sporadic); EBV-associated; t(8;14) translocation; biopsy shows \"starry sky\" pattern of macrophages among sheets of lymphoid cells.",
-        pearl: {
-          genetics: "t(8;14) translocating c-MYC (chr 8) to Ig heavy chain locus (chr 14); Ki-67 near 100%.",
-          labsImaging: "Mature B-cell markers (CD19/20+, surface IgM+), \"starry sky\" tingible body macrophages.",
-          treatment: "Aggressive multi-agent chemo + rasburicase/hydration prophylaxis.",
-          complications: "Rapidly fatal Tumor Lysis Syndrome (hyperkalemia, hyperuricemia, hyperphosphatemia, hypocalcemia)."
-        }
+        genetics: "t(8;14) — c-MYC to IgH locus",
+        markers: "CD19+, CD20+, sIgM+, Ki-67 ~100%",
+        histology: "\"Starry sky\" tingible body macrophages",
+        imaging: "Jaw mass (endemic/EBV) or ileocecal intussusception (sporadic)",
+        treatment: "Aggressive chemo + Rasburicase/hydration (TLS prophylaxis)",
+        pearl: "Fastest-growing human tumor; highest Tumor Lysis Syndrome risk (↑K+, ↑PO4, ↑uric acid, ↓Ca2+); avoid rasburicase in G6PD deficiency."
       },
       {
         id: 6,
-        subtopic: "Pediatric Lymphomas (HL & NHL)",
-        diagnosis: "Nodular Sclerosis Hodgkin Lymphoma",
-        presentation: "Adolescent female with painless cervical and anterior mediastinal lymphadenopathy, cyclical Pel-Ebstein fevers, drenching night sweats, and lymph node pain after alcohol; biopsy shows lacunar Reed-Sternberg cells (CD15+, CD30+).",
-        pearl: {
-          genetics: "Bimodal peak (young adults/adolescents); EBV association in other subtypes; fibrous collagen bands divide nodes into nodules.",
-          labsImaging: "Binucleated \"owl-eye\" or lacunar RS cells (CD15+, CD30+), mediastinal widening on CXR.",
-          treatment: "Multi-agent chemo (ABVD/OEPA) ± involved-site radiation.",
-          complications: "Bleomycin pulmonary fibrosis, doxorubicin cardiotoxicity, secondary breast/thyroid cancer from chest RT."
-        }
+        subclass: "Lymphomas & Histiocytosis",
+        diagnosis: "Hodgkin Lymphoma (Nodular Sclerosis)",
+        genetics: "Bimodal peak (adolescent female); collagenous nodal bands",
+        markers: "CD15+, CD30+",
+        histology: "Lacunar / \"owl-eye\" Reed-Sternberg cells",
+        imaging: "Painless cervical/mediastinal nodes, Pel-Ebstein fever, alcohol pain",
+        treatment: "ABVD/OEPA chemo ± RT (watch bleomycin lung fibrosis)",
+        pearl: "Most common HL subtype in adolescents; contiguous lymph node spread; chest RT increases later breast/thyroid cancer risk."
       },
       {
         id: 7,
-        subtopic: "Pediatric Lymphomas (HL & NHL)",
-        diagnosis: "T-Cell Lymphoblastic Lymphoma",
-        presentation: "Teenager presenting with wheezing, orthopnea, pleural effusion, and a rapidly growing anterior mediastinal mass, but bone marrow biopsy shows <25% TdT+ lymphoblasts.",
-        pearl: {
-          genetics: "Same biological spectrum as T-ALL, distinguished operationally by <25% bone marrow blast involvement.",
-          labsImaging: "CT chest shows large anterior mediastinal mass + pleural effusion; TdT+, CD3+, CD7+.",
-          treatment: "ALL-type intensive chemotherapy protocols + CNS prophylaxis.",
-          complications: "Airway collapse during general anesthesia (avoid sedation before biopsy if airway compromised!), SVC syndrome."
-        }
+        subclass: "Lymphomas & Histiocytosis",
+        diagnosis: "Anaplastic Large Cell Lymphoma (ALCL)",
+        genetics: "t(2;5) — NPM-ALK fusion",
+        markers: "CD30+, ALK+ (T-cell NHL)",
+        histology: "Kidney/horseshoe-shaped \"hallmark\" cells",
+        imaging: "B symptoms + cutaneous/soft-tissue lesions + adenopathy",
+        treatment: "Multi-agent chemo; Brentuximab (anti-CD30) or Crizotinib (ALK)",
+        pearl: "ALK positivity confers a significantly better prognosis; can trigger hemophagocytic lymphohistiocytosis (HLH)."
       },
       {
         id: 8,
-        subtopic: "Pediatric Lymphomas (HL & NHL)",
-        diagnosis: "Anaplastic Large Cell Lymphoma (ALCL)",
-        presentation: "Pediatric T-cell NHL with systemic B symptoms, lymphadenopathy, and cutaneous/soft-tissue lesions; strongly CD30+ \"hallmark\" horseshoe-shaped cells carrying the t(2;5) NPM-ALK translocation.",
-        pearl: {
-          genetics: "t(2;5)(p23;q35) fusing NPM1 with ALK receptor tyrosine kinase (ALK+ confers better prognosis).",
-          labsImaging: "CD30+ large pleomorphic cells with kidney/horseshoe-shaped nuclei.",
-          treatment: "Multi-agent chemotherapy; brentuximab vedotin (anti-CD30) or crizotinib (ALK inhibitor) in relapsed disease.",
-          complications: "Hemophagocytic lymphohistiocytosis (HLH), extranodal skin/bone involvement."
-        }
+        subclass: "Lymphomas & Histiocytosis",
+        diagnosis: "Langerhans Cell Histiocytosis (LCH)",
+        genetics: "BRAF V600E (~50%) or MAP2K1 mutation",
+        markers: "CD1a+, S100+, Langerin (CD207)+",
+        histology: "Tennis-racket Birbeck granules (EM)",
+        imaging: "\"Punched-out\" lytic skull lesions + cradle cap + central DI",
+        treatment: "Curettage (single bone) or Vinblastine + Prednisone / BRAF inhibitor",
+        pearl: "Clonal myeloid dendritic cell neoplasm; classic infant triad of refractory seborrheic rash, chronic otitis media, and lytic bone lesions."
       },
 
-      // Subtopic 3: Abdominal: Neuroblastoma & Wilms
+      // Subclass 3: Abdominal & Endocrine Tumors
       {
         id: 9,
-        subtopic: "Abdominal: Neuroblastoma & Wilms",
+        subclass: "Abdominal & Endocrine Tumors",
         diagnosis: "Neuroblastoma",
-        presentation: "2-year-old with an irregular abdominal mass crossing the midline with stippled calcifications, periorbital ecchymoses (\"raccoon eyes\"), and opsoclonus-myoclonus; Homer-Wright pseudorosettes; ↑ urine HVA & VMA.",
-        pearl: {
-          genetics: "Neural crest origin (adrenal medulla/sympathetic chain); N-MYC amplification = poor prognosis; ALK mutations in familial cases.",
-          labsImaging: "↑ urine HVA/VMA, calcifications crossing midline on CT, MIBG scan for staging, small round blue cells in Homer-Wright rosettes.",
-          treatment: "Surgery + chemo/radiation + anti-GD2 immunotherapy (dinutuximab) + isotretinoin for high-risk disease.",
-          complications: "Spinal cord compression (dumbbell paraspinal tumor), bone marrow metastasis, Horner syndrome (thoracic)."
-        }
+        genetics: "N-MYC amplification (poor prognosis); neural crest origin",
+        markers: "↑ Urine HVA & VMA; MIBG scan+",
+        histology: "Homer-Wright pseudorosettes + neuropil (adrenal small blue cells)",
+        imaging: "Calcified abdominal mass CROSSING midline + \"raccoon eyes\" / opsoclonus",
+        treatment: "Chemo/surgery + Anti-GD2 (Dinutuximab) + Isotretinoin",
+        pearl: "Most common extracranial solid tumor of infancy; thoracic lesions cause Horner syndrome; paraspinal \"dumbbell\" tumors cause cord compression."
       },
       {
         id: 10,
-        subtopic: "Abdominal: Neuroblastoma & Wilms",
+        subclass: "Abdominal & Endocrine Tumors",
         diagnosis: "Wilms Tumor (Nephroblastoma)",
-        presentation: "Healthy-appearing 3-year-old with a smooth, firm, painless flank mass discovered during bathing that does NOT cross the midline, accompanied by mild hypertension and microscopic hematuria; triphasic histology.",
-        pearl: {
-          genetics: "Loss-of-function of WT1 (11p13) or WT2 (11p15); most common pediatric renal malignancy (ages 2–5).",
-          labsImaging: "Renal ultrasound/CT confirms intrarenal mass not crossing midline; triphasic histology (blastema, immature tubules, stroma).",
-          treatment: "Nephrectomy + chemotherapy (vincristine, dactinomycin ± doxorubicin) ± radiation; avoid preoperative biopsy (risk of tumor spillage).",
-          complications: "Pulmonary metastases (most common site), IVC tumor thrombus, bowel obstruction."
-        }
+        genetics: "WT1 (11p13) or WT2 (11p15) loss",
+        markers: "WT1+, microscopic hematuria, mild HTN",
+        histology: "Triphasic: blastema, immature tubules, stroma",
+        imaging: "Smooth, painless flank mass NOT crossing midline (ages 2–5)",
+        treatment: "Nephrectomy + chemo (vincristine/dactinomycin); AVOID pre-op biopsy",
+        pearl: "Most common pediatric renal malignancy; preoperative biopsy risks peritoneal tumor spillage; metastasizes most commonly to lungs."
       },
       {
         id: 11,
-        subtopic: "Abdominal: Neuroblastoma & Wilms",
-        diagnosis: "WAGR Syndrome",
-        presentation: "Infant with congenital absence of the iris (aniridia), ambiguous genitalia/cryptorchidism, and developmental delay who requires serial abdominal ultrasounds for high risk of renal malignancy.",
-        pearl: {
-          genetics: "Contiguous gene deletion on chromosome 11p13 deleting both WT1 and PAX6 (eye development).",
-          labsImaging: "Karyotype/FISH/microarray showing 11p13 deletion; screen with renal US every 3 months until age 7–8.",
-          treatment: "Surveillance and standard Wilms tumor therapy if mass develops; ophthalmologic management for glaucoma/aniridia.",
-          complications: "~50% lifetime risk of Wilms tumor, late-onset renal failure, glaucoma/cataracts."
-        }
+        subclass: "Abdominal & Endocrine Tumors",
+        diagnosis: "Pheochromocytoma",
+        genetics: "Pediatric ~45% hereditary: RET (MEN2), VHL, NF1, SDHB",
+        markers: "↑ Plasma free metanephrines & 24-hr urine metanephrines",
+        histology: "Zellballen (nested chromaffin cells); Chromogranin+",
+        imaging: "Bright T2 adrenal mass + episodic headache, diaphoresis, palpitations",
+        treatment: "Phenoxybenzamine (α-blocker) FIRST, then β-blocker, then resection",
+        pearl: "Giving a β-blocker before α-blockade triggers catastrophic hypertensive crisis via unopposed α1-mediated vasoconstriction."
       },
       {
         id: 12,
-        subtopic: "Abdominal: Neuroblastoma & Wilms",
-        diagnosis: "Beckwith-Wiedemann Syndrome",
-        presentation: "Macrosomic neonate with macroglossia, omphalocele, hemihypertrophy, ear creases, and refractory neonatal hypoglycemia; markedly elevated risk of Wilms tumor and hepatoblastoma.",
-        pearl: {
-          genetics: "Genomic imprinting disorder at chromosome 11p15 (WT2 locus) leading to IGF2 overexpression or CDKN1C loss.",
-          labsImaging: "Hypoglycemia (hyperinsulinism); surveillance with serial abdominal US and serum AFP every 3 months.",
-          treatment: "Dextrose for neonatal hypoglycemia, omphalocele repair, strict tumor surveillance.",
-          complications: "Wilms tumor, hepatoblastoma, adrenal cortical carcinoma, airway obstruction from macroglossia."
-        }
+        subclass: "Abdominal & Endocrine Tumors",
+        diagnosis: "Hepatoblastoma",
+        genetics: "CTNNB1 / APC (Wnt/β-catenin); linked to BWS, FAP & prematurity",
+        markers: "Sky-high AFP (>100k) + extreme reactive thrombocytosis (TPO)",
+        histology: "Fetal/embryonal hepatoblasts + extramedullary hematopoiesis",
+        imaging: "Painless RUQ liver mass in infant/toddler (<3 yrs)",
+        treatment: "Cisplatin-based neoadjuvant chemo + resection (watch ototoxicity)",
+        pearl: "Most common primary liver malignancy in children <3 yrs; cisplatin causes high-frequency sensorineural hearing loss & ATN (↓Mg2+)."
       },
 
-      // Subtopic 4: Abdominal: Endocrine, Liver & Germ Cell
+      // Subclass 4: Pediatric CNS Tumors
       {
         id: 13,
-        subtopic: "Abdominal: Endocrine, Liver & Germ Cell",
-        diagnosis: "Denys-Drash Syndrome",
-        presentation: "Infant with early-onset steroid-resistant nephrotic syndrome (diffuse mesangial sclerosis), 46,XY gonadal dysgenesis / ambiguous genitalia, and >90% risk of Wilms tumor.",
-        pearl: {
-          genetics: "Dominant-negative missense mutation in WT1 gene (11p13).",
-          labsImaging: "Heavy proteinuria, renal biopsy showing diffuse mesangial sclerosis; karyotype + pelvic US.",
-          treatment: "Prophylactic bilateral nephrectomy once ESRD ensues (to prevent Wilms tumor), renal transplant, gonadectomy (gonadoblastoma risk).",
-          complications: "Rapid progression to ESRD by age 3, bilateral Wilms tumor, gonadoblastoma."
-        }
+        subclass: "Pediatric CNS Tumors",
+        diagnosis: "Pilocytic Astrocytoma",
+        genetics: "KIAA1549-BRAF tandem duplication / BRAF V600E",
+        markers: "GFAP+, OLIG2+ (WHO Grade 1 benign)",
+        histology: "Rosenthal fibers (eosinophilic corkscrew) + bipolar spindle cells",
+        imaging: "Cerebellar hemisphere cyst with brightly enhancing mural nodule",
+        treatment: "Gross total surgical resection (usually curative)",
+        pearl: "Most common benign pediatric brain tumor; presents with ipsilateral limb ataxia and morning headaches."
       },
       {
         id: 14,
-        subtopic: "Abdominal: Endocrine, Liver & Germ Cell",
-        diagnosis: "Pheochromocytoma",
-        presentation: "Child with paroxysmal headaches, sweating, palpitations, and severe episodic hypertension; elevated plasma/urine metanephrines; strongly associated with MEN 2A/2B, VHL, and NF1 in pediatrics.",
-        pearl: {
-          genetics: "Pediatric cases are ~40–50% hereditary (RET in MEN 2, VHL, NF1, SDHB/SDHD mutations).",
-          labsImaging: "↑ plasma free metanephrines and 24-hr urine metanephrines/VMA; adrenal CT/MRI (\"bright on T2\").",
-          treatment: "Irreversible α-blockade (phenoxybenzamine) FIRST, followed by β-blockade, then surgical resection.",
-          complications: "Unopposed α-agonism hypertensive crisis if β-blocker given first; intraoperative catecholamine surge."
-        }
+        subclass: "Pediatric CNS Tumors",
+        diagnosis: "Medulloblastoma",
+        genetics: "SHH (PTCH1/Gorlin), WNT, or Group 3 (MYC amplification)",
+        markers: "Synaptophysin+, CSF cytology+ (drop metastases)",
+        histology: "Midline cerebellar small round blue cells + Homer-Wright rosettes",
+        imaging: "Midline vermis mass compressing 4th ventricle; truncal ataxia",
+        treatment: "Maximal resection + craniospinal RT (>3 yrs) + chemo",
+        pearl: "Most common malignant pediatric brain tumor; always image the entire spine with MRI to screen for CSF drop metastases."
       },
       {
         id: 15,
-        subtopic: "Abdominal: Endocrine, Liver & Germ Cell",
-        diagnosis: "Hepatoblastoma",
-        presentation: "18-month-old with painless RUQ abdominal distention, extreme thrombocytosis, and markedly elevated serum AFP; associated with Beckwith-Wiedemann syndrome and Familial Adenomatous Polyposis (APC).",
-        pearl: {
-          genetics: "Most common primary liver cancer in children <3 yrs; β-catenin/Wnt pathway activation (APC or CTNNB1 mutations); also linked to extreme prematurity.",
-          labsImaging: "Sky-high AFP (often >100,000 ng/mL), reactive thrombocytosis (TPO production), liver US/MRI.",
-          treatment: "Cisplatin-based neoadjuvant chemotherapy + complete surgical resection (or liver transplant).",
-          complications: "Cisplatin ototoxicity/nephrotoxicity, pulmonary metastases, tumor rupture."
-        }
+        subclass: "Pediatric CNS Tumors",
+        diagnosis: "Ependymoma",
+        genetics: "Ependymal ventricular lining origin (4th ventricle in kids)",
+        markers: "GFAP+, dot-like EMA+",
+        histology: "Perivascular pseudorosettes + rod-shaped blepharoplasts",
+        imaging: "\"Plastic\" 4th ventricle mass exiting foramina of Luschka/Magendie",
+        treatment: "Complete surgical resection + focal radiation (high local relapse)",
+        pearl: "Extent of surgical resection is the single most important prognostic factor; causes acute obstructive hydrocephalus."
       },
       {
         id: 16,
-        subtopic: "Abdominal: Endocrine, Liver & Germ Cell",
-        diagnosis: "Sacrococcygeal Teratoma",
-        presentation: "Female neonate born with a massive lobulated tumor protruding from the coccyx containing tissues from ectoderm, mesoderm, and endoderm; risk of high-output fetal cardiac failure and malignant yolk sac elements.",
-        pearl: {
-          genetics: "Most common germ cell tumor of infancy (4:1 female predominance); arises from pluripotent cells of Hensen's node.",
-          labsImaging: "Prenatal US/MRI; check serum AFP & β-hCG; histology shows mature/immature tissues from all 3 germ layers.",
-          treatment: "Complete surgical resection INCLUDING coccygectomy (leaving coccyx yields >30% recurrence).",
-          complications: "High-output heart failure/hydrops fetalis, malignant transformation (yolk sac tumor) if resected after 2 months of age."
-        }
+        subclass: "Pediatric CNS Tumors",
+        diagnosis: "DIPG (Diffuse Intrinsic Pontine Glioma)",
+        genetics: "H3 K27M histone mutation (loss of H3K27me3)",
+        markers: "H3K27M+ (biopsy often deferred; MRI diagnostic)",
+        histology: "Infiltrative high-grade diffuse midline astrocytic glioma",
+        imaging: "Expansile pons encasing basilar artery; CN VI/VII palsy + pyramidal signs",
+        treatment: "Palliative focal RT only (surgically inoperable; survival <1 yr)",
+        pearl: "Classic rapid triad over weeks: cranial neuropathies (diplopia/facial droop), ataxia, and long-tract hyperreflexia."
       },
-
-      // Subtopic 5: CNS Tumors: Posterior Fossa
       {
         id: 17,
-        subtopic: "CNS Tumors: Posterior Fossa",
-        diagnosis: "Pilocytic Astrocytoma",
-        presentation: "7-year-old with progressive ipsilateral limb ataxia and morning headaches; MRI reveals a well-circumscribed cerebellar hemisphere cystic lesion with a brightly enhancing mural nodule; GFAP+ Rosenthal fibers.",
-        pearl: {
-          genetics: "Most common benign pediatric CNS tumor (WHO Grade 1); KIAA1549-BRAF tandem duplication/fusion or BRAF V600E.",
-          labsImaging: "Cyst with enhancing mural nodule in cerebellar hemisphere; bipolar spindle cells + eosinophilic corkscrew Rosenthal fibers (GFAP+).",
-          treatment: "Gross total surgical resection is typically curative.",
-          complications: "Obstructive hydrocephalus, cranial nerve deficits if brainstem-adjacent."
-        }
+        subclass: "Pediatric CNS Tumors",
+        diagnosis: "Craniopharyngioma",
+        genetics: "Rathke pouch (surface ectoderm) remnant; CTNNB1 mutation",
+        markers: "↓GH/TSH/ACTH + central DI (panhypopituitarism)",
+        histology: "Wet keratin + cholesterol-rich \"motor oil\" cyst fluid",
+        imaging: "Calcified suprasellar cystic mass + bitemporal hemianopsia",
+        treatment: "Resection ± focal RT + lifelong pituitary hormone replacement",
+        pearl: "Most common childhood supratentorial tumor; benign histology but locally aggressive with high recurrence and hypothalamic obesity."
       },
       {
         id: 18,
-        subtopic: "CNS Tumors: Posterior Fossa",
-        diagnosis: "Medulloblastoma",
-        presentation: "5-year-old with wide-based truncal ataxia, morning vomiting, and papilledema; midline cerebellar vermis mass compressing the 4th ventricle; sheets of small round blue cells with Homer-Wright rosettes.",
-        pearl: {
-          genetics: "Most common malignant pediatric brain tumor (embryonal/PNET); molecular subgroups include WNT, SHH (PTCH1/Gorlin syndrome), Group 3 (MYC amp).",
-          labsImaging: "Midline cerebellar vermis enhancing mass; MRI whole spine to detect CSF \"drop metastases\".",
-          treatment: "Maximal safe resection + craniospinal radiation (>3 yrs) + chemotherapy.",
-          complications: "Spinal drop metastases (cauda equina syndrome), posterior fossa mutism, radiation-induced neurocognitive/endocrine deficits."
-        }
+        subclass: "Pediatric CNS Tumors",
+        diagnosis: "Pineal Germinoma",
+        genetics: "Midline pineal germ cell tumor (histologically like seminoma)",
+        markers: "↑ CSF/serum β-hCG, PLAP+, OCT4+",
+        histology: "Large clear cells with central nuclei + lymphocytic infiltrate",
+        imaging: "Pineal mass + Parinaud syndrome (upward gaze palsy) + precocious puberty",
+        treatment: "Highly radiosensitive & chemosensitive + ETV/shunt for hydrocephalus",
+        pearl: "Compresses dorsal midbrain (superior colliculi → vertical gaze palsy, convergence-retraction nystagmus) and cerebral aqueduct."
       },
+
+      // Subclass 5: Pediatric Bone Tumors
       {
         id: 19,
-        subtopic: "CNS Tumors: Posterior Fossa",
-        diagnosis: "Ependymoma",
-        presentation: "4-year-old with morning headaches, projectile vomiting, and ataxia due to a mass filling and dilating the 4th ventricle; biopsy reveals perivascular pseudorosettes and rod-shaped blepharoplasts.",
-        pearl: {
-          genetics: "Arises from ependymal lining of ventricles (4th ventricle in children; spinal cord in adults/NF2).",
-          labsImaging: "\"Plastic\" tumor extending through foramina of Luschka/Magendie on MRI; GFAP+, perivascular pseudorosettes (cells radiating around blood vessels).",
-          treatment: "Complete surgical resection (most critical prognostic factor) + focal radiation.",
-          complications: "Acute obstructive hydrocephalus, high local recurrence rate, poor prognosis if subtotal resection."
-        }
+        subclass: "Pediatric Bone Tumors",
+        diagnosis: "Osteosarcoma",
+        genetics: "RB1 (13q14), TP53 (Li-Fraumeni), prior radiation",
+        markers: "↑ Serum ALP (osteoblastic activity)",
+        histology: "Pleomorphic osteoblasts producing malignant osteoid",
+        imaging: "\"Sunburst\" + Codman triangle (distal femur metaphysis)",
+        treatment: "MAP chemo (MTX/Doxorubicin/Cisplatin) + limb-sparing surgery",
+        pearl: "Most common malignant bone tumor in teens; radioresistant; rescue high-dose MTX with Leucovorin and doxorubicin heart toxicity with Dexrazoxane."
       },
       {
         id: 20,
-        subtopic: "CNS Tumors: Posterior Fossa",
-        diagnosis: "Diffuse Intrinsic Pontine Glioma (DIPG)",
-        presentation: "6-year-old developing rapid asymmetric cranial nerve VI/VII palsies (diplopia, facial droop), ataxia, and hyperreflexia (pyramidal signs) over weeks; expansile pontine mass; H3 K27M mutation.",
-        pearl: {
-          genetics: "Diffuse midline glioma defined by H3 K27M histone mutation (loss of H3K27me3 methylation).",
-          labsImaging: "MRI shows diffuse enlargement of the pons encasing the basilar artery (biopsy often avoided unless clinical trial).",
-          treatment: "Palliative focal radiation therapy (transient symptom relief); surgically inoperable.",
-          complications: "Rapid progression to locked-in state/respiratory failure; median survival <1 year."
-        }
+        subclass: "Pediatric Bone Tumors",
+        diagnosis: "Ewing Sarcoma",
+        genetics: "t(11;22)(q24;q12) — EWSR1-FLI1 fusion",
+        markers: "CD99+, PAS+ glycogen, ↑ESR/WBC (mimics osteomyelitis)",
+        histology: "Uniform sheets of small round blue cells (neuroectodermal)",
+        imaging: "\"Onion-skin\" multilayered periosteal reaction (femur diaphysis)",
+        treatment: "VDC/IE chemo + surgery/radiation (radiosensitive!)",
+        pearl: "Predominantly Caucasian males <15 yrs; fever + warmth + elevated ESR often leads to initial misdiagnosis as osteomyelitis."
       },
-
-      // Subtopic 6: CNS Tumors: Supratentorial & Syndromic
       {
         id: 21,
-        subtopic: "CNS Tumors: Supratentorial & Syndromic",
-        diagnosis: "Craniopharyngioma",
-        presentation: "9-year-old with growth deceleration, polyuria/polydipsia, and bitemporal hemianopsia; MRI/CT shows a calcified suprasellar cystic mass filled with cholesterol-rich \"motor oil\" fluid; Rathke pouch remnant.",
-        pearl: {
-          genetics: "Most common childhood supratentorial tumor; benign tumor derived from surface ectoderm (Rathke pouch); CTNNB1 mutations in adamantinomatous type.",
-          labsImaging: "Suprasellar calcifications on CT/X-ray; wet keratin + cholesterol crystals on histology.",
-          treatment: "Surgical resection ± focal radiotherapy + lifelong hormone replacement.",
-          complications: "Panhypopituitarism, central diabetes insipidus, hypothalamic obesity, visual loss, high local recurrence."
-        }
+        subclass: "Pediatric Bone Tumors",
+        diagnosis: "Osteoid Osteoma",
+        genetics: "Benign cortical osteoblastic tumor (↑PGE2 production)",
+        markers: "Normal ALP/ESR; pain driven by prostaglandin E2",
+        histology: "Central woven bone nidus surrounded by osteoblastic rim",
+        imaging: "<2 cm radiolucent nidus + dense sclerosis; nocturnal pain relieved by NSAIDs",
+        treatment: "NSAIDs (aspirin/ibuprofen) or CT-guided radiofrequency ablation",
+        pearl: "Contrast with osteoblastoma: >2 cm, arises in vertebral posterior elements, and is NOT relieved by NSAIDs."
       },
       {
         id: 22,
-        subtopic: "CNS Tumors: Supratentorial & Syndromic",
-        diagnosis: "Pinealoma (Pineal Germinoma)",
-        presentation: "Adolescent male with upward vertical gaze palsy, convergence-retraction nystagmus, light-near dissociation (Parinaud syndrome), obstructive hydrocephalus, and precocious puberty (β-hCG secretion).",
-        pearl: {
-          genetics: "Germ cell tumor of pineal gland compressing dorsal midbrain (superior colliculi) and cerebral aqueduct; histologically identical to testicular seminoma.",
-          labsImaging: "MRI pineal region mass; CSF/serum β-hCG (and AFP if mixed GCT).",
-          treatment: "Extremely radiosensitive and chemosensitive; shunt/endoscopic third ventriculostomy for hydrocephalus.",
-          complications: "Parinaud dorsal midbrain syndrome, acute hydrocephalus, precocious puberty in boys."
-        }
+        subclass: "Pediatric Bone Tumors",
+        diagnosis: "Osteochondroma",
+        genetics: "EXT1 / EXT2 mutations (Multiple Hereditary Exostoses, AD)",
+        markers: "Normal labs (most common benign bone tumor <25 yrs)",
+        histology: "Hyaline cartilage cap over mature trabecular bone stalk",
+        imaging: "Metaphyseal bony stalk pointing away from joint, continuous with marrow",
+        treatment: "Observation; excise if symptomatic or cartilage cap thickens",
+        pearl: "Rare (<1% solitary) malignant transformation into chondrosarcoma; higher risk in Multiple Hereditary Exostoses."
       },
+
+      // Subclass 6: Eye, Soft Tissue & Germ Cell
       {
         id: 23,
-        subtopic: "CNS Tumors: Supratentorial & Syndromic",
-        diagnosis: "Optic Pathway Glioma",
-        presentation: "5-year-old with café-au-lait macules and Lisch nodules presenting with progressive painless vision loss, proptosis, and optic disc pallor; fusiform enlargement of the optic nerve/chiasm on MRI.",
-        pearl: {
-          genetics: "Low-grade pilocytic astrocytoma strongly linked to Neurofibromatosis Type 1 (NF1, 17q11, neurofibromin loss).",
-          labsImaging: "Orbital/brain MRI showing fusiform optic nerve/chiasm thickening; routine ophthalmology screening in NF1 kids.",
-          treatment: "Observation if asymptomatic/stable; carboplatin + vincristine chemotherapy if vision declines (avoid radiation in NF1 due to moyamoya/secondary malignancy risk).",
-          complications: "Progressive blindness, precocious puberty (if hypothalamic involvement)."
-        }
+        subclass: "Eye, Soft Tissue & Germ Cell",
+        diagnosis: "Retinoblastoma",
+        genetics: "RB1 (13q14) tumor suppressor — Knudson two-hit hypothesis",
+        markers: "Rb protein loss → unchecked E2F (G1→S transition)",
+        histology: "Flexner-Wintersteiner rosettes + intraocular calcifications",
+        imaging: "Leukocoria (white pupillary reflex) + strabismus (avoid CT!)",
+        treatment: "Chemo + focal laser/cryo or enucleation; AVOID RT (osteosarcoma)",
+        pearl: "Hereditary cases are bilateral/multifocal and carry high risk of secondary osteosarcoma & pinealoblastoma (\"trilateral retinoblastoma\")."
       },
       {
         id: 24,
-        subtopic: "CNS Tumors: Supratentorial & Syndromic",
-        diagnosis: "Choroid Plexus Papilloma",
-        presentation: "Infant with rapidly increasing head circumference, bulging anterior fontanelle, and sunsetting eyes caused by excessive CSF overproduction from a vascular intraventricular mass in the lateral ventricle.",
-        pearl: {
-          genetics: "Benign neuroectodermal tumor of choroid plexus epithelium; lateral ventricles in children (4th ventricle in adults); rare association with Li-Fraumeni (choroid plexus carcinoma).",
-          labsImaging: "Avidly enhancing lobulated intraventricular mass with marked communicating hydrocephalus; papillary fronds on histology.",
-          treatment: "Complete surgical resection (curative for benign papilloma).",
-          complications: "Severe communicating hydrocephalus, intraoperative hemorrhage due to high vascularity."
-        }
+        subclass: "Eye, Soft Tissue & Germ Cell",
+        diagnosis: "Rhabdomyosarcoma",
+        genetics: "t(2;13) PAX3-FOXO1 (alveolar, worse) vs embryonal (younger)",
+        markers: "Desmin+, MyoD1+, Myogenin+ (striated muscle)",
+        histology: "Primitive rhabdomyoblasts + cross-striations (cambium layer)",
+        imaging: "\"Grape-like\" vaginal mass (sarcoma botryoides) or orbit/GU mass",
+        treatment: "VAC chemo (cyclophosphamide + Mesna) + surgery ± RT",
+        pearl: "Most common pediatric soft-tissue sarcoma; Mesna binds acrolein to prevent cyclophosphamide hemorrhagic cystitis."
       },
-
-      // Subtopic 7: Pediatric Bone Tumors
       {
         id: 25,
-        subtopic: "Pediatric Bone Tumors",
-        diagnosis: "Osteosarcoma",
-        presentation: "15-year-old male with progressive knee pain and swelling; X-ray of distal femur metaphysis shows a lytic/blastic mass with periosteal elevation (Codman triangle) and a \"sunburst\" spiculated pattern; risk ↑ in hereditary RB1 & Li-Fraumeni.",
-        pearl: {
-          genetics: "Most common primary malignant bone tumor in adolescents; linked to RB1 (13q14), TP53 (Li-Fraumeni), and prior radiation.",
-          labsImaging: "Metaphysis of long bones (around knee), ↑ALP, Codman triangle + sunburst appearance; pleomorphic osteoid-producing osteoblasts on biopsy.",
-          treatment: "Neoadjuvant chemotherapy (MAP: methotrexate, doxorubicin, cisplatin) + limb-sparing surgical resection.",
-          complications: "Hematogenous lung metastases, doxorubicin cardiotoxicity, high-dose methotrexate toxicity."
-        }
+        subclass: "Eye, Soft Tissue & Germ Cell",
+        diagnosis: "Testicular Yolk Sac Tumor",
+        genetics: "Most common testicular malignancy in boys <3 yrs",
+        markers: "↑↑ Serum AFP (normal β-hCG)",
+        histology: "Glomerulus-like Schiller-Duval bodies (yellow friable tumor)",
+        imaging: "Painless, firm, non-transilluminating toddler scrotal mass",
+        treatment: "Radical inguinal orchiectomy (NEVER transscrotal biopsy!)",
+        pearl: "Transscrotal biopsy seeds inguinal lymphatics; serum AFP normalizes after resection and tracks recurrence."
       },
       {
         id: 26,
-        subtopic: "Pediatric Bone Tumors",
-        diagnosis: "Ewing Sarcoma",
-        presentation: "11-year-old boy with mid-femur diaphyseal pain, warmth, fever, and elevated ESR mimicking osteomyelitis; X-ray shows concentric \"onion-skinning\" periosteal reaction; t(11;22); CD99+ small round blue cells.",
-        pearl: {
-          genetics: "t(11;22)(q24;q12) generating EWSR1-FLI1 fusion transcription factor; neuroectodermal origin; predominantly affects Caucasian males <15 yrs.",
-          labsImaging: "Diaphysis of long bones or pelvis/ribs, \"onion-skin\" multilayered periosteal reaction, PAS+ glycogen, CD99+.",
-          treatment: "Systemic multi-agent chemotherapy (VDC/IE) + surgery and/or radiation (radiosensitive, unlike osteosarcoma!).",
-          complications: "Early lung/bone marrow metastases, frequently misdiagnosed initially as osteomyelitis."
-        }
+        subclass: "Eye, Soft Tissue & Germ Cell",
+        diagnosis: "Sacrococcygeal Teratoma",
+        genetics: "Pluripotent Hensen's node cells (4:1 female neonate predominance)",
+        markers: "Check AFP & β-hCG (monitors malignant yolk sac component)",
+        histology: "Mature/immature tissues from ectoderm, mesoderm & endoderm",
+        imaging: "Massive lobulated neonatal coccygeal mass + fetal high-output HF",
+        treatment: "Complete surgical resection INCLUDING coccygectomy",
+        pearl: "Most common germ cell tumor of infancy; failing to remove the coccyx leads to >30% recurrence and malignant transformation."
       },
+
+      // Subclass 7: Hereditary Cancer Syndromes
       {
         id: 27,
-        subtopic: "Pediatric Bone Tumors",
-        diagnosis: "Osteochondroma",
-        presentation: "14-year-old with a painless, hard, immobile lump near the knee; X-ray demonstrates a lateral bony stalk with a hyaline cartilage cap projecting away from the metaphyseal growth plate, continuous with the medullary cavity.",
-        pearl: {
-          genetics: "Most common benign bone tumor (<25 yrs); sporadic or autosomal dominant Multiple Hereditary Exostoses (EXT1/EXT2 mutations).",
-          labsImaging: "Metaphyseal exostosis with cortex and marrow continuous with host bone + cartilage cap.",
-          treatment: "Observation if asymptomatic; surgical excision if painful, compressing nerves/vessels, or cap thickens.",
-          complications: "Rare malignant transformation to chondrosarcoma (<1% solitary; higher in hereditary exostoses)."
-        }
+        subclass: "Hereditary Cancer Syndromes",
+        diagnosis: "WAGR Syndrome",
+        genetics: "Chromosome 11p13 contiguous deletion (WT1 + PAX6)",
+        markers: "Chromosomal microarray/FISH 11p13 del; serial renal US",
+        histology: "Predisposes to triphasic Wilms tumor (~50% risk)",
+        imaging: "Aniridia (absent iris) + GU anomalies + intellectual disability",
+        treatment: "Renal US every 3 months until age 7–8 + glaucoma care",
+        pearl: "W-A-G-R: Wilms tumor, Aniridia (PAX6 loss), Genitourinary malformations, Range of developmental delays."
       },
       {
         id: 28,
-        subtopic: "Pediatric Bone Tumors",
-        diagnosis: "Osteoid Osteoma",
-        presentation: "16-year-old with deep aching tibial pain that is characteristically worse at night and completely relieved by aspirin or ibuprofen; X-ray shows a <2 cm radiolucent central nidus surrounded by dense cortical sclerosis.",
-        pearl: {
-          genetics: "Benign osteoblastic tumor in cortex of long bones (femur/tibia); central nidus produces high levels of prostaglandin E2 (explaining NSAID relief).",
-          labsImaging: "<2 cm radiolucent nidus with surrounding reactive bone sclerosis (osteoblastoma is similar but >2 cm, spinal, and NSAID-unresponsive).",
-          treatment: "NSAIDs for pain control; CT-guided radiofrequency ablation (definitive).",
-          complications: "Painful reactive scoliosis (if vertebral), local growth disturbance."
-        }
+        subclass: "Hereditary Cancer Syndromes",
+        diagnosis: "Beckwith-Wiedemann Syndrome",
+        genetics: "11p15 genomic imprinting disorder (WT2 / IGF2 overexpression)",
+        markers: "Refractory neonatal hypoglycemia (hyperinsulinism) + serial AFP",
+        histology: "Pancreatic islet hyperplasia; predisposes to Wilms & hepatoblastoma",
+        imaging: "Macrosomia, macroglossia, omphalocele, hemihypertrophy, ear creases",
+        treatment: "Dextrose for hypoglycemia + abdominal US & AFP q3mo surveillance",
+        pearl: "Watch both kidneys (Wilms) and liver (hepatoblastoma) during surveillance; omphalocele + large tongue in a macrosomic newborn is classic."
       },
-
-      // Subtopic 8: Eye, Soft Tissue & Histiocytosis
       {
         id: 29,
-        subtopic: "Eye, Soft Tissue & Histiocytosis",
-        diagnosis: "Retinoblastoma",
-        presentation: "14-month-old with white pupillary reflex (leukocoria) noticed in flash photographs and new strabismus; loss of RB1 on 13q14 (Knudson two-hit); Flexner-Wintersteiner rosettes; lifetime risk of osteosarcoma.",
-        pearl: {
-          genetics: "RB1 tumor suppressor (13q14, inhibits E2F/G1-S transition); hereditary = germline hit + somatic hit (bilateral/multifocal, younger); sporadic = two somatic hits (unilateral).",
-          labsImaging: "Absent red reflex, intraocular calcifications on US/MRI (avoid CT to limit radiation in RB1!), Flexner-Wintersteiner rosettes.",
-          treatment: "Intra-arterial/systemic chemotherapy, focal laser/cryotherapy, or enucleation for advanced eyes.",
-          complications: "Secondary osteosarcoma (especially if irradiated!), pinealoblastoma (\"trilateral retinoblastoma\")."
-        }
+        subclass: "Hereditary Cancer Syndromes",
+        diagnosis: "Denys-Drash Syndrome",
+        genetics: "Dominant-negative missense WT1 mutation (11p13)",
+        markers: "Nephrotic-range proteinuria + 46,XY karyotype with dysgenesis",
+        histology: "Diffuse mesangial sclerosis (steroid-resistant nephrotic syndrome)",
+        imaging: "Early-onset ESRD + ambiguous genitalia + >90% Wilms tumor risk",
+        treatment: "Prophylactic bilateral nephrectomy at ESRD + gonadectomy",
+        pearl: "Almost inevitable progression to ESRD by age 3 and >90% Wilms risk; gonadectomy prevents gonadoblastoma."
       },
       {
         id: 30,
-        subtopic: "Eye, Soft Tissue & Histiocytosis",
-        diagnosis: "Rhabdomyosarcoma (Sarcoma Botryoides)",
-        presentation: "3-year-old girl presenting with bloody vaginal discharge and a translucent \"grape-like\" polypoid mass protruding from the introitus; biopsy shows desmin+ and MyoD1+ primitive rhabdomyoblasts.",
-        pearl: {
-          genetics: "Most common pediatric soft-tissue sarcoma; embryonal subtype (younger, head/neck/GU, better prognosis) vs alveolar subtype (t(2;13) PAX3-FOXO1, older, extremities, worse prognosis).",
-          labsImaging: "Striated muscle lineage — desmin+, MyoD1+, myogenin+; cross-striations on EM; cambium layer under epithelium.",
-          treatment: "Multimodal therapy: VAC chemotherapy (vincristine, dactinomycin, cyclophosphamide) + surgery ± radiation.",
-          complications: "Local invasion of orbit/sinuses/bladder, hemorrhagic cystitis (cyclophosphamide)."
-        }
+        subclass: "Hereditary Cancer Syndromes",
+        diagnosis: "Li-Fraumeni Syndrome",
+        genetics: "Autosomal dominant germline TP53 mutation (17p13)",
+        markers: "Loss of p53 → fails to induce p21 (arrest) or BAX (apoptosis)",
+        histology: "SBLA tumors: Sarcoma, Breast, Brain, Leukemia, Adrenocortical CA",
+        imaging: "Whole-body MRI surveillance (strictly minimize CT/X-rays!)",
+        treatment: "Toronto surveillance protocol; avoid ionizing radiation",
+        pearl: "Early-onset adrenocortical carcinoma or choroid plexus carcinoma in a child strongly signals germline TP53 mutation."
       },
       {
         id: 31,
-        subtopic: "Eye, Soft Tissue & Histiocytosis",
-        diagnosis: "Langerhans Cell Histiocytosis (LCH)",
-        presentation: "2-year-old with refractory seborrheic \"cradle cap\" rash, chronic draining otitis media, punched-out lytic skull lesions, and central diabetes insipidus; CD1a+, S100+, tennis-racket Birbeck granules on EM.",
-        pearl: {
-          genetics: "Clonal myeloid dendritic cell neoplasm driven by BRAF V600E (~50%) or MAP2K1 mutations.",
-          labsImaging: "\"Punched-out\" osteolytic skull/bone lesions, CD1a+, CD207 (Langerin)+, S100+, Birbeck granules on electron microscopy.",
-          treatment: "Observation/curettage for single bone lesion; vinblastine + prednisone (or BRAF inhibitors) for multisystem disease.",
-          complications: "Central diabetes insipidus (pituitary stalk infiltration), neurodegeneration, liver/marrow failure in high-risk infants."
-        }
+        subclass: "Hereditary Cancer Syndromes",
+        diagnosis: "Neurofibromatosis Type 1 (NF1)",
+        genetics: "AD NF1 (17q11) loss of neurofibromin (Ras-GAP)",
+        markers: "Constitutive Ras/MAPK activation; ≥2 NIH clinical criteria",
+        histology: "Cutaneous/plexiform neurofibromas; risk of MPNST & JMML",
+        imaging: "≥6 café-au-lait spots, Lisch nodules, axillary freckling, optic glioma",
+        treatment: "Selumetinib (MEK inhibitor) for plexiform neurofibromas; avoid RT",
+        pearl: "Optic pathway glioma is the #1 CNS tumor in NF1; avoid radiation due to moyamoya vasculopathy and secondary malignancy risk."
       },
       {
         id: 32,
-        subtopic: "Eye, Soft Tissue & Histiocytosis",
-        diagnosis: "Testicular Yolk Sac (Endodermal Sinus) Tumor",
-        presentation: "18-month-old boy with a painless, firm, non-transilluminating scrotal mass and dramatically elevated serum AFP; histology shows yellow friable tissue with glomerulus-like Schiller-Duval bodies.",
-        pearl: {
-          genetics: "Most common testicular malignancy in children <3 yrs (contrast with seminoma in young adults).",
-          labsImaging: "Scrotal US, markedly ↑ serum AFP (normalizes after resection), Schiller-Duval bodies (central vessel cuffed by tumor cells).",
-          treatment: "Radical inguinal orchiectomy (NEVER scrotal biopsy — disrupts lymphatic drainage!) + platinum chemo if metastatic.",
-          complications: "Retroperitoneal lymph node and hematogenous lung metastases."
-        }
-      },
-
-      // Subtopic 9: Hereditary Cancer Syndromes
-      {
-        id: 33,
-        subtopic: "Hereditary Cancer Syndromes",
-        diagnosis: "Li-Fraumeni Syndrome",
-        presentation: "Autosomal dominant pediatric cancer predisposition syndrome caused by germline TP53 mutation (17p13); \"SBLA\" spectrum featuring early-onset sarcomas, breast cancer, brain tumors, leukemia, and adrenocortical carcinoma.",
-        pearl: {
-          genetics: "Germline loss-of-function of TP53 (\"guardian of the genome\" — fails to induce p21/cell cycle arrest or BAX/apoptosis upon DNA damage).",
-          labsImaging: "Whole-body MRI surveillance (strictly minimize ionizing radiation/CT scans!).",
-          treatment: "Early tumor surveillance (Toronto protocol); avoid radiation therapy whenever possible.",
-          complications: "High lifetime risk (~90%) of multiple primary malignancies and radiation-induced secondary sarcomas."
-        }
-      },
-      {
-        id: 34,
-        subtopic: "Hereditary Cancer Syndromes",
-        diagnosis: "Neurofibromatosis Type 1 (NF1)",
-        presentation: "Autosomal dominant mutation on chromosome 17q11 (neurofibromin, a Ras-GAP); ≥6 café-au-lait macules, axillary/inguinal freckling, iris Lisch nodules, and neurofibromas; predisposes to optic gliomas, JMML, and pheochromocytoma.",
-        pearl: {
-          genetics: "NF1 encodes neurofibromin, a tumor suppressor that normally stimulates Ras GTPase to turn Ras OFF; loss → constitutive Ras/MAPK activation.",
-          labsImaging: "Clinical NIH criteria (2+ features), slit-lamp exam for Lisch nodules, MRI for optic pathway gliomas.",
-          treatment: "Surveillance; selumetinib (MEK inhibitor) for inoperable symptomatic plexiform neurofibromas.",
-          complications: "Malignant peripheral nerve sheath tumor (MPNST), optic glioma, scoliosis, renal artery stenosis, JMML."
-        }
-      },
-      {
-        id: 35,
-        subtopic: "Hereditary Cancer Syndromes",
+        subclass: "Hereditary Cancer Syndromes",
         diagnosis: "Tuberous Sclerosis Complex (TSC)",
-        presentation: "Infant with infantile spasms (hypsarrhythmia), hypopigmented \"ash-leaf\" spots, facial angiofibromas, and a cardiac rhabdomyoma; predisposes to subependymal giant cell astrocytoma (SEGA) and renal angiomyolipomas.",
-        pearl: {
-          genetics: "Autosomal dominant TSC1 (hamartin, chr 9) or TSC2 (tuberin, chr 16) mutation → loss of mTOR inhibition → hamartomas.",
-          labsImaging: "Wood's lamp for ash-leaf macules, brain MRI showing cortical tubers & subependymal nodules, echocardiogram for cardiac rhabdomyoma.",
-          treatment: "Vigabatrin for infantile spasms; mTOR inhibitors (everolimus/sirolimus) shrink SEGA and angiomyolipomas.",
-          complications: "Obstructive hydrocephalus from SEGA, intractable epilepsy, spontaneous retroperitoneal hemorrhage from renal angiomyolipoma."
-        }
-      },
-      {
-        id: 36,
-        subtopic: "Hereditary Cancer Syndromes",
-        diagnosis: "Ataxia-Telangiectasia",
-        presentation: "4-year-old with progressive cerebellar gait ataxia, conjunctival spider telangiectasias, recurrent sinopulmonary infections (↓IgA), elevated serum AFP, extreme sensitivity to ionizing radiation, and high lymphoma/leukemia risk.",
-        pearl: {
-          genetics: "Autosomal recessive ATM gene mutation (chr 11) causing failure to detect/repair double-stranded DNA breaks (nonhomologous end joining/homologous recombination).",
-          labsImaging: "↑AFP, ↓IgA/IgG/IgE, lymphopenia, cerebellar atrophy on MRI.",
-          treatment: "Supportive care, IVIG if needed, strict avoidance of X-rays/ionizing radiation, malignancy screening.",
-          complications: "T-cell/B-cell lymphomas and leukemias (10–20% lifetime risk), fatal radiation toxicity, bronchiectasis."
-        }
-      },
-
-      // Subtopic 10: Oncologic Emergencies & Chemo Toxicity
-      {
-        id: 37,
-        subtopic: "Oncologic Emergencies & Chemo Toxicity",
-        diagnosis: "Tumor Lysis Syndrome — Allopurinol / Rasburicase",
-        presentation: "24 hours after starting induction chemo for Burkitt lymphoma, a child develops peaked T waves, Chvostek sign, oliguria, hyperkalemia, hyperphosphatemia, hyperuricemia, and hypocalcemia; prevented/treated with IV fluids plus xanthine oxidase inhibitor or recombinant urate oxidase.",
-        pearl: {
-          genetics: "Massive cell lysis releases intracellular K+, PO4(3-), and nucleic acids → uric acid nephropathy & calcium-phosphate precipitation (causing secondary hypocalcemia).",
-          labsImaging: "↑K+, ↑PO4, ↑Uric acid, ↓Ca2+, ↑Cr, ↑LDH.",
-          treatment: "Aggressive IV hydration + Allopurinol (blocks synthesis) or Rasburicase (converts existing uric acid to soluble allantoin).",
-          complications: "Fatal arrhythmias, acute renal failure, seizures; Rasburicase causes severe hemolytic anemia/methemoglobinemia in G6PD deficiency!"
-        }
-      },
-      {
-        id: 38,
-        subtopic: "Oncologic Emergencies & Chemo Toxicity",
-        diagnosis: "Dexrazoxane (Anthracycline Cardiotoxicity)",
-        presentation: "Pediatric ALL/osteosarcoma survivor treated with doxorubicin develops exertional dyspnea, S3 gallop, and reduced ejection fraction (dilated cardiomyopathy) due to iron-mediated free-radical injury; prevented by a specific iron-chelating cardioprotectant.",
-        pearl: {
-          genetics: "Doxorubicin/daunorubicin intercalate DNA & inhibit topoisomerase II, generating iron-dependent ROS that damage cardiomyocytes.",
-          labsImaging: "Serial echocardiograms monitoring LVEF/fractional shortening; ↑BNP.",
-          treatment: "Dexrazoxane (chelates intracellular iron to prevent ROS) given before anthracycline; standard HF therapy if cardiomyopathy develops.",
-          complications: "Late-onset irreversible dilated cardiomyopathy and heart failure decades after cure."
-        }
-      },
-      {
-        id: 39,
-        subtopic: "Oncologic Emergencies & Chemo Toxicity",
-        diagnosis: "Mesna (Cyclophosphamide Hemorrhagic Cystitis)",
-        presentation: "Child receiving high-dose cyclophosphamide for rhabdomyosarcoma develops painful gross hematuria and dysuria caused by toxic urothelial accumulation of the metabolite acrolein; prevented by hydration plus a sulfhydryl-binding rescue agent.",
-        pearl: {
-          genetics: "Cyclophosphamide (nitrogen mustard alkylator) is metabolized by hepatic CYP450 into phosphoramide mustard (active) and acrolein (toxic to bladder urothelium).",
-          labsImaging: "Urinalysis showing gross hematuria/RBCs without casts or bacteria.",
-          treatment: "Aggressive IV hydration + Mesna (binds and inactivates acrolein in the urinary tract).",
-          complications: "Severe hemorrhagic cystitis, SIADH, myelosuppression, secondary bladder cancer/AML."
-        }
-      },
-      {
-        id: 40,
-        subtopic: "Oncologic Emergencies & Chemo Toxicity",
-        diagnosis: "Vincristine Peripheral Neuropathy",
-        presentation: "Child undergoing ALL induction develops loss of Achilles deep tendon reflexes, foot drop, jaw pain, and severe constipation/paralytic ileus — notably WITHOUT significant bone marrow suppression.",
-        pearl: {
-          genetics: "Vinca alkaloid that binds β-tubulin and inhibits microtubule polymerization (M-phase arrest); disrupts axonal transport in peripheral nerves.",
-          labsImaging: "Clinical diagnosis (areflexia, foot drop, abdominal X-ray showing ileus); check Na+ for SIADH.",
-          treatment: "Dose reduction/hold for severe neuropathy; aggressive bowel regimen (stool softeners/laxatives).",
-          complications: "Autonomic ileus, cranial neuropathies (ptosis/jaw pain), SIADH; FATAL if accidentally administered intrathecally!"
-        }
-      },
-
-      // Subtopic 11: Targeted Therapies & Late Effects
-      {
-        id: 41,
-        subtopic: "Targeted Therapies & Late Effects",
-        diagnosis: "Leucovorin Rescue (Methotrexate Toxicity)",
-        presentation: "Adolescent receiving high-dose DHFR inhibitor therapy for osteosarcoma or intrathecal prophylaxis for ALL risks severe mucositis, pancytopenia, and hepatotoxicity unless rescued with folinic acid.",
-        pearl: {
-          genetics: "Methotrexate competitively inhibits dihydrofolate reductase (DHFR), blocking tetrahydrofolate (THF) and dTMP/purine synthesis (S-phase).",
-          labsImaging: "Monitor serial serum MTX levels, creatinine, LFTs, and CBC.",
-          treatment: "Leucovorin (folinic acid — bypasses DHFR to replenish THF in normal cells) + urinary alkalinization (sodium bicarbonate) + glucarpidase if renal failure.",
-          complications: "Severe mucositis, myelosuppression, acute nephrotoxicity (MTX crystal precipitation), neurotoxicity/leukoencephalopathy."
-        }
-      },
-      {
-        id: 42,
-        subtopic: "Targeted Therapies & Late Effects",
-        diagnosis: "Cisplatin Ototoxicity & Nephrotoxicity",
-        presentation: "3-year-old treated with a platinum DNA-crosslinking agent for hepatoblastoma/neuroblastoma develops irreversible high-frequency sensorineural hearing loss and acute tubular necrosis with hypomagnesemia.",
-        pearl: {
-          genetics: "Platinum analog forming intrastrand/interstrand DNA crosslinks (cell-cycle nonspecific).",
-          labsImaging: "Serial audiograms (high-frequency drop first), ↑Cr, ↓Mg2+, ↓K+, muddy brown casts (ATN).",
-          treatment: "Vigorous IV saline diuresis + Amifostine (free-radical scavenger) for nephroprotection; sodium thiosulfate helps reduce pediatric ototoxicity.",
-          complications: "Permanent bilateral sensorineural hearing loss (speech delay in toddlers), chronic renal tubular wasting."
-        }
-      },
-      {
-        id: 43,
-        subtopic: "Targeted Therapies & Late Effects",
-        diagnosis: "L-Asparaginase (Pancreatitis & Thrombosis)",
-        presentation: "Child receiving enzymatic amino-acid-depleting therapy during ALL induction develops severe epigastric pain radiating to the back (↑lipase) or a sudden headache/seizure from cerebral venous sinus thrombosis (↓antithrombin III).",
-        pearl: {
-          genetics: "Hydrolyzes serum L-asparagine to aspartic acid + ammonia; leukemic lymphoblasts lack asparagine synthetase and undergo apoptosis.",
-          labsImaging: "↑amylase/lipase, ↓fibrinogen, ↓antithrombin III; MR venography for sagittal sinus thrombosis.",
-          treatment: "Discontinue L-asparaginase permanently if severe pancreatitis occurs; anticoagulation (LMWH) for thrombosis; PEG-asparaginase reduces hypersensitivity.",
-          complications: "Acute hemorrhagic pancreatitis, anaphylaxis, hypercoagulable thrombosis (sagittal sinus), hyperglycemia."
-        }
-      },
-      {
-        id: 44,
-        subtopic: "Targeted Therapies & Late Effects",
-        diagnosis: "Imatinib (BCR-ABL Tyrosine Kinase Inhibitor)",
-        presentation: "Targeted small-molecule oral therapy added to chemotherapy in a child with Philadelphia chromosome t(9;22)-positive ALL or pediatric CML to inhibit constitutive tyrosine kinase signaling.",
-        pearl: {
-          genetics: "Competitively binds the ATP-binding pocket of the BCR-ABL fusion tyrosine kinase (also inhibits c-KIT and PDGFR).",
-          labsImaging: "Monitor quantitative PCR for BCR-ABL transcript levels (molecular remission); CBC for cytopenias.",
-          treatment: "Daily oral imatinib (or second-gen dasatinib for better CNS penetration in Ph+ ALL).",
-          complications: "Fluid retention (periorbital/peripheral edema), cytopenias, growth deceleration in prepubertal children."
-        }
+        genetics: "AD TSC1 (hamartin, chr 9) or TSC2 (tuberin, chr 16) → ↑mTOR",
+        markers: "EEG hypsarrhythmia (infantile spasms) + Wood's lamp exam",
+        histology: "Subependymal giant cell astrocytoma (SEGA) + cardiac rhabdomyoma",
+        imaging: "Ash-leaf spots, facial angiofibromas, cortical tubers, renal AML",
+        treatment: "Vigabatrin (infantile spasms) + Everolimus/Sirolimus (mTOR inhibitors)",
+        pearl: "mTOR inhibitors shrink SEGA and renal angiomyolipomas; cardiac rhabdomyoma is often seen on fetal echo and regresses spontaneously."
       }
-    ];
-
-    const SUBTOPIC_ORDER = [
-      "Pediatric Leukemias (ALL & AML)",
-      "Pediatric Lymphomas (HL & NHL)",
-      "Abdominal: Neuroblastoma & Wilms",
-      "Abdominal: Endocrine, Liver & Germ Cell",
-      "CNS Tumors: Posterior Fossa",
-      "CNS Tumors: Supratentorial & Syndromic",
-      "Pediatric Bone Tumors",
-      "Eye, Soft Tissue & Histiocytosis",
-      "Hereditary Cancer Syndromes",
-      "Oncologic Emergencies & Chemo Toxicity",
-      "Targeted Therapies & Late Effects"
     ];
 
     /* =========================================================================
        2. APPLICATION STATE
        ========================================================================= */
     const state = {
-      subtopicFilter: "all_structured",
-      direction: "pres_to_dx", // 'pres_to_dx' | 'dx_to_pres'
-      feedbackMode: "exam",    // 'exam' | 'study'
-      itemsPerStage: 4,
+      scope: "random_5",
+      drillMode: "progressive",   // 'progressive' | 'custom'
+      leftCat: "genetics",
+      rightCat: "diagnosis",
+      progressiveSwapped: false,  // false: Char -> Diagnosis; true: Diagnosis -> Char
+      feedbackMode: "exam",       // 'exam' | 'study'
+      activePreset: "progressive_5",
 
-      stages: [],              // Array of { title, items, rightOrder, pairs, graded, lockedIds }
+      stages: [],
       currentStageIdx: 0,
       selectedLeftIdx: null,
       selectedRightIdx: null,
 
-      // Session stats
       timerSeconds: 0,
       timerInterval: null,
       timerStarted: false,
       totalCorrect: 0,
       totalAttempts: 0,
-      missedItemIds: new Set(),
-      subtopicStats: {},       // { [subtopic]: { correct: 0, attempts: 0 } }
-      completedStagesCount: 0,
-      isDrillingMissed: false
+      missedConditionIds: new Set(),
+      categoryStats: {},          // { [catKey]: { correct, attempts } }
+      subclassStats: {}           // { [subclass]: { correct, attempts } }
     };
 
     /* =========================================================================
@@ -1807,19 +1877,25 @@
       reportBtn: document.getElementById("reportBtn"),
       restartBtn: document.getElementById("restartBtn"),
 
-      subtopicFilter: document.getElementById("subtopicFilter"),
-      directionFilter: document.getElementById("directionFilter"),
+      presetPills: document.getElementById("presetPills"),
+      scopeFilter: document.getElementById("scopeFilter"),
+      drillModeFilter: document.getElementById("drillModeFilter"),
+      leftCatFilter: document.getElementById("leftCatFilter"),
+      rightCatFilter: document.getElementById("rightCatFilter"),
+      swapColsBtn: document.getElementById("swapColsBtn"),
       feedbackFilter: document.getElementById("feedbackFilter"),
-      itemsPerStageFilter: document.getElementById("itemsPerStageFilter"),
 
       stagePill: document.getElementById("stagePill"),
       stageTitle: document.getElementById("stageTitle"),
       prevStageBtn: document.getElementById("prevStageBtn"),
       nextStageBtn: document.getElementById("nextStageBtn"),
       stageItemCount: document.getElementById("stageItemCount"),
+      stepperBar: document.getElementById("stepperBar"),
       progressFill: document.getElementById("progressFill"),
       stageHelperText: document.getElementById("stageHelperText"),
 
+      boardStageArea: document.getElementById("boardStageArea"),
+      connectionsSvg: document.getElementById("connections-svg"),
       leftColTitle: document.getElementById("leftColTitle"),
       rightColTitle: document.getElementById("rightColTitle"),
       leftColumn: document.getElementById("leftColumn"),
@@ -1831,21 +1907,23 @@
       submitStageBtn: document.getElementById("submitStageBtn"),
       advanceStageBtn: document.getElementById("advanceStageBtn"),
 
-      pearlsSection: document.getElementById("pearlsSection"),
-      pearlsGrid: document.getElementById("pearlsGrid"),
+      matrixSection: document.getElementById("matrixSection"),
+      matrixList: document.getElementById("matrixList"),
 
       summaryModal: document.getElementById("summaryModal"),
       closeModalBtn: document.getElementById("closeModalBtn"),
+      modalDoneBtn: document.getElementById("modalDoneBtn"),
       kpiAccuracy: document.getElementById("kpiAccuracy"),
       kpiTime: document.getElementById("kpiTime"),
       kpiCounts: document.getElementById("kpiCounts"),
-      breakdownList: document.getElementById("breakdownList"),
+      categoryBreakdownList: document.getElementById("categoryBreakdownList"),
+      subclassBreakdownList: document.getElementById("subclassBreakdownList"),
       drillMissedBtn: document.getElementById("drillMissedBtn"),
-      newSessionBtn: document.getElementById("newSessionBtn")
+      newCohortBtn: document.getElementById("newCohortBtn")
     };
 
     /* =========================================================================
-       4. UTILITY FUNCTIONS
+       4. UTILITIES
        ========================================================================= */
     function shuffleArray(arr) {
       const copy = [...arr];
@@ -1856,27 +1934,26 @@
       return copy;
     }
 
-    // Shuffle indices so right column is never identically aligned with left column
     function createShuffledRightOrder(length) {
       const indices = Array.from({ length }, (_, i) => i);
       if (length <= 1) return indices;
       let shuffled = shuffleArray(indices);
-      let attempts = 0;
-      while (shuffled.every((val, idx) => val === idx) && attempts < 10) {
+      let tries = 0;
+      while (shuffled.every((v, i) => v === i) && tries < 10) {
         shuffled = shuffleArray(indices);
-        attempts++;
+        tries++;
       }
       return shuffled;
     }
 
-    function formatTime(totalSec) {
-      const mins = Math.floor(totalSec / 60);
-      const secs = totalSec % 60;
-      return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
     }
 
     function getLetter(idx) {
-      return String.fromCharCode(65 + idx); // A, B, C...
+      return String.fromCharCode(65 + idx);
     }
 
     function startTimerIfNeeded() {
@@ -1895,21 +1972,35 @@
       els.timerDisplay.textContent = "00:00";
     }
 
-    function recordAttempt(item, isCorrect) {
+    function getStageCategories(stage) {
+      return { leftCat: stage.leftCat, rightCat: stage.rightCat };
+    }
+
+    function getPrimaryStatCategory(stage) {
+      if (stage.leftCat !== "diagnosis") return stage.leftCat;
+      return stage.rightCat;
+    }
+
+    function recordAttempt(item, stage, isCorrect) {
       state.totalAttempts++;
       if (isCorrect) {
         state.totalCorrect++;
       } else {
-        state.missedItemIds.add(item.id);
+        state.missedConditionIds.add(item.id);
       }
 
-      if (!state.subtopicStats[item.subtopic]) {
-        state.subtopicStats[item.subtopic] = { correct: 0, attempts: 0 };
+      const catKey = getPrimaryStatCategory(stage);
+      if (!state.categoryStats[catKey]) {
+        state.categoryStats[catKey] = { correct: 0, attempts: 0 };
       }
-      state.subtopicStats[item.subtopic].attempts++;
-      if (isCorrect) {
-        state.subtopicStats[item.subtopic].correct++;
+      state.categoryStats[catKey].attempts++;
+      if (isCorrect) state.categoryStats[catKey].correct++;
+
+      if (!state.subclassStats[item.subclass]) {
+        state.subclassStats[item.subclass] = { correct: 0, attempts: 0 };
       }
+      state.subclassStats[item.subclass].attempts++;
+      if (isCorrect) state.subclassStats[item.subclass].correct++;
 
       updateStatsUI();
     }
@@ -1917,57 +2008,67 @@
     function updateStatsUI() {
       if (state.totalAttempts === 0) {
         els.accuracyDisplay.textContent = "--%";
-        els.reportBtn.style.display = "none";
       } else {
         const pct = Math.round((state.totalCorrect / state.totalAttempts) * 100);
         els.accuracyDisplay.textContent = `${pct}%`;
-        els.reportBtn.style.display = "inline-flex";
       }
     }
 
     /* =========================================================================
-       5. STAGE GENERATION
+       5. STAGE & SESSION BUILDER
        ========================================================================= */
+    function getSelectedCohort(customItems = null) {
+      if (customItems) return shuffleArray(customItems);
+
+      if (state.scope === "random_5") {
+        return shuffleArray(CONDITION_DB).slice(0, 5);
+      }
+      if (state.scope === "random_6") {
+        return shuffleArray(CONDITION_DB).slice(0, 6);
+      }
+      if (state.scope === "marathon_32") {
+        return shuffleArray(CONDITION_DB);
+      }
+      return shuffleArray(CONDITION_DB.filter((c) => c.subclass === state.scope));
+    }
+
+    function createStageObj(title, items, leftCat, rightCat, stepShort = "") {
+      return {
+        title,
+        stepShort,
+        items,
+        leftCat,
+        rightCat,
+        rightOrder: createShuffledRightOrder(items.length),
+        pairs: {},
+        graded: false,
+        lockedLeftIndices: new Set(),
+        revealedItemIds: new Set()
+      };
+    }
+
     function buildStages(customItems = null) {
-      const perStage = state.itemsPerStage;
+      const cohort = getSelectedCohort(customItems);
       const stages = [];
 
-      if (customItems) {
-        const pool = shuffleArray(customItems);
-        for (let i = 0; i < pool.length; i += perStage) {
-          const chunk = pool.slice(i, i + perStage);
-          stages.push(createStageObject(`Missed Items Review (Part ${stages.length + 1})`, chunk));
-        }
-      } else if (state.subtopicFilter === "all_structured") {
-        if (perStage === 4) {
-          // Exact 11 structured stages, 1 per subtopic
-          SUBTOPIC_ORDER.forEach((sub) => {
-            const subItems = QUESTION_BANK.filter((q) => q.subtopic === sub);
-            stages.push(createStageObject(sub, subItems));
-          });
-        } else {
-          // Ordered sequentially by subtopic, chunked by perStage
-          const ordered = [];
-          SUBTOPIC_ORDER.forEach((sub) => {
-            ordered.push(...QUESTION_BANK.filter((q) => q.subtopic === sub));
-          });
-          for (let i = 0; i < ordered.length; i += perStage) {
-            const chunk = ordered.slice(i, i + perStage);
-            const uniqueSubs = [...new Set(chunk.map((c) => c.subtopic))];
-            const label = uniqueSubs.length === 1 ? uniqueSubs[0] : `${uniqueSubs[0]} & More`;
-            stages.push(createStageObject(label, chunk));
-          }
-        }
-      } else if (state.subtopicFilter === "all_random") {
-        const pool = shuffleArray(QUESTION_BANK);
-        for (let i = 0; i < pool.length; i += perStage) {
-          const chunk = pool.slice(i, i + perStage);
-          stages.push(createStageObject("Mixed Pediatric Oncology", chunk));
-        }
+      if (state.drillMode === "progressive") {
+        // In 5-Stage Progressive mode, drill the SAME cohort through all 5 pinpoint dimensions
+        const activeCohort = state.scope === "marathon_32" && !customItems ? cohort.slice(0, 6) : cohort;
+        PROGRESSIVE_STAGES.forEach((ps, idx) => {
+          const leftCat = state.progressiveSwapped ? "diagnosis" : ps.key;
+          const rightCat = state.progressiveSwapped ? ps.key : "diagnosis";
+          const title = `Stage ${idx + 1}: ${CATEGORY_META[leftCat].short} → ${CATEGORY_META[rightCat].short}`;
+          stages.push(createStageObj(title, shuffleArray(activeCohort), leftCat, rightCat, ps.stepShort));
+        });
       } else {
-        // Single specific subtopic
-        const subItems = QUESTION_BANK.filter((q) => q.subtopic === state.subtopicFilter);
-        stages.push(createStageObject(state.subtopicFilter, subItems));
+        // Custom Cross-Match mode: chunk into stages of 5-6 if > 6 items (e.g. Marathon 32)
+        const chunkSize = cohort.length > 6 ? 6 : cohort.length;
+        for (let i = 0; i < cohort.length; i += chunkSize) {
+          const chunk = cohort.slice(i, i + chunkSize);
+          const stageNum = stages.length + 1;
+          const title = `Stage ${stageNum}: ${CATEGORY_META[state.leftCat].short} → ${CATEGORY_META[state.rightCat].short}`;
+          stages.push(createStageObj(title, chunk, state.leftCat, state.rightCat));
+        }
       }
 
       state.stages = stages;
@@ -1976,33 +2077,41 @@
       state.selectedRightIdx = null;
     }
 
-    function createStageObject(title, items) {
-      return {
-        title,
-        items,
-        rightOrder: createShuffledRightOrder(items.length), // rightOrder[rightPos] = index in items
-        pairs: {},        // { [leftIdx]: rightPos }
-        graded: false,
-        lockedLeftIndices: new Set(), // Used in Study Mode
-        revealedItemIds: new Set()    // Used in Study Mode for live pearls
-      };
-    }
-
     function resetSession(customItems = null) {
       resetTimer();
       state.totalCorrect = 0;
       state.totalAttempts = 0;
-      state.missedItemIds = new Set();
-      state.subtopicStats = {};
-      state.completedStagesCount = 0;
-      state.isDrillingMissed = Boolean(customItems);
+      state.missedConditionIds = new Set();
+      state.categoryStats = {};
+      state.subclassStats = {};
       updateStatsUI();
       buildStages(customItems);
+      syncDropdowns();
       render();
     }
 
+    function syncDropdowns() {
+      els.scopeFilter.value = state.scope;
+      els.drillModeFilter.value = state.drillMode;
+      els.feedbackFilter.value = state.feedbackMode;
+
+      const stage = state.stages[state.currentStageIdx];
+      if (state.drillMode === "progressive" && stage) {
+        els.leftCatFilter.value = stage.leftCat;
+        els.rightCatFilter.value = stage.rightCat;
+      } else {
+        els.leftCatFilter.value = state.leftCat;
+        els.rightCatFilter.value = state.rightCat;
+      }
+
+      // Highlight active preset pill
+      els.presetPills.querySelectorAll(".preset-pill").forEach((btn) => {
+        btn.classList.toggle("is-active", btn.dataset.preset === state.activePreset);
+      });
+    }
+
     /* =========================================================================
-       6. RENDERING
+       6. RENDERING & SVG CONNECTOR LINES
        ========================================================================= */
     function render() {
       const stage = state.stages[state.currentStageIdx];
@@ -2011,13 +2120,15 @@
       const totalStages = state.stages.length;
       const itemCount = stage.items.length;
 
+      syncDropdowns();
+
       // Update keyboard shortcut chips
       els.keysLeftChip.textContent = `1–${itemCount}`;
       els.keysRightChip.textContent = `A–${getLetter(itemCount - 1)}`;
 
-      // Update Stage Header & Progress
+      // Stage header & progress
       els.stagePill.textContent = `STAGE ${state.currentStageIdx + 1} OF ${totalStages}`;
-      els.stageTitle.textContent = `Stage ${state.currentStageIdx + 1}: ${stage.title}`;
+      els.stageTitle.textContent = stage.title;
       els.stageItemCount.textContent = itemCount;
       els.prevStageBtn.disabled = state.currentStageIdx === 0;
       els.nextStageBtn.disabled = state.currentStageIdx === totalStages - 1;
@@ -2025,20 +2136,36 @@
       const progressPct = Math.round(((state.currentStageIdx + 1) / totalStages) * 100);
       els.progressFill.style.width = `${progressPct}%`;
 
-      // Update Direction Headers & Helper
-      if (state.direction === "pres_to_dx") {
-        els.leftColTitle.textContent = "CLINICAL PRESENTATIONS & BUZZWORDS";
-        els.rightColTitle.textContent = "DIAGNOSIS & TREATMENT";
-        els.stageHelperText.textContent =
-          "Match each clinical presentation & buzzword on the left to its correct diagnosis or treatment on the right.";
+      // 5-Step Stepper
+      if (state.drillMode === "progressive" && totalStages === 5) {
+        els.stepperBar.style.display = "grid";
+        els.stepperBar.innerHTML = "";
+        state.stages.forEach((st, idx) => {
+          const isDone =
+            (state.feedbackMode === "exam" && st.graded) ||
+            (state.feedbackMode === "study" && st.lockedLeftIndices.size === st.items.length);
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "step-pill";
+          if (idx === state.currentStageIdx) btn.classList.add("is-active");
+          else if (isDone) btn.classList.add("is-done");
+
+          btn.innerHTML = `<span class="step-num">${isDone ? "✓" : idx + 1}</span><span>${st.stepShort}</span>`;
+          btn.addEventListener("click", () => goToStage(idx));
+          els.stepperBar.appendChild(btn);
+        });
       } else {
-        els.leftColTitle.textContent = "DIAGNOSIS & TREATMENT";
-        els.rightColTitle.textContent = "CLINICAL PRESENTATIONS & BUZZWORDS";
-        els.stageHelperText.textContent =
-          "Match each diagnosis or treatment on the left to its correct clinical presentation & buzzword on the right.";
+        els.stepperBar.style.display = "none";
       }
 
-      // Build reverse lookup for rightPos -> leftIdx
+      // Column headers & helper
+      const leftMeta = CATEGORY_META[stage.leftCat];
+      const rightMeta = CATEGORY_META[stage.rightCat];
+      els.leftColTitle.textContent = leftMeta.label.toUpperCase();
+      els.rightColTitle.textContent = rightMeta.label.toUpperCase();
+      els.stageHelperText.textContent = `Match each ${leftMeta.short.toLowerCase()} clue on the left to its corresponding ${rightMeta.short.toLowerCase()} on the right.`;
+
+      // Reverse lookup rightPos -> leftIdx
       const rightToLeft = {};
       Object.entries(stage.pairs).forEach(([lIdx, rPos]) => {
         rightToLeft[rPos] = Number(lIdx);
@@ -2050,6 +2177,7 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "match-item";
+        btn.id = `left-card-${leftIdx}`;
         btn.dataset.leftIdx = leftIdx;
 
         const isSelected = state.selectedLeftIdx === leftIdx;
@@ -2068,11 +2196,7 @@
           btn.classList.add(`pair-c${leftIdx % 6}`);
         }
 
-        const textHtml =
-          state.direction === "pres_to_dx"
-            ? `<div class="item-text-presentation">${item.presentation}</div>`
-            : `<div class="item-text-diagnosis">${item.diagnosis}</div>`;
-
+        const textClass = stage.leftCat === "diagnosis" ? "item-text-diagnosis" : "item-text-pinpoint";
         let statusTag = "";
         if (isLocked) {
           const correctRightPos = stage.rightOrder.indexOf(leftIdx);
@@ -2084,7 +2208,7 @@
             statusTag = `<span class="grade-badge correct">✓ Correct (${getLetter(pairedRightPos)})</span>`;
           } else {
             const chosenLabel = isPaired ? getLetter(pairedRightPos) : "None";
-            statusTag = `<span class="grade-badge incorrect">✗ Chosen: ${chosenLabel} — Correct: ${getLetter(correctRightPos)}</span>`;
+            statusTag = `<span class="grade-badge incorrect">✗ Chosen: ${chosenLabel} · Correct: ${getLetter(correctRightPos)}</span>`;
           }
         } else if (isPaired) {
           statusTag = `<span class="pair-tag">↔ ${getLetter(pairedRightPos)}</span>`;
@@ -2093,7 +2217,7 @@
         btn.innerHTML = `
           <span class="item-key-badge">${leftIdx + 1}</span>
           <div class="item-body">
-            ${textHtml}
+            <div class="${textClass}">${item[stage.leftCat]}</div>
             ${statusTag}
           </div>
         `;
@@ -2109,6 +2233,7 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "match-item";
+        btn.id = `right-card-${rightPos}`;
         btn.dataset.rightPos = rightPos;
 
         const isSelected = state.selectedRightIdx === rightPos;
@@ -2126,14 +2251,10 @@
           btn.classList.add(`pair-c${pairedLeftIdx % 6}`);
         }
 
-        const textHtml =
-          state.direction === "pres_to_dx"
-            ? `<div class="item-text-diagnosis">${item.diagnosis}</div>`
-            : `<div class="item-text-presentation">${item.presentation}</div>`;
-
+        const textClass = stage.rightCat === "diagnosis" ? "item-text-diagnosis" : "item-text-pinpoint";
         let statusTag = "";
         if (isLocked) {
-          statusTag = `<span class="grade-badge correct">✓ Matched with ${itemIdx + 1}</span>`;
+          statusTag = `<span class="grade-badge correct">✓ Matched with #${itemIdx + 1}</span>`;
         } else if (stage.graded) {
           if (pairedLeftIdx === itemIdx) {
             statusTag = `<span class="grade-badge correct">✓ Correct (#${itemIdx + 1})</span>`;
@@ -2147,7 +2268,7 @@
         btn.innerHTML = `
           <span class="item-key-badge">${getLetter(rightPos)}</span>
           <div class="item-body">
-            ${textHtml}
+            <div class="${textClass}">${item[stage.rightCat]}</div>
             ${statusTag}
           </div>
         `;
@@ -2157,7 +2278,67 @@
       });
 
       renderBoardFooter(stage);
-      renderPearls(stage);
+      renderMatrixReview(stage);
+      requestAnimationFrame(drawConnectionLines);
+    }
+
+    function drawConnectionLines() {
+      const svg = els.connectionsSvg;
+      const area = els.boardStageArea;
+      const stage = state.stages[state.currentStageIdx];
+      svg.innerHTML = "";
+      if (!stage || window.innerWidth < 768) return;
+
+      const areaRect = area.getBoundingClientRect();
+      svg.setAttribute("width", areaRect.width);
+      svg.setAttribute("height", areaRect.height);
+
+      Object.entries(stage.pairs).forEach(([lIdxStr, rPos]) => {
+        const lIdx = Number(lIdxStr);
+        const leftEl = document.getElementById(`left-card-${lIdx}`);
+        const rightEl = document.getElementById(`right-card-${rPos}`);
+        if (!leftEl || !rightEl) return;
+
+        const lRect = leftEl.getBoundingClientRect();
+        const rRect = rightEl.getBoundingClientRect();
+
+        const x1 = lRect.right - areaRect.left;
+        const y1 = lRect.top + lRect.height / 2 - areaRect.top;
+        const x2 = rRect.left - areaRect.left;
+        const y2 = rRect.top + rRect.height / 2 - areaRect.top;
+
+        let strokeColor = "#C62828";
+        let dashArray = "5 4";
+
+        if (stage.lockedLeftIndices.has(lIdx)) {
+          strokeColor = "#059669";
+          dashArray = "none";
+        } else if (stage.graded) {
+          const isCorrect = stage.rightOrder[rPos] === lIdx;
+          strokeColor = isCorrect ? "#059669" : "#DC2626";
+          dashArray = isCorrect ? "none" : "5 4";
+        }
+
+        const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+        const midX = (x1 + x2) / 2;
+        const d = `M ${x1} ${y1} C ${midX} ${y1}, ${midX} ${y2}, ${x2} ${y2}`;
+        path.setAttribute("d", d);
+        path.setAttribute("fill", "none");
+        path.setAttribute("stroke", strokeColor);
+        path.setAttribute("stroke-width", "2.2");
+        if (dashArray !== "none") path.setAttribute("stroke-dasharray", dashArray);
+        svg.appendChild(path);
+
+        // Endpoint dots
+        [ [x1, y1], [x2, y2] ].forEach(([cx, cy]) => {
+          const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+          dot.setAttribute("cx", cx);
+          dot.setAttribute("cy", cy);
+          dot.setAttribute("r", "3.5");
+          dot.setAttribute("fill", strokeColor);
+          svg.appendChild(dot);
+        });
+      });
     }
 
     function renderBoardFooter(stage) {
@@ -2173,7 +2354,7 @@
           els.retryStageBtn.style.display = "none";
           els.advanceStageBtn.style.display = "none";
           els.submitStageBtn.style.display = "inline-flex";
-          els.submitStageBtn.textContent = `Submit Stage (${pairedCount}/${itemCount} Matched)`;
+          els.submitStageBtn.textContent = `Submit & Review (${pairedCount}/${itemCount} Matched)`;
           els.submitStageBtn.disabled = pairedCount < itemCount;
         } else {
           let correctInStage = 0;
@@ -2187,10 +2368,9 @@
           els.retryStageBtn.style.display = "inline-flex";
           els.submitStageBtn.style.display = "none";
           els.advanceStageBtn.style.display = "inline-flex";
-          els.advanceStageBtn.textContent = isLastStage ? "View Final Summary" : "Next Stage →";
+          els.advanceStageBtn.textContent = isLastStage ? "View Mastery Report" : "Next Stage →";
         }
       } else {
-        // Study Mode (Instant Feedback)
         const solvedCount = stage.lockedLeftIndices.size;
         const allSolved = solvedCount === itemCount;
         els.clearStageBtn.style.display = "none";
@@ -2199,53 +2379,65 @@
         els.stageScorePill.textContent = `Solved: ${solvedCount} / ${itemCount}`;
         els.retryStageBtn.style.display = allSolved ? "inline-flex" : "none";
         els.advanceStageBtn.style.display = allSolved ? "inline-flex" : "none";
-        els.advanceStageBtn.textContent = isLastStage ? "View Final Summary" : "Next Stage →";
+        els.advanceStageBtn.textContent = isLastStage ? "View Mastery Report" : "Next Stage →";
       }
     }
 
-    function renderPearls(stage) {
-      let itemsToShow = [];
+    function renderMatrixReview(stage) {
+      let rows = [];
       if (state.feedbackMode === "exam" && stage.graded) {
-        itemsToShow = stage.items.map((item, lIdx) => {
+        rows = stage.items.map((item, lIdx) => {
           const rPos = stage.pairs[lIdx];
           const isCorrect = rPos !== undefined && stage.rightOrder[rPos] === lIdx;
           return { item, isCorrect };
         });
       } else if (state.feedbackMode === "study" && stage.revealedItemIds.size > 0) {
-        itemsToShow = stage.items
+        rows = stage.items
           .filter((item) => stage.revealedItemIds.has(item.id))
           .map((item) => ({ item, isCorrect: true }));
       }
 
-      if (itemsToShow.length === 0) {
-        els.pearlsSection.style.display = "none";
+      if (rows.length === 0) {
+        els.matrixSection.style.display = "none";
         return;
       }
 
-      els.pearlsSection.style.display = "flex";
-      els.pearlsGrid.innerHTML = "";
+      els.matrixSection.style.display = "flex";
+      els.matrixList.innerHTML = "";
 
-      itemsToShow.forEach(({ item, isCorrect }) => {
+      rows.forEach(({ item, isCorrect }) => {
         const card = document.createElement("div");
-        card.className = `pearl-card ${isCorrect ? "pearl-correct" : ""}`;
+        card.className = `matrix-card ${isCorrect ? "is-correct" : ""}`;
         card.innerHTML = `
-          <div class="pearl-card-head">
-            <span class="pearl-dx">${item.diagnosis}</span>
-            <span class="pearl-subtopic">${item.subtopic}</span>
+          <div class="matrix-card-head">
+            <div class="matrix-dx-wrap">
+              <span class="matrix-dx">${item.diagnosis}</span>
+              <span class="matrix-subtopic">${item.subclass}</span>
+            </div>
+            <span class="grade-badge ${isCorrect ? "correct" : "incorrect"}">
+              ${isCorrect ? "✓ Matched" : "✗ Review"}
+            </span>
           </div>
-          <div class="pearl-tags-grid">
-            <div class="pearl-field"><span class="pearl-field-label">Genetics / Etiology:</span> ${item.pearl.genetics}</div>
-            <div class="pearl-field"><span class="pearl-field-label">Labs &amp; Imaging:</span> ${item.pearl.labsImaging}</div>
-            <div class="pearl-field"><span class="pearl-field-label">Treatment:</span> ${item.pearl.treatment}</div>
-            <div class="pearl-field"><span class="pearl-field-label">Complications / Pearl:</span> ${item.pearl.complications}</div>
+          <div class="matrix-matched-line">
+            <strong>${CATEGORY_META[stage.leftCat].short}:</strong> ${item[stage.leftCat]}
+            &nbsp;⇄&nbsp;
+            <strong>${CATEGORY_META[stage.rightCat].short}:</strong> ${item[stage.rightCat]}
+          </div>
+          <div class="matrix-grid">
+            <div class="matrix-cell"><span class="matrix-cell-label">Genetics</span>${item.genetics}</div>
+            <div class="matrix-cell"><span class="matrix-cell-label">IHC / Flow / Labs</span>${item.markers}</div>
+            <div class="matrix-cell"><span class="matrix-cell-label">Histology</span>${item.histology}</div>
+            <div class="matrix-cell"><span class="matrix-cell-label">Imaging / Sign</span>${item.imaging}</div>
+            <div class="matrix-cell"><span class="matrix-cell-label">Treatment &amp; Rule</span>${item.treatment}</div>
+            <div class="matrix-cell pearl-cell"><span class="matrix-cell-label">Step 1 Pearl</span>${item.pearl}</div>
           </div>
         `;
-        els.pearlsGrid.appendChild(card);
+        els.matrixList.appendChild(card);
       });
     }
 
     /* =========================================================================
-       7. MATCHING INTERACTION LOGIC
+       7. MATCHING INTERACTION
        ========================================================================= */
     function handleLeftClick(leftIdx) {
       const stage = state.stages[state.currentStageIdx];
@@ -2256,7 +2448,6 @@
       if (state.selectedRightIdx !== null) {
         attemptPair(leftIdx, state.selectedRightIdx);
       } else if (state.selectedLeftIdx === leftIdx) {
-        // Deselect
         state.selectedLeftIdx = null;
         render();
       } else {
@@ -2289,19 +2480,15 @@
       state.selectedRightIdx = null;
 
       if (state.feedbackMode === "exam") {
-        // Unassign any previous left item that was paired to this rightPos
         Object.keys(stage.pairs).forEach((lKey) => {
-          if (stage.pairs[lKey] === rightPos) {
-            delete stage.pairs[lKey];
-          }
+          if (stage.pairs[lKey] === rightPos) delete stage.pairs[lKey];
         });
         stage.pairs[leftIdx] = rightPos;
         render();
       } else {
-        // Study Mode: Instant evaluation
         const item = stage.items[leftIdx];
         const isCorrect = stage.rightOrder[rightPos] === leftIdx;
-        recordAttempt(item, isCorrect);
+        recordAttempt(item, stage, isCorrect);
 
         if (isCorrect) {
           stage.pairs[leftIdx] = rightPos;
@@ -2309,10 +2496,9 @@
           stage.revealedItemIds.add(item.id);
           render();
         } else {
-          // Shake both cards briefly
           render();
-          const leftEl = els.leftColumn.querySelector(`[data-left-idx="${leftIdx}"]`);
-          const rightEl = els.rightColumn.querySelector(`[data-right-pos="${rightPos}"]`);
+          const leftEl = document.getElementById(`left-card-${leftIdx}`);
+          const rightEl = document.getElementById(`right-card-${rightPos}`);
           if (leftEl) leftEl.classList.add("shake-wrong");
           if (rightEl) rightEl.classList.add("shake-wrong");
           setTimeout(() => {
@@ -2334,7 +2520,7 @@
       stage.items.forEach((item, lIdx) => {
         const rPos = stage.pairs[lIdx];
         const isCorrect = rPos !== undefined && stage.rightOrder[rPos] === lIdx;
-        recordAttempt(item, isCorrect);
+        recordAttempt(item, stage, isCorrect);
       });
 
       render();
@@ -2362,44 +2548,66 @@
     }
 
     /* =========================================================================
-       8. SUMMARY MODAL
+       8. PRESETS & CATEGORY CONTROLS
        ========================================================================= */
+    function applyPreset(presetKey) {
+      state.activePreset = presetKey;
+      if (presetKey === "progressive_5") {
+        state.drillMode = "progressive";
+        state.progressiveSwapped = false;
+        if (state.scope === "marathon_32") state.scope = "random_5";
+      } else {
+        state.drillMode = "custom";
+        if (presetKey === "gen_dx") { state.leftCat = "genetics"; state.rightCat = "diagnosis"; }
+        else if (presetKey === "ihc_dx") { state.leftCat = "markers"; state.rightCat = "diagnosis"; }
+        else if (presetKey === "gen_ihc") { state.leftCat = "genetics"; state.rightCat = "markers"; }
+        else if (presetKey === "hist_img") { state.leftCat = "histology"; state.rightCat = "imaging"; }
+        else if (presetKey === "tx_dx") { state.leftCat = "treatment"; state.rightCat = "diagnosis"; }
+      }
+      resetSession();
+    }
+
+    /* =========================================================================
+       9. SESSION MASTERY REPORT MODAL
+       ========================================================================= */
+    function renderBreakdown(container, statsObj, labelMapper = (k) => k) {
+      container.innerHTML = "";
+      const entries = Object.entries(statsObj);
+      if (entries.length === 0) {
+        container.innerHTML = `<p style="font-size:12.5px;color:var(--text-muted);">Complete a stage to populate analytics.</p>`;
+        return;
+      }
+      entries.forEach(([key, stat]) => {
+        const pct = Math.round((stat.correct / stat.attempts) * 100);
+        const row = document.createElement("div");
+        row.className = "breakdown-row";
+        row.innerHTML = `
+          <div class="breakdown-meta">
+            <span>${labelMapper(key)}</span>
+            <span>${stat.correct}/${stat.attempts} (${pct}%)</span>
+          </div>
+          <div class="breakdown-bar-bg">
+            <div class="breakdown-bar-fill" style="width:${pct}%; background-color:${pct >= 75 ? 'var(--teal)' : 'var(--crimson)'};"></div>
+          </div>
+        `;
+        container.appendChild(row);
+      });
+    }
+
     function openSummaryModal() {
-      const accuracy =
-        state.totalAttempts === 0
-          ? 0
-          : Math.round((state.totalCorrect / state.totalAttempts) * 100);
+      const accuracy = state.totalAttempts === 0 ? 0 : Math.round((state.totalCorrect / state.totalAttempts) * 100);
       const missedCount = state.totalAttempts - state.totalCorrect;
 
-      els.kpiAccuracy.textContent = `${accuracy}%`;
+      els.kpiAccuracy.textContent = state.totalAttempts === 0 ? "--%" : `${accuracy}%`;
       els.kpiTime.textContent = formatTime(state.timerSeconds);
       els.kpiCounts.textContent = `${state.totalCorrect} / ${missedCount}`;
 
-      els.breakdownList.innerHTML = "";
-      const entries = Object.entries(state.subtopicStats);
-      if (entries.length === 0) {
-        els.breakdownList.innerHTML = `<p style="font-size:13px;color:var(--text-muted);">Complete at least one stage to see your subtopic breakdown.</p>`;
-      } else {
-        entries.forEach(([sub, stat]) => {
-          const pct = Math.round((stat.correct / stat.attempts) * 100);
-          const row = document.createElement("div");
-          row.className = "breakdown-row";
-          row.innerHTML = `
-            <div class="breakdown-meta">
-              <span>${sub}</span>
-              <span>${stat.correct}/${stat.attempts} (${pct}%)</span>
-            </div>
-            <div class="breakdown-bar-bg">
-              <div class="breakdown-bar-fill" style="width:${pct}%; background-color:${pct >= 75 ? 'var(--teal)' : 'var(--crimson)'};"></div>
-            </div>
-          `;
-          els.breakdownList.appendChild(row);
-        });
-      }
+      renderBreakdown(els.categoryBreakdownList, state.categoryStats, (k) => CATEGORY_META[k]?.short || k);
+      renderBreakdown(els.subclassBreakdownList, state.subclassStats);
 
-      if (state.missedItemIds.size > 0) {
+      if (state.missedConditionIds.size > 0) {
         els.drillMissedBtn.style.display = "inline-flex";
-        els.drillMissedBtn.textContent = `Drill Missed Items Only (${state.missedItemIds.size})`;
+        els.drillMissedBtn.textContent = `Drill Missed Conditions Only (${state.missedConditionIds.size})`;
       } else {
         els.drillMissedBtn.style.display = "none";
       }
@@ -2412,18 +2620,70 @@
     }
 
     /* =========================================================================
-       9. EVENT LISTENERS & KEYBOARD SHORTCUTS
+       10. EVENT LISTENERS & KEYBOARD SHORTCUTS
        ========================================================================= */
-    els.subtopicFilter.addEventListener("change", (e) => {
-      state.subtopicFilter = e.target.value;
+    els.presetPills.addEventListener("click", (e) => {
+      const btn = e.target.closest(".preset-pill");
+      if (!btn) return;
+      applyPreset(btn.dataset.preset);
+    });
+
+    els.scopeFilter.addEventListener("change", (e) => {
+      state.scope = e.target.value;
+      if (state.scope === "marathon_32" && state.drillMode === "progressive") {
+        state.drillMode = "custom";
+        state.activePreset = "";
+      }
       resetSession();
     });
 
-    els.directionFilter.addEventListener("change", (e) => {
-      state.direction = e.target.value;
-      state.selectedLeftIdx = null;
-      state.selectedRightIdx = null;
-      render();
+    els.drillModeFilter.addEventListener("change", (e) => {
+      state.drillMode = e.target.value;
+      state.activePreset = state.drillMode === "progressive" ? "progressive_5" : "";
+      resetSession();
+    });
+
+    els.leftCatFilter.addEventListener("change", (e) => {
+      const newLeft = e.target.value;
+      state.drillMode = "custom";
+      state.activePreset = "";
+      if (newLeft === state.rightCat) {
+        state.rightCat = state.leftCat;
+      }
+      state.leftCat = newLeft;
+      resetSession();
+    });
+
+    els.rightCatFilter.addEventListener("change", (e) => {
+      const newRight = e.target.value;
+      state.drillMode = "custom";
+      state.activePreset = "";
+      if (newRight === state.leftCat) {
+        state.leftCat = state.rightCat;
+      }
+      state.rightCat = newRight;
+      resetSession();
+    });
+
+    els.swapColsBtn.addEventListener("click", () => {
+      if (state.drillMode === "progressive") {
+        state.progressiveSwapped = !state.progressiveSwapped;
+        state.stages.forEach((st, idx) => {
+          const tmp = st.leftCat;
+          st.leftCat = st.rightCat;
+          st.rightCat = tmp;
+          st.title = `Stage ${idx + 1}: ${CATEGORY_META[st.leftCat].short} → ${CATEGORY_META[st.rightCat].short}`;
+        });
+        state.selectedLeftIdx = null;
+        state.selectedRightIdx = null;
+        render();
+      } else {
+        const tmp = state.leftCat;
+        state.leftCat = state.rightCat;
+        state.rightCat = tmp;
+        state.activePreset = "";
+        resetSession();
+      }
     });
 
     els.feedbackFilter.addEventListener("change", (e) => {
@@ -2431,14 +2691,8 @@
       resetSession();
     });
 
-    els.itemsPerStageFilter.addEventListener("change", (e) => {
-      state.itemsPerStage = Number(e.target.value);
-      resetSession();
-    });
-
     els.restartBtn.addEventListener("click", () => resetSession());
     els.reportBtn.addEventListener("click", () => openSummaryModal());
-
     els.prevStageBtn.addEventListener("click", () => goToStage(state.currentStageIdx - 1));
     els.nextStageBtn.addEventListener("click", () => goToStage(state.currentStageIdx + 1));
 
@@ -2462,22 +2716,25 @@
     });
 
     els.closeModalBtn.addEventListener("click", () => closeSummaryModal());
+    els.modalDoneBtn.addEventListener("click", () => closeSummaryModal());
     els.summaryModal.addEventListener("click", (e) => {
       if (e.target === els.summaryModal) closeSummaryModal();
     });
 
-    els.newSessionBtn.addEventListener("click", () => {
+    els.newCohortBtn.addEventListener("click", () => {
       closeSummaryModal();
       resetSession();
     });
 
     els.drillMissedBtn.addEventListener("click", () => {
-      const missedItems = QUESTION_BANK.filter((q) => state.missedItemIds.has(q.id));
+      const missedItems = CONDITION_DB.filter((c) => state.missedConditionIds.has(c.id));
       closeSummaryModal();
       if (missedItems.length > 0) {
         resetSession(missedItems);
       }
     });
+
+    window.addEventListener("resize", () => requestAnimationFrame(drawConnectionLines));
 
     // Keyboard shortcuts: 1-6, A-F, Enter, Escape
     document.addEventListener("keydown", (e) => {
@@ -2520,13 +2777,11 @@
       const upper = e.key.toUpperCase();
       if (upper.length === 1 && upper >= "A" && upper <= "F") {
         const rightIdx = upper.charCodeAt(0) - 65;
-        if (rightIdx < count) {
-          handleRightClick(rightIdx);
-        }
+        if (rightIdx < count) handleRightClick(rightIdx);
       }
     });
 
-    // Initialize App
+    // Initialize
     resetSession();
   </script>
 </body>
